@@ -1,0 +1,125 @@
+{
+  "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
+  "slug": "stormcast-eternals-vanguard-auxiliary-chamber",
+  "cards": [
+    {
+      "name": "Tireless Hunters",
+      "type": "[Double]",
+      "body": "Add 3 to this fighter's Move characteristic for their next move action in this activation.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Ride the Winds Aetheric",
+      "type": "[Double]",
+      "body": "This fighter makes a bonus move action up to a number of inches equal to the value of this ability.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Rapid Fire",
+      "type": "[Triple]",
+      "body": "Add 2 to the Attacks characteristic of the next missile attack action made by this fighter this activation.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Darting Attack",
+      "type": "[Triple]",
+      "body": "This fighter makes a bonus attack action. Then, they can make a bonus disengage action.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Aimed Strike",
+      "type": "[Quad]",
+      "body": "Until the end of this fighter's activation, add the value of this ability to the damage points allocated to enemy fighters by each hit and critical hit from attack actions made by this fighter.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Lightning-fast Strikes",
+      "type": "[Double]",
+      "body": "Add half the value of this ability (rounding up) to the Attacks characteristic of the next melee attack action made by this fighter this activation.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Righteous Aura",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, add 1 to the Toughness characteristic of friendly fighters while they are within 6\" of this fighter.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png"
+      ]
+    },
+    {
+      "name": "Star-fated Arrow",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter within 20\" of this fighter and roll a dice. On a roll of 3-4, allocate 3 damage points to that fighter. On a roll of 5, allocate 6 damage points to that fighter. On a roll of 6, allocate 10 damage points to that fighter.",
+      "icons": [
+        "table_3_icon_5.png",
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "The Light of Sigmar",
+      "type": "[Quad]",
+      "body": "Allocate a number of damage points equal to the value of this ability to all visible enemy fighters within 3\" of this fighter.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Guided by the Astral Compass",
+      "type": "[Triple]",
+      "body": "Each friendly fighter with The Farstriders runemark (The Farstriders) within 6\" of this fighter when this fighter uses this ability can make a bonus move action.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png",
+        "table_4_icon_2.png"
+      ]
+    },
+    {
+      "name": "Quiver of Tricks",
+      "type": "[Double]",
+      "body": "Pick 1 of the following effects: Pick a visible enemy fighter within 12\" of this fighter. Subtract 1 from that fighter’s Move characteristic for the rest of the battle round. Pick an objective within 12\" of this fighter. The first time this battle round that an enemy fighter ends a move action within 3\" of that objective, allocate D3 damage points to them as a reaction.",
+      "icons": [
+        "table_5_icon_0.png",
+        "table_5_icon_1.png"
+      ]
+    },
+    {
+      "name": "Your Duty Remains Undone, Farasa!",
+      "type": "[Triple]",
+      "body": "Pick a friendly fighter with the Emberwatch (The Emberwatch) and Champion (Champion) runemarks that has been taken down, then roll a number of dice equal to the value of this ability. On any rolls of 3+: • Set up that fighter on a platform or the battlefield floor, more than 6\" from all enemy fighters. The fighter set up on the battlefield no longer counts as being taken down. Remove a number of damage points allocated to that fighter equal to the number of rolls of 3+ that were made.",
+      "icons": [
+        "table_5_icon_2.png",
+        "table_5_icon_3.png"
+      ]
+    },
+    {
+      "name": "The Raptors of Sigmar",
+      "type": "[Quad]",
+      "body": "Pick a visible enemy fighter within 1\" of this fighter to be the target. Roll a D6 for each damage point allocated to that target. For each roll of 3+, allocate 1 damage point to the target. Add 1 to each roll if this fighter has the Hero (Hero) runemark.",
+      "icons": [
+        "table_5_icon_4.png"
+      ]
+    }
+  ]
+}

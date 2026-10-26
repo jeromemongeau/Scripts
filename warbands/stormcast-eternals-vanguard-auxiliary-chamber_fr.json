@@ -1,0 +1,125 @@
+{
+  "warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
+  "slug": "stormcast-eternals-vanguard-auxiliary-chamber",
+  "cards": [
+    {
+      "name": "Chasseurs infatigables",
+      "type": "[Double]",
+      "body": "Ajoutez 3 à la caractéristique de Mouvement de ce combattant pour sa prochaine action de déplacement lors de cette activation.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Chevaucher les vents éthériques",
+      "type": "[Double]",
+      "body": "Ce combattant effectue une action de déplacement supplémentaire d'un nombre de pouces égal à la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Tir rapide",
+      "type": "[Triple]",
+      "body": "Ajoutez 2 à la caractéristique d'Attaques de la prochaine action d'attaque à distance effectuée par ce combattant lors de cette activation.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Attaque éclair",
+      "type": "[Triple]",
+      "body": "Ce combattant effectue une action d'attaque supplémentaire. Ensuite, il peut effectuer une action de désengagement supplémentaire.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Frappe précise",
+      "type": "[Quad]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, ajoutez la valeur de cette habileté aux points de dégâts infligés aux combattants ennemis par chaque touche et coup critique des actions d'attaque effectuées par ce combattant.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Frappes rapides comme l'éclair",
+      "type": "[Double]",
+      "body": "Ajoutez la moitié de la valeur de cette habileté (arrondie au supérieur) à la caractéristique d'Attaques de la prochaine action d'attaque de mêlée effectuée par ce combattant lors de cette activation.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Aura de justice",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique de Robustesse des combattants alliés tant qu'ils sont à 6\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png"
+      ]
+    },
+    {
+      "name": "Flèche guidée par les étoiles",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant ennemi visible à 20\" ou moins de ce combattant et lancez un dé. Sur un résultat de 3-4, infligez 3 points de dégâts à ce combattant. Sur un résultat de 5, infligez 6 points de dégâts à ce combattant. Sur un résultat de 6, infligez 10 points de dégâts à ce combattant.",
+      "icons": [
+        "table_3_icon_5.png",
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "La lumière de Sigmar",
+      "type": "[Quad]",
+      "body": "Infligez un nombre de points de dégâts égal à la valeur de cette habileté à tous les combattants ennemis visibles à 3\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Guidé par le compas astral",
+      "type": "[Triple]",
+      "body": "Chaque combattant allié avec la runemarque The Farstriders (The Farstriders) à 6\" ou moins de ce combattant lorsque ce combattant utilise cette habileté peut effectuer une action de déplacement supplémentaire.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png",
+        "table_4_icon_2.png"
+      ]
+    },
+    {
+      "name": "Carquois à surprises",
+      "type": "[Double]",
+      "body": "Choisissez 1 des effets suivants : Choisissez un combattant ennemi visible à 12\" ou moins de ce combattant. Soustrayez 1 à la caractéristique de Mouvement de ce combattant pour le reste du round de bataille. Choisissez un objectif à 12\" ou moins de ce combattant. La première fois ce round de bataille qu'un combattant ennemi termine une action de déplacement à 3\" ou moins de cet objectif, infligez D3 points de dégâts en réaction.",
+      "icons": [
+        "table_5_icon_0.png",
+        "table_5_icon_1.png"
+      ]
+    },
+    {
+      "name": "Ton devoir reste inachevé, Farasa !",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant allié avec les runemarques Emberwatch (The Emberwatch) et Champion (Champion) qui a été mis hors de combat, puis lancez un nombre de dés égal à la valeur de cette habileté. Sur tout résultat de 3+ : • Placez ce combattant sur une plateforme ou le sol du champ de bataille, à plus de 6\" de tous les combattants ennemis. Le combattant placé sur le champ de bataille ne compte plus comme étant mis hors de combat. Retirez un nombre de points de dégâts infligés à ce combattant égal au nombre de résultats de 3+ obtenus.",
+      "icons": [
+        "table_5_icon_2.png",
+        "table_5_icon_3.png"
+      ]
+    },
+    {
+      "name": "Les Raptors de Sigmar",
+      "type": "[Quad]",
+      "body": "Choisissez un combattant ennemi visible à 1\" ou moins de ce combattant comme cible. Lancez un D6 pour chaque point de dégâts infligé à cette cible. Pour chaque résultat de 3+, infligez 1 point de dégâts à la cible. Ajoutez 1 à chaque jet si ce combattant a la runemarque Héros (Hero).",
+      "icons": [
+        "table_5_icon_4.png"
+      ]
+    }
+  ]
+}

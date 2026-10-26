@@ -1,0 +1,241 @@
+{
+  "warband": "Soulblight Gravelords",
+  "slug": "soulblight-gravelords",
+  "cards": [
+    {
+      "name": "Horde Titubante",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il est à 6\" ou moins d'un combattant allié visible possédant la runemarque de faction Soulblight Gravelords (Soulblight Gravelords) et la runemarque Hero (Hero). Ce combattant peut effectuer une action de déplacement supplémentaire d'un nombre de pouces égal à la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_0.png",
+        "table_2_icon_1.png"
+      ]
+    },
+    {
+      "name": "Agilité Vampirique",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, ne comptez pas la distance verticale parcourue lorsque ce combattant escalade.",
+      "icons": [
+        "table_2_icon_2.png",
+        "table_2_icon_3.png"
+      ]
+    },
+    {
+      "name": "Frénésie Sanguinaire",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que si un combattant ennemi a été mis hors de combat par une action d'attaque effectuée par ce combattant cette activation. Ce combattant effectue une action de déplacement supplémentaire ou une action d'attaque supplémentaire.",
+      "icons": [
+        "table_2_icon_4.png",
+        "table_2_icon_5.png"
+      ]
+    },
+    {
+      "name": "Charge Mortelle",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, la prochaine fois que ce combattant termine une action de déplacement à 1\" ou moins d'un combattant ennemi, choisissez un combattant ennemi visible à 1\" ou moins de ce combattant. Infligez un nombre de points de dégâts égal à la valeur de cette habileté à ce combattant.",
+      "icons": [
+        "table_2_icon_6.png",
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Soif de Sang",
+      "type": "[Triple]",
+      "body": "Un combattant ne peut utiliser cette habileté que si un combattant ennemi a été mis hors de combat par une action d'attaque effectuée par ce combattant cette activation. Retirez un nombre de points de dégâts infligés à ce combattant égal au double de la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_8.png",
+        "table_2_icon_9.png"
+      ]
+    },
+    {
+      "name": "Champion Élu",
+      "type": "[Quad]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il est à 6\" ou moins d'un combattant allié visible possédant la runemarque de faction Soulblight Gravelords (Soulblight Gravelords) et la runemarque Hero (Hero). Ce combattant peut effectuer une action d'attaque supplémentaire. De plus, ajoutez la moitié de la valeur de cette habileté (arrondi au supérieur) aux caractéristiques d'Attaques et de Force de cette action d'attaque.",
+      "icons": [
+        "table_2_icon_10.png",
+        "table_2_icon_11.png"
+      ]
+    },
+    {
+      "name": "Frappe Décapitante",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, ajoutez la moitié de la valeur de cette habileté (arrondi au supérieur) aux points de dégâts infligés aux combattants ennemis par chaque coup critique des actions d'attaque de mêlée effectuées par ce combattant.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Siphon Nécrotique",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié visible possédant la runemarque de faction Soulblight Gravelords (Soulblight Gravelords) et la runemarque Minion (Minion) à 6\" ou moins de ce combattant. Infligez un nombre de points de dégâts égal à la valeur de cette habileté à ce combattant. Puis, retirez un nombre de points de dégâts infligés à ce combattant égal au double de la valeur de cette habileté.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Invoquer des Serviteurs Morts-Vivants",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant allié possédant la runemarque de faction Soulblight Gravelords (Soulblight Gravelords) et la runemarque Minion (Minion) qui a été mis hors de combat. Placez ce combattant sur une plateforme ou le sol du champ de bataille, entièrement à 3\" ou moins de ce combattant. Si ce combattant possède la runemarque Elite (Elite), retirez un nombre de points de dégâts infligés à ce combattant égal à la valeur de cette habileté. Sinon, ce combattant n'a aucun point de dégâts qui lui est infligé. Ce combattant ne compte plus comme étant mis hors de combat et n'a aucun point de dégâts qui lui est infligé.",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Appel au Festin Pourpre",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par les combattants alliés visibles tant qu'ils sont à 6\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Danse Macabre de Vanhel",
+      "type": "[Quad]",
+      "body": "Choisissez un nombre de combattants alliés visibles possédant la runemarque de faction Soulblight Gravelords (Soulblight Gravelords) et la runemarque Minion (Minion) égal à la valeur de cette habileté à 6\" ou moins de ce combattant. Ces combattants peuvent chacun effectuer une action de déplacement supplémentaire ou une action d'attaque supplémentaire (certains peuvent effectuer une action de déplacement supplémentaire et d'autres une action d'attaque supplémentaire).",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Bris de Tombe",
+      "type": "[Double]",
+      "body": "Chaque combattant allié possédant la runemarque Minion (Minion) et la runemarque Zondara's Gravebreakers (image2vector-2) qui est à 3\" ou moins d'un objectif peut effectuer une action d'attaque supplémentaire. Chaque autre combattant allié possédant la runemarque Zondara's Gravebreakers (image2vector-2) et la runemarque Minion (Minion) peut effectuer une action de déplacement supplémentaire.",
+      "icons": [
+        "table_5_icon_0.png",
+        "table_5_icon_1.png"
+      ]
+    },
+    {
+      "name": "Frappe Dévouée",
+      "type": "[Triple]",
+      "body": "Ajoutez 2 aux caractéristiques d'Attaques et de Force des actions d'attaque de mêlée effectuées par ce combattant cette activation tant que cette action d'attaque cible un combattant ennemi à 3\" ou moins d'un combattant allié possédant la runemarque Zondara's Gravebreakers (image2vector-2) et la runemarque Hero (Hero).",
+      "icons": [
+        "table_5_icon_2.png",
+        "table_5_icon_3.png"
+      ]
+    },
+    {
+      "name": "Dévotion Aveugle",
+      "type": "[Quad]",
+      "body": "Ce combattant et un combattant allié possédant la runemarque Zondara's Gravebreakers (image2vector-2) et la runemarque Agile (Agile) peuvent chacun effectuer soit une action de déplacement supplémentaire, soit une action d'attaque supplémentaire.",
+      "icons": [
+        "table_5_icon_4.png",
+        "table_5_icon_5.png"
+      ]
+    },
+    {
+      "name": "Sentinelle Insomniaque",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, les combattants alliés possédant à la fois la runemarque Sons of Velmorn (Sons of Velmorn) et la runemarque Hero (Hero) ne peuvent pas être ciblés tant qu'ils sont à 1\" ou moins de ce combattant.",
+      "icons": [
+        "table_6_icon_0.png",
+        "table_6_icon_1.png"
+      ]
+    },
+    {
+      "name": "Rivalité Fraternelle",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que si un autre combattant allié possédant à la fois la runemarque Sons of Velmorn (Sons of Velmorn) et la runemarque Minion (Minion) a effectué une action d'attaque ce round de bataille. Jusqu'à la fin de l'activation de ce combattant, ajoutez 2 à la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par ce combattant.",
+      "icons": [
+        "table_6_icon_2.png",
+        "table_6_icon_3.png"
+      ]
+    },
+    {
+      "name": "Commandement Mortel",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique de Force des actions d'attaque de mêlée effectuées par les combattants alliés visibles possédant à la fois la runemarque Sons of Velmorn (Sons of Velmorn) et la runemarque Minion (Minion) tant qu'ils sont à 8\" ou moins de ce combattant.",
+      "icons": [
+        "table_6_icon_4.png",
+        "table_6_icon_5.png"
+      ]
+    },
+    {
+      "name": "Arcs Crépitants",
+      "type": "[Double]",
+      "body": "Lancez un nombre de dés égal à la valeur de cette habileté. Pour chaque résultat de 5+, choisissez un combattant ennemi visible à 3\" ou moins de ce combattant. Infligez 1 point de dégâts à ce combattant pour chaque combattant allié possédant les runemarques de cette habileté à 3\" ou moins de ce combattant.",
+      "icons": [
+        "table_7_icon_0.png",
+        "table_7_icon_1.png"
+      ]
+    },
+    {
+      "name": "Marionnettisme Sinistre",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié possédant à la fois les runemarques Exiled Dead (The Exiled Dead) et Bulwark (Bulwark) et qui n'a pas encore été activé ce round de bataille. Vous pouvez activer ce combattant immédiatement après la fin de l'activation de ce combattant.",
+      "icons": [
+        "table_7_icon_2.png",
+        "table_7_icon_3.png"
+      ]
+    },
+    {
+      "name": "Amplificateur Dynamique",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique d'Attaques des actions d'attaque avec une caractéristique de Portée de 3 ou moins effectuées par les combattants alliés visibles possédant à la fois les runemarques Exiled Dead (The Exiled Dead) et Frenzied (Frenzied) tant qu'ils sont à 9\" ou moins de ce combattant.",
+      "icons": [
+        "table_7_icon_4.png",
+        "table_7_icon_5.png"
+      ]
+    },
+    {
+      "name": "L'Ivresse de la Chasse",
+      "type": "[Double]",
+      "body": "Si la prochaine action d'attaque effectuée par ce combattant cette activation cible un combattant ennemi ayant des points de dégâts qui lui sont infligés, ajoutez 2 aux caractéristiques d'Attaques et de Force de cette action d'attaque.",
+      "icons": [
+        "table_8_icon_0.png"
+      ]
+    },
+    {
+      "name": "Leurre Diabolique",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 aux points de dégâts infligés par chaque coup critique des actions d'attaque effectuées par les combattants alliés qui ciblent un combattant ennemi à 6\" ou moins de ce combattant.",
+      "icons": [
+        "table_8_icon_1.png",
+        "table_8_icon_2.png"
+      ]
+    },
+    {
+      "name": "Charge Terrifiante",
+      "type": "[Triple]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il y a un combattant ennemi visible à 6\" ou moins de lui. Ce combattant effectue une action de déplacement supplémentaire et doit finir plus près du combattant ennemi visible le plus proche qu'il ne l'était au début de cette action de déplacement.",
+      "icons": [
+        "table_9_icon_0.png"
+      ]
+    },
+    {
+      "name": "Guidance Spirituelle",
+      "type": "[Quad]",
+      "body": "Choisissez l'un des effets suivants : • Ajoutez 1 aux caractéristiques d'Attaques et de Dégâts des armes de mêlée de ce combattant jusqu'à la fin de son activation. • Ajoutez 3 à la caractéristique de Mouvement de ce combattant jusqu'à la fin de son activation et ce combattant possède la runemarque Fly (Fly) jusqu'à la fin de son activation.",
+      "icons": [
+        "table_10_icon_0.png"
+      ]
+    },
+    {
+      "name": "Expertise Arcanique",
+      "type": "[Triple]",
+      "body": "Choisissez un autre combattant allié visible possédant les runemarques Hollow Blades (The Blades of the Hollow King) et Hero (Hero) à 6\" ou moins de ce combattant. Cet autre combattant peut utiliser les habiletés « Ruée », « Assaut » ou « Répit » une fois durant sa prochaine activation ce round de bataille sans avoir besoin ni utiliser de dés d'habileté. Cette habileté ne compte pas dans le nombre d'habiletés que ce combattant peut utiliser durant cette activation.",
+      "icons": [
+        "table_10_icon_1.png",
+        "table_10_icon_2.png"
+      ]
+    },
+    {
+      "name": "Tueur Gracieux",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant ennemi à 3\" ou moins de ce combattant. Placez ce combattant à 1\" ou moins de ce combattant ennemi. Après la dernière action de ce combattant cette activation, vous pouvez choisir un point à 3\" ou moins de ce combattant. Placez ce combattant aussi près que possible de ce point et à plus de 1\" de tous les combattants ennemis.",
+      "icons": [
+        "table_10_icon_3.png",
+        "table_10_icon_4.png"
+      ]
+    }
+  ]
+}

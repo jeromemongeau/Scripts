@@ -1,0 +1,79 @@
+{
+  "index": "102.2",
+  "name": "Fish King's Ascension",
+  "edition": "fh",
+  "parent": "77",
+  "parentSections": [
+    [
+      "131.2"
+    ]
+  ],
+  "monsters": [
+    "night-demon"
+  ],
+  "rules": [
+    {
+      "round": "true",
+      "always": true,
+      "once": true,
+      "note": "Read %data.section:184.5%",
+      "figures": [
+        {
+          "identifier": {
+            "type": "monster",
+            "edition": "fh",
+            "name": "night-demon"
+          },
+          "type": "dead"
+        }
+      ]
+    },
+    {
+      "round": "true",
+      "always": true,
+      "once": true,
+      "sections": [
+        "165.2"
+      ],
+      "figures": [
+        {
+          "identifier": {
+            "type": "monster",
+            "name": "fish-king",
+            "health": "[Math.ceil(H/4)]"
+          },
+          "type": "present"
+        },
+        {
+          "identifier": {
+            "type": "monster",
+            "name": "fish-king"
+          },
+          "type": "setHp",
+          "value": "[Math.ceil(H/4)]"
+        }
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "roomNumber": 2,
+      "initial": true,
+      "monster": [
+        {
+          "name": "night-demon",
+          "type": "normal"
+        },
+        {
+          "name": "night-demon",
+          "type": "normal"
+        },
+        {
+          "name": "night-demon",
+          "player3": "normal",
+          "player4": "elite"
+        }
+      ]
+    }
+  ]
+}

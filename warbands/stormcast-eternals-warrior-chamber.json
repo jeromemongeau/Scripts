@@ -1,0 +1,137 @@
+{
+  "warband": "Stormcast Eternals Warrior Chamber",
+  "slug": "stormcast-eternals-warrior-chamber",
+  "cards": [
+    {
+      "name": "Furious Avengers",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if there is another friendly fighter within 6\" of this fighter with 1 or more damage points allocated to them. This fighter makes a bonus move action.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Lay Low the Tyrants",
+      "type": "[Double]",
+      "body": "Until the end of this fighter's activation, add 1 to the Attacks and Strength characteristics of melee attack actions made by this fighter that target an enemy fighter with a Wounds characteristic of 15 or more.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Sigmarite Shield Bash",
+      "type": "[Double]",
+      "body": "Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter and roll a dice. On a roll of 3+, allocate a number of damage points to that fighter equal to the value of this ability.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Wings of Divine Life",
+      "type": "[Double]",
+      "body": "Add 3 to this fighter's Move characteristic for their next move action in this activation.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Darting Attack",
+      "type": "[Triple]",
+      "body": "This fighter makes a bonus attack action. Then, they can make a bonus disengage action.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Earth-shattering Blow",
+      "type": "[Quad]",
+      "body": "This fighter makes a bonus attack action. In addition, add half the value of this ability (rounding up) to the damage points allocated to enemy fighters by each hit and critical hit from that attack action.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Warcloak's Storm Magic",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 6\" of this fighter and roll 2 dice. For each roll of 4-5, allocate 1 damage point to that fighter. For each roll of 6, allocate a number of damage points to that fighter equal to the value of this ability.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Staunch Defender",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, add 1 to the Toughness characteristic of friendly fighters while they are within 6\" of this fighter.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png"
+      ]
+    },
+    {
+      "name": "Lantern of Abjuration",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, subtract 1 from the value of abilities (to a minimum of 1) used by visible enemy fighters while they are within 9\" of this fighter.",
+      "icons": [
+        "table_3_icon_5.png",
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Battle-horn Thunderblast",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter within 12\" of this fighter that is on a platform. Roll a dice for that fighter and for each other enemy fighter within 6\" of that fighter. On a roll of 4+, allocate 3 damage points to the fighter being rolled for.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Warding Lantern",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, subtract 1 from the damage points allocated by each hit and critical hit (to a minimum of 1) from attack actions that target friendly fighters while they are within 6\" of this fighter.",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Lightning Storm",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter within 12\" and roll a number of dice equal to the value of this ability. For each roll of 2+, allocate 1 damage point to that fighter.",
+      "icons": [
+        "table_3_icon_14.png",
+        "table_3_icon_15.png",
+        "table_3_icon_16.png"
+      ]
+    },
+    {
+      "name": "Tempest Winds",
+      "type": "[Quad]",
+      "body": "Until the end of the battle round, add the value of this ability to the Move characteristic of friendly fighters while they make a move action that starts within 12\" of this fighter.",
+      "icons": [
+        "table_3_icon_17.png",
+        "table_3_icon_18.png",
+        "table_3_icon_19.png"
+      ]
+    },
+    {
+      "name": "Heroic Guard",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, subtract 1 from the damage points allocated by each hit and critical hit (to a minimum of 1) from attack actions that target this fighter.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "warband": "Stormcast Eternals Thunderstrike Stormcasts",
+  "slug": "stormcast-eternals-thunderstrike-stormcasts",
+  "cards": [
+    {
+      "name": "Blaze of Glory",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if they have 15 or more damage points allocated to them. This fighter makes a bonus attack action.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Soul-forged Guardians",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if they are within 3\" of a visible friendly fighter with the Hero (Hero) runemark. Remove a number of damage points allocated to that fighter up to the value of this ability. Then, allocate D3 damage points to this fighter.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Ordained Quest",
+      "type": "[Double]",
+      "body": "Pick an enemy fighter or an objective. Previous uses of this ability by any friendly fighter no longer have any effect and this ability cannot be used again until the enemy fighter you picked is taken down or you control the objective you picked.If you picked an enemy fighter, for the rest of the battle, add 1 to the Attacks characteristic of melee attack actions made by this fighter and friendly fighters with the Questor Soulsworn (Stormcast Eternals: Questor Soulsworn) runemark that target that enemy fighter.If you picked an objective, for the rest of the battle, this fighter and friendly fighters with the Questor Soulsworn (Stormcast Eternals: Questor Soulsworn) runemark each count as 1 additional fighter when determining which player controls that objective.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Guiding Lightning",
+      "type": "[Triple]",
+      "body": "A fighter can only use this ability after it has made a missile attack action in this activation. Until the end of the battle round, add 1 to the Attacks characteristic of attack actions that target the target of that attack action.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Darting Attack",
+      "type": "[Triple]",
+      "body": "This fighter makes a bonus attack action. Then, they can make a bonus disengage action.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Vanquish the Horde",
+      "type": "[Triple]",
+      "body": "Roll a dice for each visible enemy fighter within 3\" of this fighter. On a roll of 3-4, allocate 1 damage point to the fighter being rolled for. On a roll of 5+, allocate a number of damage points to the fighter being rolled for equal to the value of this ability.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Ride for Vengeance",
+      "type": "[Triple]",
+      "body": "For the rest of the battle round, add the number of friendly fighters with the Thunderstrike Stormcasts (Stormcast Eternals: Thunderstrike Stormcasts) runemark that are taken down and do not have the Beast (Beast) runemark to this fighter’s Move characteristic and the Attacks characteristic of melee attack actions made by this fighter.",
+      "icons": [
+        "table_2_icon_11.png",
+        "table_2_icon_12.png"
+      ]
+    },
+    {
+      "name": "Force of a Falling Star",
+      "type": "[Quad]",
+      "body": "This fighter makes a bonus move action. If this fighter finishes that move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points equal to double the value of this ability to that enemy fighter.",
+      "icons": [
+        "table_2_icon_13.png",
+        "table_2_icon_14.png"
+      ]
+    },
+    {
+      "name": "Shock and Awe",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by this fighter this activation. This fighter makes a bonus move action or a bonus attack action.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png"
+      ]
+    },
+    {
+      "name": "Plant the Banner of the Reforged",
+      "type": "[Double]",
+      "body": "Remove up to D3 damage points allocated to each friendly fighter within 6\" of this fighter (roll for each).",
+      "icons": [
+        "table_3_icon_2.png",
+        "table_3_icon_3.png",
+        "table_3_icon_4.png"
+      ]
+    },
+    {
+      "name": "Bolt from the Heavens",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 18\" of this fighter and roll a number of dice equal to half the value of this ability (rounding up). For each roll of 4+, allocate 3 damage points to that fighter.",
+      "icons": [
+        "table_3_icon_5.png",
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Purifying Incense",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, subtract 1 from the damage points allocated by each hit and critical hit (to a minimum of 1) from attack actions that target friendly fighters while they are within 6\" of this fighter.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Coordinated Strike",
+      "type": "[Triple]",
+      "body": "Pick a number of visible friendly fighters equal to half the value of this ability (rounding up) within 9\" of this fighter. Those fighters can each make a bonus move action or a bonus attack action (some can make a bonus move action and others can make a bonus attack action).",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Draw the Gaze of Sigmar",
+      "type": "[Quad]",
+      "body": "Pick a point on the battlefield that is visible to this fighter. Allocate a number of damage points equal to half the value of this ability (rounding up) to all enemy fighters within 3\" of that point.",
+      "icons": [
+        "table_3_icon_14.png",
+        "table_3_icon_15.png",
+        "table_3_icon_16.png"
+      ]
+    },
+    {
+      "name": "Lantern Astrala",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, subtract 2 from the value of abilities (to a minimum of 1) used by visible enemy fighters while they are within 9\" of this fighter.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png"
+      ]
+    },
+    {
+      "name": "Staggering Blow",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 1\" of this fighter. That enemy fighter must make a bonus disengage action. If they cannot do so, allocate D6 damage points to that enemy fighter instead.",
+      "icons": [
+        "table_4_icon_2.png",
+        "table_4_icon_3.png"
+      ]
+    },
+    {
+      "name": "Quick Volley",
+      "type": "[Triple]",
+      "body": "Add 2 to the Attacks characteristic of the next attack action made by this fighter that targets an enemy fighter more than 3\" away in this activation.",
+      "icons": [
+        "table_4_icon_4.png",
+        "table_4_icon_5.png"
+      ]
+    },
+    {
+      "name": "Aetherforce",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, add 1 to the Toughness characteristic of this fighter and add 2 to the Move characteristic of this fighter.",
+      "icons": [
+        "table_5_icon_0.png"
+      ]
+    },
+    {
+      "name": "Scouring Blows",
+      "type": "[Double]",
+      "body": "In the next melee attack action made by this fighter, critical hits are scored on a 5+ for that attack action.",
+      "icons": [
+        "table_5_icon_1.png",
+        "table_5_icon_2.png"
+      ]
+    },
+    {
+      "name": "Rushing Gales",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, friendly fighters with the Domitan's Stormcoven (Domitan's Stormcoven) runemark can fly when making move actions.",
+      "icons": [
+        "table_5_icon_3.png",
+        "table_5_icon_4.png"
+      ]
+    },
+    {
+      "name": "Electrokinetic Blast",
+      "type": "[Quad]",
+      "body": "Pick a point on the battlefield within 12\" of and visible to this fighter, and roll a number of dice equal to the value of this ability. For each roll of 4+, allocate D3 damage points to each enemy fighter within 3\" of that point.",
+      "icons": [
+        "table_5_icon_5.png",
+        "table_5_icon_6.png"
+      ]
+    },
+    {
+      "name": "Incisive Mind",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, each time an enemy fighter within 6\" of this fighter is activated, you can roll a dice. On a 4+, that fighter cannot use abilities that activation.",
+      "icons": [
+        "table_6_icon_0.png",
+        "table_6_icon_1.png"
+      ]
+    },
+    {
+      "name": "The Bigger They Are...",
+      "type": "[Triple]",
+      "body": "This fighter makes a bonus move action. That move action must end within 1\" of an enemy fighter that is within 3\" of another friendly fighter with the Thunderstrike Stormcasts runemark. If that enemy fighter has a higher Toughness characteristic than this fighter and/or has the Hero (Hero) runemark, this fighter can also make a bonus attack action.",
+      "icons": [
+        "table_6_icon_2.png",
+        "table_6_icon_3.png"
+      ]
+    },
+    {
+      "name": "Push to the Limit",
+      "type": "[Triple]",
+      "body": "Each other friendly fighter with the Thunderstrike Stormcasts (Stormcast Eternals: Thunderstrike Stormcasts) runemark that is within 6\" of this fighter and that has any damage points allocated to them can make a bonus move action or a bonus attack action. This cannot affect friendly fighters with the Beast (Beast) runemark.",
+      "icons": [
+        "table_6_icon_4.png",
+        "table_6_icon_5.png"
+      ]
+    },
+    {
+      "name": "Exacting Tutelage",
+      "type": "[Triple]",
+      "body": "Pick a visible friendly fighter with the Thunderstrike Stormcasts (Stormcast Eternals: Thunderstrike Stormcasts) runemark within 6\" of this fighter. Until the end of the battle round, add 2 to the Move characteristic of that fighter, add 2 to the Toughness characteristic of that fighter, and add 2 to the Attacks characteristic of the next melee attack action made by that fighter. This cannot affect friendly fighters with the Beast (Beast) runemark.",
+      "icons": [
+        "table_6_icon_6.png",
+        "table_6_icon_7.png"
+      ]
+    },
+    {
+      "name": "Reaper's Focus",
+      "type": "[Triple]",
+      "body": "This fighter gains a number of Focus Points equal to the value of this ability. Until the end of this fighter's activation, each time you roll to hit for a melee attack action made by this fighter, you can spend any number of Focus Points. For each Focus Point spent, count 1 hit scored from that attack action as a critical hit instead. All unspent Focus Points are lost at the end of this fighter's activation.",
+      "icons": [
+        "table_6_icon_8.png",
+        "table_6_icon_9.png"
+      ]
+    },
+    {
+      "name": "Unbreakable Defence",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, count each critical hit scored from each attack action that targets a friendly fighter with the Thunderstrike Stormcasts (Stormcast Eternals: Thunderstrike Stormcasts) runemark that is within 3\" of this fighter as a hit instead. This cannot affect friendly fighters with the Beast (Beast) runemark.",
+      "icons": [
+        "table_6_icon_10.png",
+        "table_6_icon_11.png"
+      ]
+    },
+    {
+      "name": "Spark of Invention",
+      "type": "[Triple]",
+      "body": "Pick a number of friendly fighters equal to half the value of this ability, rounded up, that are within 6\" of this fighter and that have the Thunderstrike Stormcasts (Stormcast Eternals: Thunderstrike Stormcasts) runemark. Until the end of the battle round, each time one of those fighters makes an attack action, you can pick one of the following effects: - Add 1 to the Strength characteristic of that fighter's weapons for that attack action.- Add 1 to the damage points allocated by each critical hit from that attack action.This fighter cannot affect friendly fighters with the Beast (Beast) runemark.",
+      "icons": [
+        "table_6_icon_12.png",
+        "table_6_icon_13.png"
+      ]
+    }
+  ]
+}

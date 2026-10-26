@@ -1,0 +1,126 @@
+{
+  "warband": "Ossiarch Bonereapers",
+  "slug": "ossiarch-bonereapers",
+  "cards": [
+    {
+      "name": "Nadirite Weapon",
+      "type": "[Double]",
+      "body": "Until the end of this fighter's activation, add 1 to the damage points allocated to enemy fighters by each hit and critical hit from melee attack actions made by this fighter.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Form Shieldwall",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, add 1 to the Toughness characteristic of friendly fighters with the Ossiarch Bonereapers (Ossiarch Bonereapers) faction runemark and the Bulwark (Bulwark) runemark while they are within 3\" of this fighter.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Hunt and Kill",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if there is a visible enemy fighter within 6\" of them. This fighter makes a bonus move action and must finish closer to the closest visible enemy fighter than they were at the start of that move action.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Deathrider Charge",
+      "type": "[Triple]",
+      "body": "Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points to that fighter equal to the value of this ability.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Unbridled Ferocity",
+      "type": "[Triple]",
+      "body": "This fighter makes a bonus move action.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Blade-strike Aspect",
+      "type": "[Quad]",
+      "body": "Until the end of this fighter's activation, add 3 to the Attacks characteristic of attack actions made by this fighter.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Endless Duty",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. This fighter makes a bonus move action or a bonus attack action.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Refined Creations",
+      "type": "[Double]",
+      "body": "Pick a visible friendly fighter with the Ossiarch Bonereapers (Ossiarch Bonereapers) faction runemark and the Fly (Fly) runemark within 3\" of this fighter. Until the end of the battle round, add half the value of this ability (rounding up) to the Attacks characteristic of the next melee attack action made by that fighter.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png"
+      ]
+    },
+    {
+      "name": "Soul-guide",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by visible friendly fighters while they are within 6\" of this fighter.",
+      "icons": [
+        "table_3_icon_5.png",
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Unstoppable Advance",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, add half the value of this ability (rounding up) to the Move characteristic of friendly fighters that are in the same battle group as this fighter.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png"
+      ]
+    },
+    {
+      "name": "The Boneshaper's Art",
+      "type": "[Triple]",
+      "body": "Remove up to D3 damage points allocated to each friendly fighter within 6\" of this fighter (roll for each).",
+      "icons": [
+        "table_3_icon_10.png",
+        "table_3_icon_11.png",
+        "table_3_icon_12.png"
+      ]
+    },
+    {
+      "name": "Soulreaper Scythe",
+      "type": "[Quad]",
+      "body": "Allocate a number of damage points equal to the value of this ability to all visible enemy fighters within 3\" of this fighter.",
+      "icons": [
+        "table_3_icon_13.png",
+        "table_3_icon_14.png",
+        "table_3_icon_15.png"
+      ]
+    },
+    {
+      "name": "Executioner's Strike",
+      "type": "[Quad]",
+      "body": "This fighter makes a bonus attack action. In addition, add 1 to the Attacks and Strength characteristics of that attack action.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png"
+      ]
+    }
+  ]
+}

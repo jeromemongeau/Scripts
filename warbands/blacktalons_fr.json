@@ -1,0 +1,42 @@
+{
+  "warband": "Blacktalons",
+  "slug": "blacktalons",
+  "cards": [
+    {
+      "name": "Tempête de Justice",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié visible avec la runemarque Blacktalons (Blacktalons) à un nombre de pouces de ce combattant égal à la valeur de cette habileté. Ce combattant effectue une action de déplacement supplémentaire ou une action d'attaque supplémentaire.",
+      "icons": [
+        "table_2_icon_0.png",
+        "table_2_icon_1.png"
+      ]
+    },
+    {
+      "name": "Tir en Pleine Tête",
+      "type": "[Triple]",
+      "body": "Ajoutez la valeur de cette habileté aux points de dégâts infligés aux combattants ennemis par chaque touche et coup critique de la prochaine action d'attaque à distance effectuée par ce combattant lors de cette activation.",
+      "icons": [
+        "table_2_icon_2.png",
+        "table_2_icon_3.png"
+      ]
+    },
+    {
+      "name": "Brume Marine Nébuleuse",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, soustrayez 1 de la caractéristique d'Attaques (jusqu'à un minimum de 1) des actions d'attaque effectuées par les combattants ennemis tant qu'ils sont à 6\" ou moins de ce combattant.",
+      "icons": [
+        "table_2_icon_4.png",
+        "table_2_icon_5.png"
+      ]
+    },
+    {
+      "name": "Chevaucheur de Vent",
+      "type": "[Quad]",
+      "body": "Un combattant ne peut utiliser cette habileté que si un combattant ennemi a été mis hors de combat par une action d'attaque effectuée par lui lors de cette activation. Retirez ce combattant du champ de bataille, puis placez ce combattant sur une plateforme ou le sol du champ de bataille, à plus de 6\" de tous les combattants ennemis. Vous pouvez soustraire la valeur de cette habileté de ces 6\", jusqu'à un minimum de 0.",
+      "icons": [
+        "table_2_icon_6.png",
+        "table_2_icon_7.png"
+      ]
+    }
+  ]
+}

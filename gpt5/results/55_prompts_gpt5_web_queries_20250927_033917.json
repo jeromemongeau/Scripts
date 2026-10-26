@@ -1,0 +1,58 @@
+{
+  "source": "55_prompts_specifiques",
+  "model": "gpt-5",
+  "batch_size": 5,
+  "workers": 5,
+  "count": 3,
+  "items": [
+    {
+      "index": 1,
+      "prompt": "Je planifie d'assister au Festival Country de Gatineau en 2025 avec mes parents âgés (70+). Crée un guide complet pour notre visite, incluant les meilleures options de stationnement pour personnes à mobilité réduite, des suggestions d'hôtels calmes à proximité, et un classement des artistes présents du plus traditionnel au plus \"nouvelle country\".",
+      "model": "gpt-5",
+      "queries": [
+        "Festival Country de Gatineau 2025 site officiel",
+        "Festival country du Grand Gatineau 2025",
+        "Gatineau Country Festival 2025 lineup",
+        "Festival country Gatineau accessibilite stationnement mobilite re9duite",
+        "Festival Country de Gatineau 2024 programme artistes",
+        "Hf4tels calmes pre8s du site du Festival Country de Gatineau",
+        "Of9 a lieu le Festival Country de Gatineau",
+        "Festival Country Gatineau 2025 dates billets"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:39:33.971227Z"
+    },
+    {
+      "index": 2,
+      "prompt": "Je suis photographe amateur et je souhaite assister à mon premier Pow Wow au Québec en 2025. Dresse une liste des 3 Pow Wows les plus visuellement impressionnants (costumes, danseurs, lieu), en précisant pour chacun les règles d'étiquette concernant la prise de photos et les moments à ne surtout pas manquer.",
+      "model": "gpt-5",
+      "queries": [
+        "Kahnawake Pow Wow 2025 Echoes of a Proud Nation dates photography etiquette",
+        "Wendake International Pow Wow 2025 dates photo policy",
+        "Kitigan Zibi Pow Wow 2025 dates photography rules",
+        "Odanak Pow Wow 2025 dates photo etiquette",
+        "Pow wow photography etiquette Quebec",
+        "Listuguj Pow Wow 2025 dates photography"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:39:33.971227Z"
+    },
+    {
+      "index": 3,
+      "prompt": "Nous sommes une famille avec des enfants de 8 et 12 ans. Pour l'édition 2025 du festival Nuits d'Afrique, crée un itinéraire familial de 2 jours qui maximise les activités gratuites en plein air, incluant des ateliers pour enfants, des spectacles adaptés et des suggestions de restaurants de cuisine du monde abordables dans le Quartier des Spectacles.",
+      "model": "gpt-5",
+      "queries": [
+        "Nuits d'Afrique 2025 programmation site officiel",
+        "Festival International Nuits d'Afrique 2025 dates village gratuit Quartier des spectacles",
+        "Nuits d'Afrique 2025 ateliers enfants programmation famille",
+        "Nuits d'Afrique site extérieur gratuit Village 2025 horaires spectacles gratuits",
+        "Quartier des Spectacles restaurants abordables cuisine du monde famille",
+        "Montreal family-friendly cheap eats Quartier des Spectacles world cuisine",
+        "Festival International Nuits d'Afrique plan du site village 2025 Sainte-Catherine",
+        "Nuits d'Afrique 2025 schedule outdoor stage Esplanade Tranquille Place des Arts"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:39:33.971227Z"
+    }
+  ]
+}

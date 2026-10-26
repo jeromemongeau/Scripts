@@ -1,0 +1,64 @@
+{
+  "index": "123.1",
+  "name": "Black Memories",
+  "edition": "fh",
+  "parent": "121",
+  "parentSections": [
+    [
+      "76.2"
+    ]
+  ],
+  "monsters": [
+    "augmented-mindthief",
+    "large-vermling-scout"
+  ],
+  "rules": [
+    {
+      "round": "true",
+      "always": true,
+      "once": true,
+      "sections": [
+        "108.3"
+      ],
+      "figures": [
+        {
+          "identifier": {
+            "type": "monster",
+            "name": "augmented-mindthief",
+            "health": "[Math.floor(H/2)]"
+          },
+          "type": "present"
+        },
+        {
+          "identifier": {
+            "type": "monster",
+            "name": "augmented-mindthief"
+          },
+          "type": "setHp",
+          "value": "H/2"
+        }
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "roomNumber": 4,
+      "initial": true,
+      "monster": [
+        {
+          "name": "augmented-mindthief",
+          "type": "boss"
+        },
+        {
+          "name": "large-vermling-scout",
+          "player3": "normal",
+          "player4": "normal"
+        },
+        {
+          "name": "large-vermling-scout",
+          "player4": "normal"
+        }
+      ]
+    }
+  ]
+}

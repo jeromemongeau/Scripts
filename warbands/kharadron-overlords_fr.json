@@ -1,0 +1,144 @@
+{
+  "warband": "Kharadron Overlords",
+  "slug": "kharadron-overlords",
+  "cards": [
+    {
+      "name": "Fortitude Ancestrale",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique de Robustesse de ce combattant.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Maîtrise des Cieux",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, ajoutez 1 aux points de dégâts infligés aux combattants ennemis possédant la runemarque Fly (Fly) par chaque touche et coup critique des actions d'attaque effectuées par ce combattant.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Permettez-moi de Rectifier…",
+      "type": "[Double]",
+      "body": "Les combattants ennemis ne peuvent pas utiliser d'habiletés ou de réactions jusqu'à la prochaine fois qu'un combattant allié est activé lors de ce round de bataille ou jusqu'à la fin du round de bataille, selon ce qui survient en premier.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Endrinpack Léger",
+      "type": "[Double]",
+      "body": "Ce combattant effectue une action de déplacement supplémentaire de 3\". S'il est à 1\" ou moins d'un combattant ennemi, il effectue à la place une action de déplacement supplémentaire de 10\" et peut traverser les combattants ennemis lors de ce déplacement.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Pistolet de Repérage",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi ou un objectif à 6\" ou moins de ce combattant comme cible. Pour le reste du round de bataille, soustrayez 1 de la robustesse des combattants ennemis tant qu'ils sont à 3\" ou moins de la cible et visibles par celle-ci.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Gardez vos Distances",
+      "type": "[Triple]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il est à 3\" ou moins d'un combattant ennemi. Ce combattant effectue une action de désengagement supplémentaire.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Lance-grappin",
+      "type": "[Triple]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il est à plus de 3\" de tout combattant ennemi. Choisissez un point situé sur un obstacle et à 20\" ou moins de ce combattant. Retirez ce combattant du champ de bataille, puis placez ce combattant sur une plateforme ou le sol du champ de bataille, entièrement à 3\" ou moins du point choisi.",
+      "icons": [
+        "table_2_icon_11.png",
+        "table_2_icon_12.png"
+      ]
+    },
+    {
+      "name": "Charges à Retardement",
+      "type": "[Quad]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il est à 3\" ou moins d'un combattant ennemi. Infligez un nombre de points de dégâts égal à la valeur de cette habileté aux combattants ennemis à 1\" ou moins de ce combattant. Ensuite, ce combattant effectue une action de désengagement supplémentaire ou une action de déplacement supplémentaire.",
+      "icons": [
+        "table_2_icon_13.png",
+        "table_2_icon_14.png"
+      ]
+    },
+    {
+      "name": "Endrinharness Surpuissant",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, ajoutez 1 aux caractéristiques de Force et d'Attaques des actions d'attaque de mêlée effectuées par ce combattant.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Drillbill Harceleur",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi à 20\" ou moins de ce combattant. Jusqu'à la fin du round de bataille, ce combattant ne peut pas effectuer d'actions de désengagement.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Combattre pour le Profit",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par les combattants alliés tant qu'ils sont à 3\" ou moins de ce combattant. Si ce combattant transporte un trésor ou est à 3\" ou moins d'un objectif, ajoutez 1 à la caractéristique d'Attaques de toutes les actions d'attaque effectuées par ces combattants à la place.",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Isolement Atmosphérique",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, soustrayez 1 de la caractéristique d'Attaques (jusqu'à un minimum de 1) des actions d'attaque effectuées par les combattants ennemis tant qu'ils sont à 6\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Protection du Vide",
+      "type": "[Triple]",
+      "body": "Cette unité ne peut pas être affectée par les habiletés ennemies jusqu'au début de sa prochaine activation. De plus, pour le reste du round de bataille, ajoutez 2 aux caractéristiques de Dégâts des actions d'attaque de cette unité si la cible possède les runemarques Mystic (Mystic) et/ou Priest (Priest).",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Tempête d'Aether",
+      "type": "[Quad]",
+      "body": "Choisissez un combattant ennemi visible et lancez un nombre de dés égal à la valeur de cette habileté. Pour chaque résultat de 3+, infligez 3 points de dégâts à ce combattant.",
+      "icons": [
+        "table_3_icon_14.png",
+        "table_3_icon_15.png",
+        "table_3_icon_16.png"
+      ]
+    },
+    {
+      "name": "Gagner la Reconnaissance",
+      "type": "[Triple]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il est à 6\" ou moins d'un Bjorgen Thundrik allié visible et que c'est le troisième round de bataille ou un round ultérieur. Ce combattant peut effectuer une action d'attaque supplémentaire.",
+      "icons": [
+        "table_4_icon_0.png"
+      ]
+    }
+  ]
+}

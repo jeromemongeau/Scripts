@@ -1,0 +1,1352 @@
+{
+  "source_file": "recherche.md",
+  "model": "gpt-4o",
+  "batch_size": 5,
+  "workers": 5,
+  "count": 147,
+  "enhancement_criteria": {
+    "structure": [
+      "Persona inventé (profil détaillé : âge, profession, situation, motivations)",
+      "Contexte inventé (2-3 phrases décrivant une situation spécifique)",
+      "Prompt original enrichi avec les intentions JTBD",
+      "2-3 questions que l'utilisateur pourrait se poser"
+    ],
+    "jtbd_dimensions": [
+      "Fonctionnelle",
+      "Émotionnelle",
+      "Sociale",
+      "Contextuelle",
+      "Prospective",
+      "Identitaire",
+      "Transitoire",
+      "Symbolique",
+      "Opportuniste"
+    ],
+    "max_characters": 750
+  },
+  "items": [
+    {
+      "index": 1,
+      "original_prompt": "quoi faire",
+      "enhanced_prompt": "**Persona :** Claire, 32 ans, chargée de projet marketing, vit à Paris. Elle cherche à raviver sa créativité au travail et améliorer son développement personnel.\n\n**Contexte :** Claire a récemment assisté à une conférence sur l'innovation et se sent inspirée, mais confuse sur les prochaines étapes pour appliquer ces idées dans sa carrière.\n\n**Prompt amélioré :** \"Comment intégrer des techniques innovantes pour booster ma créativité et progression professionnelle? Je veux aussi être reconnue pour mon originalité et anticiper les tendances du marketing.\"\n\n**Questions :** Quels ateliers de créativité puis-je suivre? Comment être perçue comme un leader d'innovation dans mon équipe? Comment assurer un équilibre entre ambitions personnelles et...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:18.421824Z"
+    },
+    {
+      "index": 2,
+      "original_prompt": "activités",
+      "enhanced_prompt": "**Persona :** Marie, 34 ans, enseignante en primaire, mère de deux enfants. Soucieuse de créer du contenu éducatif et interactif pour ses élèves tout en motivant ses enfants à explorer de nouvelles activités.\n\n**Contexte :** Cherchant à pallier au confinement, Marie désire organiser des ateliers ludiques et instructifs à la maison et à distance pour garder l'engagement des enfants.\n\n**Prompt enrichi :** \"Activités interactives pour stimuler l'apprentissage ludique chez les enfants de 6 à 10 ans, intégrant créativité et éducation, tout en renforçant le lien social via des projets collaboratifs.\"\n\n**Questions :** Quelles activités garantissent un développement équilibré à la maison ? Comment intégrer la technologie sans distractions excess...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:18.422824Z"
+    },
+    {
+      "index": 3,
+      "original_prompt": "activité a faire",
+      "enhanced_prompt": "**Persona :** Clara, 32 ans, architecte, vient de s'installer dans une nouvelle ville pour un projet d'un an. Célibataire, elle cherche à se faire des amis et à découvrir la région.\n\n**Contexte :** Clara a un week-end libre et souhaite profiter au maximum de ce temps pour explorer sa nouvelle ville et rencontrer de nouvelles personnes.\n\n**Prompt amélioré :** \"Quelles activités enrichissantes et sociales puis-je faire ce week-end qui m'aideraient à découvrir [nom de la ville] ?\"\n\n**Questions :** \n1. \"Quelles activités m'aideraient à rencontrer des gens partageant les mêmes centres d'intérêt ?\"\n2. \"Comment puis-je me sentir intégrée plus rapidement dans cette nouvelle communauté ?\"",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 688,
+      "created_at": "2025-09-29T18:43:18.422824Z"
+    },
+    {
+      "index": 4,
+      "original_prompt": "quoi faire aujourd'hui",
+      "enhanced_prompt": "- Persona : Clara, 34 ans, architecte d'intérieur freelance, vit seule à Lyon. Curieuse et créative, elle cherche à maximiser ses journées libres pour s'enrichir culturellement et socialement.\n\n- Contexte : Un samedi, après une semaine chargée, Clara n'a pas de rendez-vous client. Le soleil brille et elle hésite entre explorer un quartier, visiter une expo ou se détendre au parc.\n\n- Prompt enrichi : \"Idées d'activités enrichissantes à Lyon aujourd'hui pour une architecte d'intérieur passionnée par l'innovation et la découverte.\"\n\n- Questions : Quelles expositions sont actuellement en ville ? Quels événements créatifs ou rencontres professionnels ont lieu ce weekend ? Où puis-je découvrir de nouvelles inspirations design ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 731,
+      "created_at": "2025-09-29T18:43:18.422824Z"
+    },
+    {
+      "index": 5,
+      "original_prompt": "quoi faire en fin de semaine",
+      "enhanced_prompt": "**Persona** : Claire, 32 ans, chef de projet en marketing digital, célibataire, vit à Lyon. Elle cherche à équilibrer sa vie professionnelle intense avec des loisirs enrichissants et à élargir son réseau social.\n\n**Contexte** : Après une semaine de travail stressante, Claire souhaite se détendre et retrouver des amis, tout en découvrant de nouvelles activités locales.\n\n**Prompt amélioré** : \"Quelles activités enrichissantes et sociales puis-je faire ce week-end à Lyon pour me détendre après une semaine chargée?\"\n\n**Questions** : Quelles nouvelles expériences pourrais-je essayer? Y a-t-il des événements où je pourrais rencontrer des gens partageant mes intérêts?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 669,
+      "created_at": "2025-09-29T18:43:18.422824Z"
+    },
+    {
+      "index": 6,
+      "original_prompt": "quoi faire ce week end",
+      "enhanced_prompt": "**Persona :** Thomas, 32 ans, analyste financier à Lyon, célibataire. Il cherche à équilibrer vie professionnelle intense et moments personnels enrichissants.  \n**Contexte :** Thomas a récemment terminé un projet exigeant et ressent le besoin de décompresser. Il souhaite explorer de nouvelles activités pour se détendre et socialiser, tout en découvrant les opportunités culturelles offertes par Lyon.  \n**Prompt enrichi :** \"Quelles activités de loisirs ou culturelles puis-je découvrir à Lyon ce week-end pour me ressourcer et élargir mon réseau social ?\"  \n**Questions :** Quelles sont les nouvelles expositions en ville ? Y a-t-il des événements gratuits ce week-end ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 673,
+      "created_at": "2025-09-29T18:43:22.433281Z"
+    },
+    {
+      "index": 7,
+      "original_prompt": "activités montreal",
+      "enhanced_prompt": "**Persona** : Thomas, 34 ans, développeur web, habite à Toronto, visite Montréal pour une conférence technologique. Passionné par la culture, il veut explorer la ville pour écrire un article sur son blog. \n\n**Contexte** : Pendant un jour libre avant la conférence, Thomas souhaite découvrir des endroits attirant aussi bien les locaux que les touristes et élargir son réseau professionnel.\n\n**Prompt amélioré** : \"Quelles activités culturelles et communautaires à Montréal mêlent innovation et tradition, idéales pour quelqu'un cherchant à se connecter avec la scène tech locale et à enrichir son blog ?\"\n\n**Questions** : Quelles activités rendent Montréal unique ? Où rencontrer des professionnels locaux en technologie ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 722,
+      "created_at": "2025-09-29T18:43:22.433281Z"
+    },
+    {
+      "index": 8,
+      "original_prompt": "quoi faire a montreal",
+      "enhanced_prompt": "- **Persona inventé** : Claire, 29 ans, graphiste freelance, récemment installée à Montréal, cherche à s'intégrer socialement et enrichir ses expériences culturelles.\n  \n- **Contexte inventé** : Claire a un week-end de libre après un mois chargé. Elle veut découvrir des activités pour se faire de nouveaux amis et s'inspirer pour ses futurs projets créatifs.\n\n- **Prompt enrichi** : \"Quelque chose à faire à Montréal pour une nouvelle résidente cherchant à explorer la culture locale et rencontrer d'autres créatifs.\"\n\n- **Questions** : \n  1. Où se trouvent les meilleurs ateliers artistiques ou expositions que je pourrais visiter ?\n  2. Quels événements sont populaires pour rencontrer d'autres passionnés d'art ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 716,
+      "created_at": "2025-09-29T18:43:22.433281Z"
+    },
+    {
+      "index": 9,
+      "original_prompt": "activité à faire à montréal",
+      "enhanced_prompt": "**Persona :** Charlotte, 28 ans, chef de projet marketing résidant à Paris en voyage professionnel à Montréal. Passionnée de culture et de découvertes locales, elle souhaite optimiser son temps libre.\n\n**Contexte :** Après une journée de réunions, Charlotte a deux soirées libres à Montréal et veut vivre une expérience mémorable, alliant découverte culturelle et détente.\n\n**Prompt enrichi :** \"Activités culturelles uniques à faire à Montréal pour une soirée immersive, permettant de découvrir la ville tout en se détendant.\"\n\n**Questions :** Quels lieux offrent une vraie immersion dans la culture locale ? Y a-t-il des événements spéciaux pendant mon séjour ? Comment puis-je rencontrer des résidents pour échanger sur la culture locale ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 742,
+      "created_at": "2025-09-29T18:43:22.433281Z"
+    },
+    {
+      "index": 10,
+      "original_prompt": "activité quebec",
+      "enhanced_prompt": "**Persona** : Claire, 34 ans, architecte, récemment installée à Québec avec son conjoint, recherche des moyens pour mieux connaître sa région et intégrer la communauté locale.\n\n**Contexte** : Ayant emménagé il y a un mois, Claire souhaite explorer les activités culturelles et récréatives pour se sentir plus connectée à sa nouvelle ville et développer un réseau social.\n\n**Prompt enrichi** : \"Activités à Québec pour nouvelles résidents cherchant à explorer la ville, rencontrer des gens et s'intégrer à la communauté.\"\n\n**Questions** : Quels événements locaux pourraient m'aider à rencontrer des professionnels de mon domaine ? Quelles activités sont idéales pour découvrir la culture québécoise authentique ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 711,
+      "created_at": "2025-09-29T18:43:22.433281Z"
+    },
+    {
+      "index": 11,
+      "original_prompt": "quoi faire à québec",
+      "enhanced_prompt": "- **Persona:** Stéphanie, 34 ans, architecte à Montréal, récemment divorcée, cherchant à revivre par de nouvelles expériences et renforcer son réseau social.\n- **Contexte:** Stéphanie voyage seule à Québec pour le week-end. Elle souhaite explorer la ville tout en rencontrant des locaux et découvrir ce qui fait l’essence de Québec durant cette période.\n- **Prompt enrichi:** \"Quels événements et lieux découvrir à Québec pour s’immerger culturellement et rencontrer des personnes partageant mes intérêts architecturaux et artistiques?\"\n- **Questions:** Quels sont les endroits incontournables pour un architecte? Où rencontrer des gens partageant ma passion pour l'art? Quelles opportunités culturelles saisir ce week-end?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 723,
+      "created_at": "2025-09-29T18:43:25.887643Z"
+    },
+    {
+      "index": 12,
+      "original_prompt": "activités ville de québec",
+      "enhanced_prompt": "**Persona :** Sophie, 34 ans, consultante en marketing, vit à Montréal. Passionnée par la culture et toujours à la recherche de nouvelles expériences pour s'enrichir personnellement et professionnellement.\n\n**Contexte :** En déplacement pour affaires à Québec pour la première fois, Sophie souhaite profiter d'activités culturelles et sociales durant son temps libre pour élargir ses horizons.\n\n**Prompt enrichi :** \"Quelles activités culturelles et sociales peuvent enrichir mon séjour à Québec ?\"\n\n**Questions :** \n1. Quels événements locaux devraient attirer mon attention en tant que consultante en marketing ?\n2. Quelles expériences mémorables pourrais-je partager à mon retour à Montréal ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 695,
+      "created_at": "2025-09-29T18:43:25.887643Z"
+    },
+    {
+      "index": 13,
+      "original_prompt": "activité chicoutimi",
+      "enhanced_prompt": "**Persona** : Léa, 35 ans, directrice marketing, récemment mutée à Chicoutimi, souhaite s'immerger culturellement et socialement localement.\n\n**Contexte** : Ayant quitté Montréal pour Chicoutimi, Léa cherche à découvrir des activités locales pour rencontrer de nouvelles personnes et explorer la culture régionale durant son premier week-end libre.\n\n**Prompt enrichi** : \"Quelles activités culturelles ou sociales enrichissantes puis-je découvrir à Chicoutimi pour m'intégrer et me divertir ce week-end ?\"\n\n**Questions** : \n1. Quelles sont les activités incontournables pour les nouveaux arrivants ?\n2. Y a-t-il des groupes d'expatriés ou de networking à rejoindre ?\n3. Quels événements offrent des opportunités de réseautage efficace ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 736,
+      "created_at": "2025-09-29T18:43:25.887643Z"
+    },
+    {
+      "index": 14,
+      "original_prompt": "quoi faire au saguenay",
+      "enhanced_prompt": "**Persona** : Lucie, 32 ans, graphiste à Montréal, est passionnée par la photographie de paysages naturels. Elle souhaite se ressourcer et découvrir de nouveaux horizons pour nourrir sa créativité.\n\n**Contexte** : Lucie a pris un week-end prolongé pour s'évader de sa routine urbaine et explorer le Saguenay pour la première fois, espérant capturer des clichés inspirants.\n\n**Prompt enrichi** : \"Quelles activités et paysages incontournables découvrir au Saguenay pour s'immerger pleinement dans la nature et stimuler ma créativité photographique ?\"\n\n**Questions** : Quels sites offrent les meilleures vues panoramiques ? Y a-t-il des événements culturels locaux ce week-end ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 676,
+      "created_at": "2025-09-29T18:43:25.887643Z"
+    },
+    {
+      "index": 15,
+      "original_prompt": "activité lac st jean",
+      "enhanced_prompt": "**Persona inventé :**  \nJulie, 34 ans, architecte, mère célibataire de deux enfants. Elle souhaite passer un week-end mémorable en famille pour se ressourcer et renforcer les liens.\n\n**Contexte inventé :**  \nJulie planifie une escapade au Lac St-Jean pour profiter de la beauté naturelle et des activités ludiques. Avec un emploi du temps chargé, elle veut optimiser ce séjour pour offrir à ses enfants des souvenirs inoubliables.\n\n**Prompt enrichi :**  \n\"Recherche d'activités familiales au Lac St-Jean pour un week-end ressourçant, alliant détente et moments de complicité avec mes enfants.\"\n\n**Questions :**  \n1. Quelles activités éducatives ou culturelles sont disponibles ?  \n2. Comment allouer du temps à la détente et à l'aventure ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 739,
+      "created_at": "2025-09-29T18:43:25.887643Z"
+    },
+    {
+      "index": 16,
+      "original_prompt": "activités laurentides",
+      "enhanced_prompt": "**Persona :** Lucie, 34 ans, architecte d'intérieur, célibataire, vit à Montréal. Elle cherche à découvrir de nouvelles activités pour se ressourcer et élargir ses horizons culturels.\n\n**Contexte :** C'est la fin de semaine, Lucie vient de terminer un gros projet de design et souhaite se reconnecter avec la nature et découvrir de nouvelles expériences dans la région des Laurentides.\n\n**Prompt enrichi :** \"Quelles activités originales et revitalisantes sont disponibles dans les Laurentides pour quelqu'un cherchant à se ressourcer et se stimuler culturellement ?\"\n\n**Questions :** Où puis-je trouver des ateliers artistiques en plein air ? Quelles sont les meilleures randonnées avec vue panoramique ? Y a-t-il des événements culturels intéres...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:29.740671Z"
+    },
+    {
+      "index": 17,
+      "original_prompt": "quoi faire dans les laurentides",
+      "enhanced_prompt": "**Persona :** Claire, 34 ans, graphiste freelance vivant à Montréal, cherche à se ressourcer après une période de stress intense. Passionnée de nature, elle souhaite se reconnecter avec l'environnement.\n\n**Contexte :** Claire a pris quelques jours de congé et veut explorer les Laurentides pour une pause revitalisante. Elle espère aussi se ressourcer et découvrir de nouvelles activités pour élargir ses horizons.\n\n**Prompt enrichi :** \"Que faire dans les Laurentides pour se détendre et explorer de nouvelles activités en pleine nature tout en ressentant un sentiment de paix intérieure et en étant inspirée par de beaux paysages ?\"\n\n**Questions :** Quelles activités permettent de vraiment déconnecter ? Y a-t-il des lieux secrets peu connus à ...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:29.740671Z"
+    },
+    {
+      "index": 18,
+      "original_prompt": "activité saint sauveur",
+      "enhanced_prompt": "**Persona inventé :** Sophie, 35 ans, graphiste freelance, habite Paris. Elle a récemment décidé de passer un week-end en retraite à Saint-Sauveur pour se ressourcer et booster sa créativité.\n\n**Contexte inventé :** Sophie cherche des activités à Saint-Sauveur qui allient détente et inspiration artistique. Elle veut s'évader de son quotidien stressant tout en découvrant de nouvelles perspectives créatives.\n\n**Prompt enrichi :** Activités à Saint-Sauveur pour éveiller la créativité et se détendre. Cherche expériences artistiques et naturelles pour recharger son inspiration.\n\n**Questions :**\n1. Quelles activités offrent à la fois relaxation et stimulation créative ?\n2. Comment intégrer ces expériences pour améliorer mon portfolio ?\n3. Quel...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:29.740671Z"
+    },
+    {
+      "index": 19,
+      "original_prompt": "activité montérégie",
+      "enhanced_prompt": "**Persona :** Sophie, 34 ans, responsable marketing, vit à Montréal avec son conjoint. Elle souhaite combiner détente et découverte, tout en restant active pendant ses week-ends. Sa motivation est de renforcer ses liens sociaux tout en connaissant mieux la région.\n\n**Contexte :** Un vendredi soir, après une semaine stressante, Sophie cherche une activité en Montérégie pour se déconnecter, passer du temps qualitatif avec son conjoint et booster son bien-être.\n\n**Prompt enrichi :** \"Recherche d'une activité en Montérégie pour ce week-end afin de me relaxer, renforcer mes liens avec mon conjoint et découvrir de nouveaux endroits.\"\n\n**Questions :** Quelles activités favorisent la détente ? Quels lieux sont propices aux interactions sociales ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 748,
+      "created_at": "2025-09-29T18:43:29.740671Z"
+    },
+    {
+      "index": 20,
+      "original_prompt": "quoi faire en montérégie",
+      "enhanced_prompt": "**Persona** : Sophie, 29 ans, enseignante en congé, en quête d'aventure et d'apprentissage culturel. Elle souhaite des activités enrichissantes afin de se ressourcer pendant ses vacances.\n\n**Contexte** : En octobre, Sophie explore la Montérégie pour une semaine d'évasion. Elle veut partager ses découvertes inspirantes avec ses collègues et amis à son retour.\n\n**Prompt enrichi** : Sophie cherche des activités captivantes en Montérégie pour se détendre, découvrir de nouvelles cultures et se rapprocher des communautés locales. Quelles sont les meilleures expériences culturelles et naturelles à expérimenter qui l'aideront à se ressourcer?\n\n**Questions** : Quelles activités uniques pourrais-je partager à mon retour? Quels événements locaux pe...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:29.740671Z"
+    },
+    {
+      "index": 21,
+      "original_prompt": "activités st hyacinthe",
+      "enhanced_prompt": "**Persona** : Julie, 34 ans, responsable marketing vivant à Saint-Hyacinthe, mère de deux enfants. Elle cherche à équilibrer sa vie professionnelle et personnelle en offrant des moments mémorables à sa famille.  \n**Contexte** : Avec un long week-end à venir, Julie souhaite découvrir des activités locales de qualité pour se détendre en famille tout en enrichissant ses enfants culturellement.  \n**Prompt enrichi** : Quels événements culturels ou activités familiales originales pourraient offrir à Julie, responsable marketing et mère à Saint-Hyacinthe, l'occasion de renforcer les liens familiaux et se relaxer ce week-end ?  \n**Questions** : Quelles activités gratuites sont disponibles ? Y a-t-il des événements pour enfants ce week-end ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 742,
+      "created_at": "2025-09-29T18:43:34.038164Z"
+    },
+    {
+      "index": 22,
+      "original_prompt": "quoi faire en estrie",
+      "enhanced_prompt": "**Persona :** Marie, 42 ans, architecte passionnée de nature. En pleine crise du milieu de vie, elle cherche à raviver sa passion pour le design en s’inspirant de la nature, tout en renforçant ses liens familiaux.\n\n**Contexte :** Pendant une courte pause estivale, Marie se rend en Estrie avec sa famille, espérant mêler découvertes naturelles et temps qualitatifs. Elle recherche des activités originales alliant détente et inspiration architecturale.\n\n**Prompt enrichi :** \"Quels lieux naturels ou évènements culturels en Estrie offrent des moments de détente familiale tout en stimulant ma créativité architecturale ?\"\n\n**Questions :** Quels ateliers locaux favorisent le design durable ? Comment intégrer ces découvertes dans mes futurs projet...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:34.038164Z"
+    },
+    {
+      "index": 23,
+      "original_prompt": "activité magog",
+      "enhanced_prompt": "**Persona :** Élise, 34 ans, professeure de yoga à Montréal, cherche à organiser une retraite bien-être pour son groupe. Elle veut se ressourcer, renforcer les liens du groupe, et découvrir de nouvelles activités.\n\n**Contexte :** En plein hiver, Élise planifie une escapade pour son groupe dans la région de Magog, réputée pour ses paysages enneigés et ses activités variées. Elle veut s'assurer que le programme plaira à tous.\n\n**Prompt enrichi :** Élise recherche des activités à Magog pour une retraite bien-être incluant découvertes locales et connexion au groupe.\n\n**Questions :** Quelles activités inclure pour plaire à tout le monde ? Comment maximiser détente et aventure dans ce cadre hivernal ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 704,
+      "created_at": "2025-09-29T18:43:34.038164Z"
+    },
+    {
+      "index": 24,
+      "original_prompt": "activité sherbrooke",
+      "enhanced_prompt": "**Persona :** Marie, 32 ans, gestionnaire de projet vivant à Montréal, chercheuse d'aventure en quête d'évasion pour décompresser du stress professionnel et renforcer ses liens sociaux.\n\n**Contexte :** En week-end prolongé à Sherbrooke, Marie souhaite découvrir des activités uniques et enrichissantes pour s'évader mentalement tout en créant des souvenirs mémorables avec ses amis.\n\n**Prompt enrichi :** \"Quelles activités à Sherbrooke offrent une expérience relaxante et socialement enrichissante pour un groupe d'amis souhaitant échapper au stress ?\"\n\n**Questions :** Quelles activités sont accessibles pour un groupe ? Comment ces expériences pourraient-elles renforcer nos liens ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 685,
+      "created_at": "2025-09-29T18:43:34.038164Z"
+    },
+    {
+      "index": 25,
+      "original_prompt": "activité laval",
+      "enhanced_prompt": "- Persona : Marie, 34 ans, enseignante à Laval, mère de deux enfants. Elle cherche des activités pour renforcer les liens familiaux et se relaxer après une semaine de travail.\n\n- Contexte : C'est samedi matin et Marie souhaite planifier une sortie pour sa famille afin de se détendre et profiter ensemble du week-end à Laval.\n\n- Prompt enrichi : \"Idées d'activités familiales amusantes à Laval pour un samedi qui renforcent les liens familiaux, offrent détente et sont socialement enrichissantes.\"\n\n- Questions : Quelles activités à Laval conviennent aux enfants ? Quels endroits offrent un bon rapport qualité/prix ? Comment combiner divertissement et apprentissage pour mes enfants ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 685,
+      "created_at": "2025-09-29T18:43:34.038164Z"
+    },
+    {
+      "index": 26,
+      "original_prompt": "quoi faire a laval",
+      "enhanced_prompt": "**Persona** : Sophie, 34 ans, graphiste freelance, récemment installée à Laval, souhaite s'intégrer et découvrir son nouveau lieu de vie.\n\n**Contexte** : Par une belle journée de printemps, Sophie veut profiter d'une journée off pour explorer Laval et rencontrer des gens partageant ses intérêts artistiques.\n\n**Prompt amélioré** : \"Quels événements artistiques ou sorties culturelles à Laval peuvent me permettre de rencontrer des passionnés d'art et de m'intégrer dans la communauté locale tout en explorant la ville en profondeur ?\"\n\n**Questions** : Où puis-je trouver des événements inspirants ? Quelles sont les meilleures galeries ou musées à visiter ? Comment puis-je combiner détente et réseautage ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 707,
+      "created_at": "2025-09-29T18:43:37.436768Z"
+    },
+    {
+      "index": 27,
+      "original_prompt": "activite a laval",
+      "enhanced_prompt": "**Persona :** Clara, 34 ans, gestionnaire de projets, mère célibataire d'un enfant de 8 ans, passionnée par les sorties culturelles et les activités familiales. Elle cherche à équilibrer vie professionnelle et moments de qualité avec son enfant. \n\n**Contexte :** Clara a une journée libre ce week-end et souhaite découvrir de nouvelles activités à Laval pour passer un bon moment avec son fils, tout en se ressourçant elle-même.\n\n**Prompt enrichi :** \"Quelles activités familiales et éducatives à Laval offrent une expérience enrichissante et engageante pour un enfant de 8 ans, tout en permettant une connexion mère-fils?\"\n\n**Questions :** Quelles sont les activités peu connues à Laval ? Y a-t-il des événements spéciaux ce week-end ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 736,
+      "created_at": "2025-09-29T18:43:37.436768Z"
+    },
+    {
+      "index": 28,
+      "original_prompt": "quoi faire en mauricie",
+      "enhanced_prompt": "**Persona :** Marie, 32 ans, architecte d'intérieur à Montréal. Déstabilisée par une récente rupture, elle recherche un moyen de se ressourcer et de redécouvrir son bonheur intérieur.\n\n**Contexte :** Profondément en quête de renouveau, elle prévoit un week-end en Mauricie pour se reconnecter à la nature et clarifier ses aspirations futures.\n\n**Prompt enrichi :** \"Quelles activités me permettront de me ressourcer en Mauricie, pour retrouver confiance et sérénité, tout en me découvrant sous un autre angle ?\"\n\n**Questions :** \n1. Quels endroits en Mauricie offrent des expériences uniques de bien-être ?\n2. Comment puis-je allier découverte culturelle et introspection personnelle pendant mon séjour ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 704,
+      "created_at": "2025-09-29T18:43:37.436768Z"
+    },
+    {
+      "index": 29,
+      "original_prompt": "activité trois rivieres",
+      "enhanced_prompt": "**Persona :** Marie, 38 ans, professeur d'histoire au cégep, vit à Trois-Rivières avec ses deux enfants adolescents. Passionnée par la nature et la culture locale, elle cherche des activités pour créer des souvenirs avec sa famille.\n\n**Contexte :** En pleine planification de leur week-end, Marie souhaite organiser une sortie enrichissante pour reconnecter avec ses enfants, occupés par leurs activités scolaires.\n\n**Prompt enrichi :** \"Activités pour famille à Trois-Rivières ce week-end pour explorer la culture locale, se rapprocher et se détendre ensemble tout en découvrant de nouvelles opportunités dans la région.\"\n\n**Questions :** Quelles activités plaisent aux ados dans cette région ? Comment combiner culture et détente pour ma famille ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 749,
+      "created_at": "2025-09-29T18:43:37.436768Z"
+    },
+    {
+      "index": 30,
+      "original_prompt": "activité drummondville",
+      "enhanced_prompt": "**Persona** : Isabelle, 38 ans, enseignante en histoire, mère de deux enfants, recherche des activités pour renforcer les liens familiaux et échapper à la routine quotidienne.\n\n**Contexte** : En vacances d'été, Isabelle souhaite découvrir des activités amusantes et éducatives à Drummondville pour sa famille ce week-end.\n\n**Prompt enrichi** : \"Activités familiales et éducatives à Drummondville ce week-end pour vivre des moments uniques, améliorer la complicité avec mes enfants et découvrir la richesse culturelle locale.\"\n\n**Questions** : \n1. Quelles activités permettront d'apprendre tout en s'amusant ?\n2. Y a-t-il des événements en plein air que nous pourrions apprécier ensemble ?\n3. Comment s'assurer que ces activités soient stimulantes ...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:37.436768Z"
+    },
+    {
+      "index": 31,
+      "original_prompt": "activité gaspésie",
+      "enhanced_prompt": "- **Persona inventé** : Marie, 32 ans, enseignante en pause sabbatique, vit à Montréal, passionnée par la nature et la photographie. Elle cherche à se ressourcer et élargir sa galerie photo.\n  \n- **Contexte inventé** : En quête d'aventure et de détente, Marie passe deux semaines en Gaspésie, y souhaitant vivre des moments uniques et capturer de magnifiques paysages.\n\n- **Prompt enrichi** : \"Activités Gaspésie pour exploration naturelle et sessions photo inspirantes : recommandations sur randonnées pittoresques, spots de photographie cachés, expériences locales authentiques.\"\n\n- **Questions** : Quelles sont les meilleures randonnées pour la photographie en Gaspésie ? Comment me connecter avec des habitants pour vivre une expérience locale ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 749,
+      "created_at": "2025-09-29T18:43:40.216030Z"
+    },
+    {
+      "index": 32,
+      "original_prompt": "activités rimouski",
+      "enhanced_prompt": "- Persona : Claire, 32 ans, agente en marketing, a récemment déménagé à Rimouski pour un nouveau poste. Passionnée par les découvertes culturelles et sociales, elle cherche à tisser des liens tout en s'intégrant dans sa nouvelle communauté.\n\n- Contexte : Un samedi matin ensoleillé, Claire souhaite explorer sa ville tout en rencontrant de nouvelles personnes. Elle vise à passer un week-end ressourçant tout en préparant sa carrière sur le long terme à Rimouski.\n\n- Prompt enrichi : \"Que faire à Rimouski ce week-end pour découvrir, échanger et se sentir connectée à la communauté ?\" \n\n- Questions : Quels événements locaux pourraient enrichir mon réseau ? Quelles activités culturelles ou sportives sont incontournables ici ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 727,
+      "created_at": "2025-09-29T18:43:40.216030Z"
+    },
+    {
+      "index": 33,
+      "original_prompt": "quoi faire a gaspé",
+      "enhanced_prompt": "**Persona** : Julie, 34 ans, enseignante passionnée de photographie et d'aventure, en vacances avec sa famille pour se ressourcer.\n\n**Contexte** : Julie explore Gaspé pour capturer des paysages uniques et créer des souvenirs mémorables en famille. Elle cherche des activités qui plairont à ses enfants tout en enrichissant sa passion pour la photographie.\n\n**Prompt enrichi** : \"Quelles activités à Gaspé combinent aventure familiale et opportunités photographiques captivantes permettant à une mère de créer des souvenirs tout en nourrissant sa passion derrière l'objectif ?\"\n\n**Questions** :\n1. Quels sont les meilleurs points photo de la région ?\n2. Y a-t-il des activités pour initier mes enfants ?\n3. Comment intégrer des touches culturelles ...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:40.216030Z"
+    },
+    {
+      "index": 34,
+      "original_prompt": "activité charlevoix",
+      "enhanced_prompt": "**Persona :** Sophie, 34 ans, directrice financière stressée, désireuse de décompresser et se reconnecter à la nature. Elle valorise les expériences authentiques et privilégie le bien-être personnel.\n\n**Contexte :** Sophie passe un week-end prolongé à Charlevoix pour échapper à l'agitation urbaine. Elle cherche des activités revitalisantes et inspirantes.\n\n**Prompt enrichi :** \"Quelles activités relaxantes et immersives puis-je faire à Charlevoix pour me détendre et me ressourcer ?\"\n\n**Questions :** Quelles opportunités pour des retraites de bien-être à Charlevoix ? Comment puis-je combiner des activités locales pour maximiser ma détente ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 647,
+      "created_at": "2025-09-29T18:43:40.216030Z"
+    },
+    {
+      "index": 35,
+      "original_prompt": "activité baie st paul",
+      "enhanced_prompt": "- Persona : Clara, 34 ans, gestionnaire de projet surmenée, habitant Montréal, passionnée de photographie et de nature, cherche à se ressourcer.\n- Contexte : Clara prend enfin des vacances et passe un week-end à Baie-St-Paul. Elle souhaite capturer des paysages pour se détendre et enrichir son portfolio photo.\n- Prompt : \"Activités relaxantes à Baie-St-Paul pour un week-end, idéal pour photographie nature, déconnexion et réinspiration.\"\n- Questions : Quels spots sont les plus photogéniques ? Y a-t-il des ateliers photo locaux ? Quelles balades offrent le plus de tranquillité et d'inspiration ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 600,
+      "created_at": "2025-09-29T18:43:40.216030Z"
+    },
+    {
+      "index": 36,
+      "original_prompt": "quoi faire à la malbaie",
+      "enhanced_prompt": "**Persona :** Claire, 35 ans, graphiste indépendante, récemment divorcée, cherchant à revitaliser sa créativité et sa confiance en elle.\n\n**Contexte :** Claire a pris une semaine de vacances pour se ressourcer à La Malbaie. Elle souhaite découvrir des activités qui stimulent son inspiration tout en se relaxant.\n\n**Prompt enrichi :** \"Que faire à La Malbaie pour revitaliser ma créativité et me détendre ? En tant qu'artiste, quels endroits et activités pourraient m'inspirer pour mes projets ?\"\n\n**Questions :** Quels ateliers artistiques sont disponibles ? Quels lieux de nature pourraient apaiser et inspirer ? Quelles opportunités sociales peuvent contribuer à ma confiance ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 680,
+      "created_at": "2025-09-29T18:43:44.619676Z"
+    },
+    {
+      "index": 37,
+      "original_prompt": "activité familiale",
+      "enhanced_prompt": "**Persona :** Élodie, 35 ans, professeure, mère de deux enfants (6 et 9 ans), souhaite renforcer les liens familiaux. Elle cherche une activité qui intéresse toute la famille, resserrant les liens et développant les compétences sociales de ses enfants.\n\n**Contexte :** Un samedi après-midi ensoleillé, Élodie veut sortir avec sa famille avant la rentrée scolaire. Ils cherchent une activité accessible en plein air qui engage chacun.\n\n**Prompt amélioré :** Comment trouver une activité familiale qui favorise le temps de qualité, ravit petits et grands, tout en valorisant l'apprentissage par le jeu en famille ?\n\n**Questions :** Quelles sont les meilleures activités pour renforcer les liens familiaux ? Comment intégrer les apprentissages dans l...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:44.619676Z"
+    },
+    {
+      "index": 38,
+      "original_prompt": "activités familiales laurentides",
+      "enhanced_prompt": "**Persona inventé :** Sophie, 38 ans, enseignante, mariée, mère de deux enfants (8 et 12 ans). Elle souhaite passer plus de temps de qualité en famille tout en encourageant l'apprentissage par l'expérience.\n\n**Contexte inventé :** Durant une période de congés scolaires, Sophie cherche à organiser une journée de loisirs enrichissante pour sa famille dans les Laurentides, alliant nature et éducation.\n\n**Prompt enrichi :** \"Activités éducatives et familiales dans les Laurentides pour enfants de 8 à 12 ans, mêlant nature et apprentissage pour passer du temps ensemble.\"\n\n**Questions :**\n1. Quelles activités outdoor favorisent l'apprentissage pour mes enfants ?\n2. Comment puis-je créer des souvenirs mémorables ce week-end ?\n3. Y a-t-il des évé...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:44.619676Z"
+    },
+    {
+      "index": 39,
+      "original_prompt": "activité en famille",
+      "enhanced_prompt": "**Persona :** Julia, 35 ans, enseignante, mariée avec 2 enfants (7 et 10 ans). Elle valorise l'éducation active et la cohésion familiale.\n\n**Contexte :** En vacances d'été, Julia souhaite organiser une journée mémorable pour resserrer les liens familiaux avant la rentrée scolaire.\n\n**Prompt enrichi :** \"Activité familiale éducative pour renforcer les liens et créer des souvenirs positifs, qui encourage la collaboration sociale et l'apprentissage, tout en renforçant notre identité familiale unique durant nos vacances.\"\n\n**Questions :** Quelles activités incluent l'apprentissage ludique pour tous les âges ? Comment équilibrer détente et engagement éducatif ? Quelles activités pourraient inspirer les enfants pour l'avenir ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 730,
+      "created_at": "2025-09-29T18:43:44.619676Z"
+    },
+    {
+      "index": 40,
+      "original_prompt": "feux loto quebec 2024 montreal",
+      "enhanced_prompt": "**Persona :** Sophie, 34 ans, directrice marketing, mère de deux enfants, amoureuse d'événements culturels, souhaite vivre des moments inoubliables en famille.\n\n**Contexte :** Sophie planifie une escapade à Montréal pour l'été 2024. Elle veut informer ses enfants des meilleurs événements pour planifier un séjour divertissant et enrichissant.\n\n**Prompt enrichi :** \"Détails sur les Feux Loto-Québec 2024 à Montréal : horaires, lieux, activations familiales et astuces pour en profiter au maximum en famille.\"\n\n**Questions :** Quels sont les meilleurs points de vue pour profiter des feux ? Quelles autres activités familiales à proximité ? Comment éviter la foule tout en vivant l'expérience pleinement ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 705,
+      "created_at": "2025-09-29T18:43:44.619676Z"
+    },
+    {
+      "index": 41,
+      "original_prompt": "international des feux loto-québec 2024",
+      "enhanced_prompt": "**Persona** : Sophie, 32 ans, organisatrice d'événements à Montréal, souhaite créer un moment mémorable avec ses amis pour célébrer leur amitié autour d'un événement spectaculaire.\n\n**Contexte** : Sophie envisage de planifier une soirée pour ses amis afin d'assister au spectacle des feux d'artifice. Elle espère renforcer les liens d'amitié tout en vivant une expérience unique.\n\n**Prompt enrichi** : \"Spectacle des feux international Loto-Québec 2024 - infos sur horaires, billets VIP, meilleures vues pour rendre cet événement inoubliable avec mes amis tout en impressionnant par mes compétences d'organisation.\"\n\n**Questions** :\n1. Quels autres événements intéressants se déroulent autour des feux ?\n2. Quels sont les meilleurs spots de vision...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:47.913919Z"
+    },
+    {
+      "index": 42,
+      "original_prompt": "feux d'artifice la ronde 2024",
+      "enhanced_prompt": "**Persona inventé :** Marie, 35 ans, organisatrice d'événements, célibataire, passionnée par la création d'expériences mémorables pour ses clients afin de se distinguer dans son secteur.\n\n**Contexte inventé :** Marie planifie un événement d'entreprise en juillet 2024 et souhaite incorporer un spectacle de feux d'artifice durant le festival à La Ronde, pour émerveiller ses invités et positionner son agence comme innovante et avant-gardiste.\n\n**Prompt enrichi :** \"Comment intégrer efficacement les feux d'artifice de La Ronde 2024 à mon événement pour impressionner mes clients et augmenter ma notoriété dans le secteur événementiel ?\"\n\n**Questions :** Quels sont les meilleurs points de vue ? Comment sécuriser une place VIP ? Quels sont les h...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:47.913919Z"
+    },
+    {
+      "index": 43,
+      "original_prompt": "théâtre d'été 2025",
+      "enhanced_prompt": "**Persona :** Clara, 42 ans, architecte paysager, mère de deux enfants. Passionnée de culture, elle cherche à équilibrer vie professionnelle et loisirs en famille.  \n**Contexte :** En 2025, Clara planifie des sorties estivales pour renforcer les liens familiaux tout en profitant d'activités culturelles en plein air. Ses enfants commencent à s'intéresser au théâtre, et elle souhaite leur faire découvrir cet art.  \n**Prompt enrichi :** \"Trouver des festivals de théâtre d'été 2025 offrant des spectacles en plein air pour familles, mêlant découvertes culturelles et moments de détente.\"  \n**Questions :** Quelles sont les options proches de chez moi ? Quels spectacles captiveront mes enfants ? Comment intégrer ces sorties dans notre emploi du ...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:47.913919Z"
+    },
+    {
+      "index": 44,
+      "original_prompt": "programmation théâtre d'été 2024",
+      "enhanced_prompt": "**Persona :** Laura, 35 ans, organisatrice d'événements culturels, vit à Paris. Elle cherche à diversifier son programme estival avec un mélange équilibré entre pièces classiques et modernes pour attirer un public varié et renforcer son réseau dans le milieu artistique.\n\n**Contexte :** En mars 2024, Laura prépare l'agenda culturel estival de son théâtre de quartier. Elle veut séduire un public intergénérationnel tout en se démarquant.\n\n**Prompt enrichi :** \"Programmation innovante pour le théâtre d'été 2024, incluant classiques renommés et nouvelles créations captivantes pour renforcer mon réseau culturel et attirer divers publics.\"\n\n**Questions :** \n1. Quels spectacles ont eu du succès l'été dernier ?\n2. Quelles tendances émergent dans ...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:47.913919Z"
+    },
+    {
+      "index": 45,
+      "original_prompt": "pièce de théâtre d'été 2024",
+      "enhanced_prompt": "- **Persona inventé** : Claire, 35 ans, professeur de théâtre en lycée, chercheuse de nouveaux défis, souhaite inspirer ses élèves.\n\n- **Contexte** : En préparant la rentrée scolaire, Claire veut choisir une pièce pour un atelier d'été, afin de dynamiser et renforcer l'esprit collaboratif des élèves. Elle recherche une œuvre innovante et engageante.\n\n- **Prompt enrichi** : \"Rechercher une pièce de théâtre captivante pour un atelier d'été 2024 qui stimule la créativité et la cohésion chez des adolescents en quête d'authenticité.\"\n\n- **Questions** : Quels thèmes captiveraient des lycéens ? Comment la pièce peut-elle développer des compétences collaboratives ? Quelles adaptations modernes existent ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 705,
+      "created_at": "2025-09-29T18:43:47.913919Z"
+    },
+    {
+      "index": 46,
+      "original_prompt": "festival",
+      "enhanced_prompt": "**Persona :** Léa, 28 ans, graphiste indépendante à Lyon, passionnée de musique électronique, cherche à enrichir ses créations visuelles.\n\n**Contexte :** Léa prépare un projet de visuels pour un festival majeur et cherche des idées innovantes. Elle veut couper sa routine, s'inspirer d'expériences immersives et élargir son réseau professionnel.\n\n**Prompt enrichi :** \"Recherchez des festivals de musique électronique innovants en Europe, où je pourrais m'inspirer pour des créations graphiques uniques, connecter avec des professionnels et vivre des expériences mémorables.\"\n\n**Questions :**\n1. Quels festivals valorisent les interactions artistiques ?\n2. Comment intégrer mes inspirations dans mes créations ?\n3. Qui sont les influenceurs majeur...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:50.857634Z"
+    },
+    {
+      "index": 47,
+      "original_prompt": "liste des festivals au québec 2024",
+      "enhanced_prompt": "**Persona :** Marie, 34 ans, planificatrice d'événements à Montréal, souhaite diversifier son portefeuille en intégrant des éléments culturels locaux. Passionnée par les échanges culturels et l'expérience client, elle cherche des opportunités pour attirer un nouveau public.\n\n**Contexte :** En préparant son plan annuel 2024, Marie veut sélectionner des festivals uniques au Québec pour collaborer et offrir des expériences inoubliables.\n\n**Prompt enrichi :** \"Liste des festivals au Québec 2024 qui offrent des expériences culturelles uniques, favorisent les échanges et attirent un public diversifié.\"\n\n**Questions :** Quels festivals offriront des partenariats intéressants ? Comment ces événements peuvent-ils enrichir mon offre ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 734,
+      "created_at": "2025-09-29T18:43:50.857634Z"
+    },
+    {
+      "index": 48,
+      "original_prompt": "festival autour de moi",
+      "enhanced_prompt": "**Persona:** Claire, 29 ans, graphiste freelance, récemment installée en ville, souhaite élargir son réseau social et découvrir la culture locale.\n\n**Contexte:** Claire a passé plusieurs mois centrée sur son travail. Avec l'arrivée des beaux jours, elle veut explorer ce que sa nouvelle ville peut offrir en termes de divertissement et de connexions sociales.\n\n**Prompt enrichi:** \n\"Quels festivals près de moi peuvent m'aider à découvrir la culture locale, tout en me permettant de rencontrer des personnes aux intérêts similaires ?\"\n\n**Questions:**\n1. Quels festivals sont populaires parmi les locaux et les expatriés ?\n2. Quelles opportunités de réseautage offrent ces événements ?\n3. Comment ces festivals enrichissent-ils la vie culturelle lo...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:50.857634Z"
+    },
+    {
+      "index": 49,
+      "original_prompt": "festival country 2025",
+      "enhanced_prompt": "**Persona :** Claire, 34 ans, organisatrice d'événements musicaux, vit à Lyon. Passionnée par la musique country, elle est chargée de monter un festival pour 2025 et d'attirer un public international.\n\n**Contexte :** Claire travaille sous pression pour organiser un festival unique en 2025. Elle cherche à combiner culture locale et internationale, tout en visant à augmenter sa notoriété professionnelle.\n\n**Prompt enrichi :** \"Organiser un festival country 2025 alliant tradition et modernité, captiver un public international à Lyon, inspirer de l'émerveillement et élever ma carrière.\"\n\n**Questions :** Quels artistes internationaux engager pour attirer un large public ? Quelles innovations intégrer pour rendre le festival unique ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 737,
+      "created_at": "2025-09-29T18:43:50.857634Z"
+    },
+    {
+      "index": 50,
+      "original_prompt": "liste des festival country 2025",
+      "enhanced_prompt": "**Persona :** Sophie, 34 ans, organisatrice d’événements à Lyon. Passionnée de musique country, elle prépare un voyage pour découvrir des festivals en 2025 et souhaite enrichir son réseau professionnel.\n\n**Contexte :** Sophie vient de finir un projet exigeant et cherche à combiner détente et opportunités professionnelles. Elle veut explorer de nouveaux festivals pour s'inspirer et se ressourcer.\n\n**Prompt enrichi :** \"Liste détaillée des festivals country 2025 pour organiser un voyage alliant découverte et réseautage professionnel.\"\n\n**Questions :**\n1. Quels festivals offrent des sessions de networking ?\n2. Quelles destinations proposent des festivals combinés avec d'autres activités culturelles ?\n3. Comment optimiser mon itinéraire pour...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:50.857634Z"
+    },
+    {
+      "index": 51,
+      "original_prompt": "festival country gatineau 2025",
+      "enhanced_prompt": "**Persona :** Claire, 34 ans, responsable marketing dans une entreprise technologique, mère de deux enfants. Elle aime la musique country et cherche à concilier sa vie professionnelle et sa passion pour la musique.\n\n**Contexte :** Claire prépare ses vacances d'été et souhaite planifier une activité familiale pour se déconnecter du quotidien tout en vivant sa passion.\n\n**Prompt enrichi :** \"Billets et activités du Festival Country Gatineau 2025 pour les familles, avec infos sur accès VIP, gestion enfants et nouveautés artistes.\"\n\n**Questions :**\n1. Quels avantages le pass VIP offre-t-il aux familles ?\n2. Y a-t-il des ateliers pour enfants durant le festival ?\n3. Quels sont les hébergements adaptés à proximité ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 719,
+      "created_at": "2025-09-29T18:43:54.488772Z"
+    },
+    {
+      "index": 52,
+      "original_prompt": "pow wow 2025",
+      "enhanced_prompt": "**Persona inventé :**  \nLéna, 37 ans, organisatrice d'événements culturels vivant à Montréal. Passionnée par la préservation des traditions autochtones, elle cherche à inclure des événements innovants et authentiques dans son portfolio.  \n\n**Contexte inventé :**  \nAlors qu'elle planifie son calendrier pour 2025, elle souhaite intégrer un grand Pow Wow, espérant le rendre unique et mémorable pour favoriser le respect et la compréhension culturelle.  \n\n**Prompt enrichi :**  \n\"Pow Wow 2025 : comment organiser un événement extraordinaire réunissant authenticité et innovation tout en engageant et respectant pleinement les cultures autochtones?\"  \n\n**Questions :**  \n- Quels aspects traditionnels et modernes devrais-je inclure?  \n- Comment puis...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:54.488772Z"
+    },
+    {
+      "index": 53,
+      "original_prompt": "nuits d'afrique 2025",
+      "enhanced_prompt": "**Persona :** Amira, 29 ans, est organisatrice d'événements culturels à Paris. Passionnée par la musique africaine, elle aspire à promouvoir davantage de diversité dans ses projets.\n\n**Contexte :** Amira envisage de planifier un voyage pour assister au festival Nuits d'Afrique 2025 à Montréal. Elle souhaite y découvrir de nouveaux artistes et collaborations pour enrichir ses futurs événements.\n\n**Prompt enrichi :** Amira souhaite explorer les artistes et innovations du festival Nuits d'Afrique 2025, se connecter avec des talents émergents, et rapporter de nouvelles idées culturelles pour renforcer ses futurs projets à Paris.\n\n**Questions :** Quels artistes émergeront en 2025 ? Comment optimiser mon expérience au festival ? Quelles collab...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:54.488772Z"
+    },
+    {
+      "index": 54,
+      "original_prompt": "festival des vins de saguenay 2025",
+      "enhanced_prompt": "**Persona inventé :** Lucie, 34 ans, sommelière passionnée vivant à Montréal, planifiant un événement œnologique. Elle cherche à améliorer ses connaissances sur les vins québécois pour renforcer sa crédibilité professionnelle et sociale.\n\n**Contexte inventé :** Lucie prépare un voyage pour découvrir et sélectionner des vins pour un festival qu'elle organise. Elle souhaite vivre une expérience unique, tout en renforçant ses réseaux avec d'autres experts.\n\n**Prompt enrichi :** \"Sélection de vins et tendances au Festival des Vins de Saguenay 2025 : découverte, apprentissage et réseautage.\"\n\n**Questions :** Quelles sont les meilleures conférences et ateliers ? Comment puis-je contacter d'autres sommeliers présents ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 721,
+      "created_at": "2025-09-29T18:43:54.488772Z"
+    },
+    {
+      "index": 55,
+      "original_prompt": "expo agricole",
+      "enhanced_prompt": "- Persona : Claire, 39 ans, agricultrice bio en Bretagne, cherche à diversifier ses activités pour augmenter ses revenus et s'aligner avec ses valeurs écologiques.\n\n- Contexte : Claire a remarqué un intérêt croissant pour les produits bio et locaux sur les marchés. Elle envisage d'intégrer des pratiques innovantes pour attirer des clients et partenaires.\n\n- Prompt enrichi : \"Rechercher des expositions agricoles bio innovantes pour découvrir des pratiques durables, établir des partenariats et renforcer ma notoriété dans le secteur.\"\n\n- Questions : Comment ces innovations amélioreront-elles mes récoltes ? Quels réseaux de producteurs bio puis-je intégrer ? Quels labels ou certifications pourrais-je viser ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 713,
+      "created_at": "2025-09-29T18:43:54.488772Z"
+    },
+    {
+      "index": 56,
+      "original_prompt": "foire agricole st hyacinthe 2024",
+      "enhanced_prompt": "**Persona :** Claire, 34 ans, agricultrice biologique en devenir, souhaite s'initier aux nouvelles technologies agricoles pour améliorer la productivité de sa ferme familiale. Elle est également mère de deux jeunes enfants et cherche à combiner travail et vie de famille harmonieusement.\n\n**Contexte :** Après avoir repris la ferme parentale dans un village proche de Saint-Hyacinthe, Claire souhaite visiter la foire agricole 2024 pour découvrir des innovations et se connecter avec d'autres jeunes agriculteurs.\n\n**Prompt enrichi :** \"Nouvelles technologies et réseaux professionnels à la foire agricole de Saint-Hyacinthe 2024.\"\n\n**Questions :** Quels ateliers peuvent inspirer de nouvelles pratiques ? Comment gérer efficacement la transition ...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:58.557861Z"
+    },
+    {
+      "index": 57,
+      "original_prompt": "exposition agricole 2025",
+      "enhanced_prompt": "**Persona :** \nClaire, 37 ans, agricultrice bio en Bretagne cherchant à diversifier ses cultures et produits. Passionnée par l'innovation durable, elle vise à améliorer sa rentabilité et à réduire son impact environnemental. \n\n**Contexte :** \nClaire se prépare à visiter l'exposition agricole 2025 pour découvrir de nouvelles technologies et pratiques écoresponsables, tout en cherchant à élargir son réseau professionnel.\n\n**Prompt enrichi :** \nRecherche d'idées innovantes et de contacts à l'exposition agricole 2025 pour adopter des techniques durables et enrichir son réseau, alignée avec ses valeurs et ambitions écologiques.\n\n**Questions :** \nQuelles technologies bio émergentes seront présentées ? Qui sont les leaders d'opinion à rencontrer ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:58.557861Z"
+    },
+    {
+      "index": 58,
+      "original_prompt": "marché de noël 2024",
+      "enhanced_prompt": "**Persona:** Clara, 34 ans, wedding planner à Lyon, mère de deux enfants, cherche des idées originales et festives pour ses futurs événements.\n\n**Contexte:** Clara prépare un \"winter wonderland\" pour un mariage en décembre 2024 et explore les marchés de Noël pour y puiser de l'inspiration décorative et culinaire unique.\n\n**Prompt enrichi:** \"Idées et tendances 2024 du marché de Noël : inspirations décoratives et culinaires pour un mariage magique. Nouveautés artisanales, solutions durables pour intégrer l'authenticité festive dans un événement haut de gamme.\"\n\n**Questions:** Quelles sont les tendances écologiques cette année ? Comment créer une atmosphère chaleureuse et élégante avec ces inspirations ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 711,
+      "created_at": "2025-09-29T18:43:58.557861Z"
+    },
+    {
+      "index": 59,
+      "original_prompt": "parade des jouets 2024",
+      "enhanced_prompt": "- **Persona inventé** : Clara, 37 ans, organisatrice d'événements pour enfants, mère célibataire de deux jeunes enfants, passionnée par la création d'expériences magiques. \n\n- **Contexte inventé** : Clara est en train de planifier la fête d'anniversaire de son plus jeune enfant pour mars 2024 et souhaite intégrer des éléments inspirés de la parade des jouets pour émerveiller ses invités. \n\n- **Prompt enrichi** : \"Rechercher des informations détaillées sur la parade des jouets 2024 pour créer une expérience immersive d'anniversaire. Clara veut inspirer magie et émerveillement, être reconnue comme la meilleure maman organisatrice, et saisir les tendances innovantes pour captiver son public.\"\n\n- **Questions** : Comment intégrer des éléments...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:58.557861Z"
+    },
+    {
+      "index": 60,
+      "original_prompt": "marche de noel longueuil",
+      "enhanced_prompt": "**Persona inventé :** Claire, 34 ans, organisatrice d'événements, habite Longueuil, en pleine planification d'une sortie pour sa famille, souhaite créer des souvenirs mémorables.\n\n**Contexte inventé :** Claire vient de finir une grosse semaine de travail et cherche un moyen de s'immerger dans l'esprit festif de Noël avec ses proches ce week-end. Elle veut s'assurer que l'expérience soit enrichissante et amusante pour ses enfants.\n\n**Prompt enrichi :** Claire recherche des informations sur le marché de Noël à Longueuil pour planifier une sortie familiale captivante, explorer des activités pour enfants et découvrir comment créer une ambiance festive et conviviale.\n\n**Questions :** Quels stands sont incontournables cette année ? Y a-t-il de...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:43:58.557861Z"
+    },
+    {
+      "index": 61,
+      "original_prompt": "fete nationale montreal",
+      "enhanced_prompt": "- Persona : Léa, 29 ans, graphiste freelance vivant à Toronto, planifie un voyage à Montréal pour la fête nationale. Elle cherche à équilibrer travail et loisirs et veut explorer des événements culturels pour stimuler sa créativité.\n\n- Contexte : Léa prévoit une visite de trois jours à Montréal durant la fête nationale pour s'immerger dans la culture québécoise tout en prenant des photos pour son portfolio artistique.\n\n- Prompt enrichi : \"Événements culturels pour la fête nationale à Montréal permettant de rencontrer des locaux et enrichir mon portfolio artistique.\"\n\n- Questions : Quels événements sont propices aux rencontres avec d'autres artistes ? Où puis-je capturer les meilleures photos ? Comment optimiser mon séjour pour m'inspirer...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:02.641924Z"
+    },
+    {
+      "index": 62,
+      "original_prompt": "saint jean baptiste 2024 montréal",
+      "enhanced_prompt": "**Persona inventé :** Martin, 45 ans, organisateur d'événements à Montréal, en couple, père de deux enfants adolescents. Passionné par la culture québécoise, il cherche à créer des expériences mémorables pour sa communauté.\n\n**Contexte inventé :** Préparant un événement pour la Saint-Jean-Baptiste, Martin veut s’assurer que le programme reflète l'héritage culturel tout en innovant. Il est pressé par le temps et souhaite créer un impact durable.\n\n**Prompt enrichi :** \"Comment organiser une célébration Saint-Jean-Baptiste 2024 à Montréal qui honore la tradition tout en proposant des nouveautés mémorables pour la communauté ?\"\n\n**Questions :** Quelles sont les nouvelles tendances en festivités culturelles ? Comment mesurer l’impact d’un évé...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:02.641924Z"
+    },
+    {
+      "index": 63,
+      "original_prompt": "fête nationale du québec 2024",
+      "enhanced_prompt": "**Persona :** Mathieu, 34 ans, professeur d'histoire. Passionné de culture québécoise, il organise des événements communautaires pour renforcer les liens avec ses élèves et collègues.\n\n**Contexte :** Mathieu souhaite organiser une célébration mémorable de la fête nationale du Québec 2024 à son école. Il cherche à créer un événement engageant pour promouvoir la culture locale tout en rassemblant la communauté éducative.\n\n**Prompt enrichi :** \"Comment organiser une fête nationale du Québec 2024 inspirante et éducative pour une école, en intégrant traditions et nouveautés afin de renforcer le sentiment d'appartenance ?\"\n\n**Questions :** \n1. Quels éléments culturels incorporer dans l'événement ?\n2. Comment engager les élèves et le personnel ...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:02.641924Z"
+    },
+    {
+      "index": 64,
+      "original_prompt": "plage",
+      "enhanced_prompt": "**Persona** : Julie, 34 ans, graphiste freelance vivant à Lyon. Elle cherche à équilibrer travail et bien-être.\n\n**Contexte** : Julie planifie ses premières vacances post-COVID, cherchant une plage pour se détendre et trouver l'inspiration pour ses créations.\n\n**Prompt enrichi** : \"Plages inspirantes pour détente artistique et inspiration bien-être\"\n\n**Dimensions JTBD** :\n1. FONCTIONNELLE : Trouver un lieu de repos inspirant.\n2. ÉMOTIONNELLE : Se sentir régénérée et créative.\n3. SOCIALE : Être vue comme quelqu'un de bien équilibré.\n4. CONTEXTUELLE : Besoin d'une pause après des mois de travail intense.\n5. PROSPECTIVE : Créer un portfolio inspirant.\n6. IDENTITAIRE : S'affirmer comme une créative épanouie.\n7. TRANSITOIRE : Passer de stress...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:02.641924Z"
+    },
+    {
+      "index": 65,
+      "original_prompt": "plage quebec",
+      "enhanced_prompt": "**Persona :** Élise, 34 ans, architecte à Montréal, planifie une escapade relaxante pour échapper à son rythme effréné et se ressourcer. Passionnée par la nature, elle veut aussi partager des moments mémorables avec son compagnon.\n\n**Contexte :** Après plusieurs mois de travail intense, Élise cherche une plage tranquille au Québec pour une retraite de week-end, mêlant détente et escapade romantique, en profitant de la nature.\n\n**Prompt enrichi :** \"Plage tranquille au Québec pour échapper au stress, idéale pour un week-end de ressourcement en couple, alliant détente et paysages naturels.\"\n\n**Questions :** Où trouve-t-on les plages les plus pittoresques au Québec? Quels sont les hébergements romantiques à proximité? Quelles activités de n...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:02.641924Z"
+    },
+    {
+      "index": 66,
+      "original_prompt": "plage oka",
+      "enhanced_prompt": "**Persona** : Sophie, 34 ans, graphiste indépendante, mère célibataire d'un garçon de 6 ans, cherche à équilibrer vie pro et perso tout en ayant des moments de détente.\n\n**Contexte** : En ce début d'été, Sophie planifie une sortie nature pour elle et son fils à la plage d'Oka. Elle souhaite se ressourcer et offrir à son fils une expérience ludique en plein air.\n\n**Prompt amélioré** : Recherche d'activités familiales à la plage d'Oka pour profiter d'une journée relaxante et créative ensemble. Sophie veut renforcer ses liens familiaux, s'évader de son quotidien et capter de beaux souvenirs.\n\n**Questions** : Quelles activités pour enfants à Oka ? Quels équipements apporter pour une journée agréable ? Y a-t-il des zones ombragées pour se rep...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:06.104052Z"
+    },
+    {
+      "index": 67,
+      "original_prompt": "parc aquatique",
+      "enhanced_prompt": "**Persona :** Claire, 35 ans, professeure des écoles, mère célibataire de deux enfants curieux et énergiques. Elle cherche des activités ludiques et éducatives pour le week-end. Motivée par le désir de créer de bons souvenirs avec ses enfants, elle est aussi soucieuse de leur sécurité et de la qualité des installations.\n\n**Contexte :** À l'approche d'un week-end chargé, Claire veut organiser une sortie pour ses enfants avant que le temps ne change. Elle recherche un parc aquatique qui allie plaisir et éducation, tout en offrant des activités adaptées à différents âges.\n\n**Prompt enrichi :** \"Quels parcs aquatiques offrent des activités éducatives et sécurisées pour enfants avec des installations modernes, pour passer un moment inoubliabl...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:06.104052Z"
+    },
+    {
+      "index": 68,
+      "original_prompt": "glissade d'eau",
+      "enhanced_prompt": "- Persona : Élise, 34 ans, architecte, mère de deux enfants, cherche à améliorer l'aire de jeux aquatiques de leur maison de vacances pour offrir des moments mémorables en famille.\n  \n- Contexte : En été, Élise planifie d'agrandir la zone de jeux pour rendre les vacances plus agréables et renforcer les liens familiaux, tout en gardant un design esthétique.\n\n- Prompt enrichi : \"Aménagement optimal pour une glissade d'eau à domicile intégrant sécurité, amusement et style, pour une maison familiale.\"\n\n- Questions : Quels matériaux assurent la sécurité ? Comment intégrer la glissade au design de l’aire de jeux ? Quelles dimensions conviennent pour des enfants ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 665,
+      "created_at": "2025-09-29T18:44:06.104052Z"
+    },
+    {
+      "index": 69,
+      "original_prompt": "super aqua club",
+      "enhanced_prompt": "Persona : Sophie, 32 ans, gestionnaire de projet vivant à Montréal. Elle est mariée avec deux enfants et recherche des expériences familiales amusantes. Elle veut échapper à sa routine stressante et renforcer les liens familiaux.\n\nContexte : C'est un samedi matin, l'été, Sophie veut profiter d'une journée estivale pour créer des souvenirs avec sa famille. Elle envisage une visite au Super Aqua Club, mais souhaite en savoir plus avant de partir.\n\nPrompt enrichi : \"Super Aqua Club pour une journée familiale mémorable, mêlant détente et aventures aquatiques pour resserrer les liens.\"\n\nQuestions : Que faut-il apporter pour profiter au maximum ? Quelles offres de restauration sont disponibles sur place ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 708,
+      "created_at": "2025-09-29T18:44:06.104052Z"
+    },
+    {
+      "index": 70,
+      "original_prompt": "zoo quebec",
+      "enhanced_prompt": "**Persona :** Claire, 35 ans, institutrice en école primaire, vit à Montréal avec son conjoint et deux enfants. Passionnée de nature, elle cherche des activités éducatives pour ses élèves.\n\n**Contexte :** Claire planifie une sortie scolaire interactive pour sa classe et veut éveiller l'intérêt pour la faune canadienne. Elle a entendu parler d'un zoo remarquable à Québec.\n\n**Prompt enrichi :** \"Informations sur le Zoo de Québec pour organiser une visite éducative avec des élèves de 8-10 ans, axée sur la faune locale et la conservation, tout en créant une expérience mémorable et enrichissante.\"\n\n**Questions :** Quels ateliers éducatifs le zoo propose-t-il pour mon groupe d'âge ? Comment intégrer cette visite dans mon programme scolaire ? Y...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:06.104052Z"
+    },
+    {
+      "index": 71,
+      "original_prompt": "zoo de granby",
+      "enhanced_prompt": "**Persona inventé :** Marion, 36 ans, enseignante, mère de deux enfants de 6 et 8 ans, passionnée par la faune et la nature. Elle cherche des activités éducatives et divertissantes pour sa famille.\n\n**Contexte inventé :** En plein été, Marion planifie une sortie familiale pour les vacances. Elle veut combiner éducation et plaisir en découvrant de nouveaux animaux, tout en s'assurant que ses enfants apprennent et s'amusent.\n\n**Prompt enrichi :** \"Zoo de Granby : informations pour une visite éducative familiale. Marion cherche à émerveiller ses enfants tout en les instruisant sur la faune. Comment planifier une journée enrichissante et captivante pour toute la famille ?\"\n\n**Questions :** Quelles activités éducatives sont proposées ? Y a-t-...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:09.982233Z"
+    },
+    {
+      "index": 72,
+      "original_prompt": "aquarium de québec",
+      "enhanced_prompt": "**Persona :** Sophie, 32 ans, enseignante de biologie au secondaire, vit à Montréal. Passionnée par la nature, elle cherche des idées pour un voyage éducatif avec sa classe. Sophie veut inspirer ses étudiants et renforcer leur compréhension des écosystèmes marins.\n\n**Contexte :** Sophie est en train de planifier une excursion scolaire pour ses élèves et souhaite inclure une visite enrichissante et captivante à l'Aquarium de Québec. Elle espère également intégrer cette sortie à son programme pédagogique sur la biodiversité marine.\n\n**Prompt enrichi :** \"Avis et activités à l'Aquarium de Québec pour groupe d'élèves de secondaire, accès éducatif, ateliers interactifs disponibles\"\n\n**Questions :**\n1. Quels ateliers offre l'aquarium pour renf...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:09.982233Z"
+    },
+    {
+      "index": 73,
+      "original_prompt": "centre d'amusement",
+      "enhanced_prompt": "- Persona : Léa, 33 ans, architecte, mère de deux jeunes enfants, souhaitant renforcer les liens familiaux tout en offrant un moment de détente.\n\n- Contexte : Léa planifie un week-end de détente avec sa famille après une semaine stressante de travail, cherchant un lieu amusant qui ravira petits et grands.\n\n- Prompt amélioré : \"Meilleur centre d'amusement pour famille avec activités kids-friendly et zones de détente pour adultes. Quelles options allient plaisir et repos pour optimiser ce week-end en famille ?\"\n\n- Questions : Quelles activités proposent-elles pour adultes et enfants ? Quelle est l'accessibilité en transports ? Y a-t-il des offres spéciales pour les familles ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 682,
+      "created_at": "2025-09-29T18:44:09.982233Z"
+    },
+    {
+      "index": 74,
+      "original_prompt": "parc d'attraction",
+      "enhanced_prompt": "**Persona** : Emma, 32 ans, chef de projet marketing, mère célibataire, veut renforcer le lien avec son fils de 8 ans tout en se relaxant.\n\n**Contexte** : Emma prévoit une sortie le weekend pour imposer une pause dans son quotidien effréné et offrir à son fils une expérience mémorable avant la rentrée scolaire.\n\n**Prompt enrichi** : \"Parc d'attraction familial qui offre des activités sécurisées pour les enfants de 8 ans, avec des zones de détente pour adultes.\"\n\n**Questions** : Quels parcs offrent des forfaits famille avantageux ? Y aura-t-il des espaces adaptés aux jeunes enfants ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 589,
+      "created_at": "2025-09-29T18:44:09.982233Z"
+    },
+    {
+      "index": 75,
+      "original_prompt": "bora parc",
+      "enhanced_prompt": "**Persona :** Claire, 35 ans, enseignante, mère de deux enfants, passionnée par l'éducation ludique, cherche à offrir à sa famille des expériences riches en découvertes.\n\n**Contexte :** En planifiant des vacances estivales, Claire cherche des activités divertissantes et pédagogiques pour ses enfants, tout en voulant renforcer les liens familiaux.\n\n**Prompt enrichi :** \"Explorer Bora Parc pour des vacances immersives : activités familiales, éducation ludique, moments mémorables.\"\n\n**Questions :** Quels sont les horaires d'ouverture du parc ? Y a-t-il des réductions pour les familles nombreuses ? Quelles sont les activités adaptées pour des enfants de 7 et 9 ans ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 670,
+      "created_at": "2025-09-29T18:44:09.982233Z"
+    },
+    {
+      "index": 76,
+      "original_prompt": "camping",
+      "enhanced_prompt": "- Persona : Lucas, 34 ans, chef de projet IT en télétravail, père de deux jeunes enfants, cherchant à renforcer les liens familiaux et l'amour pour la nature.\n\n- Contexte : Lucas prévoit un week-end prolongé pour décompresser avec sa famille, loin du stress urbain, dans un spot de camping recommandé par des amis.\n\n- Prompt enrichi : \"Options de camping familiales inspirantes pour créer des souvenirs mémorables avec des enfants en bas âge, favorisant la cohésion familiale.\"\n\n- Questions : Quels équipements essentiels emporter pour des enfants ? Comment concilier télétravail et camping ? Quelles activités pour initier les enfants à la nature ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 649,
+      "created_at": "2025-09-29T18:44:13.139449Z"
+    },
+    {
+      "index": 77,
+      "original_prompt": "camping quebec",
+      "enhanced_prompt": "**Persona :** Marc, 42 ans, enseignant, marié avec deux enfants, passionné de nature, veut reconnecter sa famille en partageant des expériences en plein air.\n\n**Contexte :** C'est l'été et Marc prépare des vacances en camping pour sa famille au Québec, cherchant des expériences mémorables qui renforcent les liens familiaux.\n\n**Prompt enrichi :** \"Options de camping pour familles au Québec incluant activités nature et confort. Comment choisir un emplacement favorisant la détente et l'exploration ?\"\n\n**Questions :** \n1. Quels terrains de camping offrent des activités pour les enfants ?\n2. Comment éviter les sites trop fréquentés tout en étant proches de la nature ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 671,
+      "created_at": "2025-09-29T18:44:13.139449Z"
+    },
+    {
+      "index": 78,
+      "original_prompt": "camping oka",
+      "enhanced_prompt": "**Persona :** Sophie, 34 ans, professeur de biologie, habitant Montréal, mère de deux enfants, passionnée par la nature et cherchant des moyens d'éduquer ses enfants à l'extérieur. \n\n**Contexte :** C'est la fin de l'année scolaire et Sophie cherche à planifier un week-end familial pour découvrir des activités de plein air, se ressourcer et renforcer les liens familiaux.\n\n**Prompt amélioré :** \"Camping Oka pour un week-end éducatif en famille, activités nature, proximité Montréal.\"\n\n**Questions :**\n1. Quels types d'activités éducatives pour enfants sont offerts?\n2. Quels sont les meilleurs moyens de transport pour y accéder depuis Montréal?\n3. Quelle est la meilleure période pour profiter des activités en nature?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 721,
+      "created_at": "2025-09-29T18:44:13.139449Z"
+    },
+    {
+      "index": 79,
+      "original_prompt": "hebergement insolite",
+      "enhanced_prompt": "**Persona :** Léa, 34 ans, graphiste freelance, vit à Paris, cherche à se ressourcer et inspirer sa créativité. Elle aime surprendre son entourage par des choix originaux.\n\n**Contexte :** Après un projet stressant, Léa veut s’évader un week-end et découvrir un lieu surprenant pour se régénérer dans un cadre non conformiste.\n\n**Prompt enrichi :** \"Je recherche un hébergement insolite pour stimuler ma créativité et surprendre mes amis par un choix original. Je veux vivre une expérience unique qui me détend.\"\n\n**Questions :** Quelles sont les options près de Paris ? Comment ce séjour peut-il enrichir mon inspiration créative ? Comment partager cette expérience avec mes amis ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 681,
+      "created_at": "2025-09-29T18:44:13.139449Z"
+    },
+    {
+      "index": 80,
+      "original_prompt": "chalet insolite",
+      "enhanced_prompt": "**Persona inventé :** Claire, 34 ans, graphiste freelance à Lyon, cherche inspiration pour de nouveaux designs. Elle apprécie les escapades qui combinent nature et originalité, souhaitant partager ces expériences sur son blog.\n\n**Contexte inventé :** Préparant un week-end de ressourcement, Claire recherche un chalet insolite en montagne pour y puiser créativité et sérénité, loin de la ville.\n\n**Prompt enrichi :** \"Trouver un chalet insolite en montagne pour inspirer mes projets de design, offrant tranquillité et originalité. Idéal pour blogueurs en quête de contenu authentique.\"\n\n**Questions :** Où trouver un chalet qui allie esthétique et confort ? Quels services singuliers sont proposés ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 699,
+      "created_at": "2025-09-29T18:44:13.139449Z"
+    },
+    {
+      "index": 81,
+      "original_prompt": "hébergement insolite quebec",
+      "enhanced_prompt": "**Persona :** Sophie, 32 ans, graphiste indépendante. Elle cherche à se ressourcer après une période de travail intense tout en alimentant sa créativité. Elle valorise l'originalité et l'expérimentation.\n\n**Contexte :** Après avoir terminé un gros projet, Sophie veut partir pour une courte escapade afin de stimuler son inspiration et se reconnecter avec la nature.\n\n**Prompt enrichi :** \"Options d'hébergement insolite au Québec pour une expérience créative et ressourçante afin d’inspirer mes projets artistiques. Favoriser des lieux uniques pour échapper à la routine et se démarquer sur les réseaux sociaux.\"\n\n**Questions :** Quels hébergements favorisent la créativité ? Y a-t-il des activités artistiques à proximité ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 725,
+      "created_at": "2025-09-29T18:44:17.321620Z"
+    },
+    {
+      "index": 82,
+      "original_prompt": "hotel quebec",
+      "enhanced_prompt": "**Persona :** Clara, 32 ans, architecte d'intérieur, prépare un voyage d'anniversaire avec son partenaire, cherchant des expériences uniques.\n\n**Contexte :** Clara et son partenaire souhaitent découvrir Québec pour célébrer leurs 10 ans ensemble. Ils recherchent un hôtel qui reflète le charme local et offre des moments mémorables.\n\n**Prompt amélioré :** \"Cherche un hôtel à Québec offrant une ambiance romantique et des expériences locales authentiques, idéal pour célébrer un anniversaire.\"\n\n**Questions :** Quels hôtels offrent des packages spéciaux pour les couples ? Y a-t-il des visites à proximité pour découvrir la culture locale ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 640,
+      "created_at": "2025-09-29T18:44:17.321620Z"
+    },
+    {
+      "index": 83,
+      "original_prompt": "hébergement",
+      "enhanced_prompt": "**Persona :** Léa, 34 ans, consultante en marketing vivant à Paris, souhaite se détendre après une année chargée. Maman de deux enfants, elle valorise les souvenirs familiaux et cherche des expériences mémorables.\n\n**Contexte :** Léa planifie des vacances estivales avec sa famille dans le sud de la France, visant détente et connexion avec la nature, le tout sans stress logistique.\n\n**Prompt enrichi :** Recherchant un hébergement familial chaleureux dans le sud de la France pour des vacances d'été, Léa désire une expérience alliant confort, proximité de la nature et opportunité de se ressourcer. Elle souhaite être perçue comme une mère attentionnée qui crée des souvenirs positifs.\n\n**Questions :** Quels sont les avis des autres familles s...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:17.321620Z"
+    },
+    {
+      "index": 84,
+      "original_prompt": "auberge",
+      "enhanced_prompt": "**Persona** : Clara, 29 ans, rédactrice freelance, vit en banlieue parisienne. Elle recherche des endroits pittoresques pour ses escapades de week-end et souhaite parfois s'évader de son quotidien tout en découvrant de nouvelles histoires pour ses écrits.\n\n**Contexte** : Clara, en quête d'inspiration pour son prochain article sur les hébergements insolites, décide de partir en week-end. Avide de tranquillité et d'authenticité, elle veut trouver une auberge charmante et unique pour nourrir son inspiration.\n\n**Prompt enrichi** : \"Découvrir une auberge authentique en campagne pour s'évader, se ressourcer et enrichir mes écrits.\"\n\n**Questions** : Quelles auberges offrent des expériences uniques ? Quelle ambiance puis-je attendre là-bas ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 743,
+      "created_at": "2025-09-29T18:44:17.321620Z"
+    },
+    {
+      "index": 85,
+      "original_prompt": "vacances quebec",
+      "enhanced_prompt": "**Persona** : Julie, 34 ans, architecte à Montréal, mère célibataire de deux enfants. Elle cherche à échapper à son quotidien chargé et à créer des souvenirs inoubliables.\n\n**Contexte** : Ayant récemment terminé un projet stressant, Julie désire passer du temps de qualité en vacances au Québec durant les vacances scolaires d'automne.\n\n**Prompt enrichi** : \"Julie cherche une escapade au Québec pour se ressourcer, découvrir la nature et vivre des expériences familiales authentiques, tout en enseignant l'importance de l'aventure et du lien familial à ses enfants.\"\n\n**Questions** :\n1. Quelles activités récréatives sont adaptées aux enfants dans la région?\n2. Comment puis-je intégrer un moment éducatif dans ces vacances?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 725,
+      "created_at": "2025-09-29T18:44:17.321620Z"
+    },
+    {
+      "index": 86,
+      "original_prompt": "tourisme quebec",
+      "enhanced_prompt": "**Persona** : Claire, 34 ans, consultante en marketing digital à Paris, est surmenée. Elle veut s'évader et cherche une destination alliant culture et nature pour revitaliser sa créativité.\n\n**Contexte** : Ayant récemment terminé un projet exigeant, Claire souhaite profiter de ses congés pour prendre du recul et découvrir de nouveaux horizons inspirants.\n\n**Prompt Enrichi** : \"Quelles expériences culturelles et naturelles uniques offre le Québec pour une professionnelle surmenée cherchant à revitaliser sa créativité ?\"\n\n**Questions** : Quelles sont les meilleures périodes pour visiter le Québec ? Quels circuits permettent de combiner détente et découverte culturelle ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 676,
+      "created_at": "2025-09-29T18:44:20.793075Z"
+    },
+    {
+      "index": 87,
+      "original_prompt": "idée vacances été 2024 québec",
+      "enhanced_prompt": "**Persona inventé :** Clara, 33 ans, responsable marketing dans une entreprise technologique, célibataire, aime découvrir de nouvelles cultures et paysages pour se ressourcer.\n\n**Contexte inventé :** Après une année intense au travail, Clara prévoit d'explorer le Québec pendant l'été 2024, cherchant des expériences enrichissantes et relaxantes qui lui permettront de se déconnecter et de se revitaliser.\n\n**Prompt enrichi :** \"Recherchez des idées de vacances d'été 2024 au Québec pour Clara, 33 ans, responsable marketing, souhaitant se ressourcer, découvrir la culture locale et avoir l'opportunité de rencontrer des gens inspirants.\"\n\n**Questions :** Quels sont les événements culturels incontournables au Québec l'été prochain ? Quels héberg...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:20.793075Z"
+    },
+    {
+      "index": 88,
+      "original_prompt": "code promo super aqua club",
+      "enhanced_prompt": "- **Persona inventé** : Clara, 34 ans, mère de deux enfants, responsable marketing, aime planifier des sorties en famille ludiques mais économiques pour renforcer les liens familiaux.\n\n- **Contexte inventé** : Avec les vacances scolaires qui approchent, Clara cherche à offrir une journée mémorable à ses enfants tout en respectant le budget familial. Elle espère aussi que ses enfants se souviendront de ces expériences partagées.\n\n- **Prompt enrichi** : \"Recherchez un code promo Super Aqua Club pour organiser une sortie familiale abordable et inoubliable, stimulant la complicité et permettant de partager ces moments sur les réseaux sociaux.\"\n\n- **Questions** : Quels autres avantages offre le Super Aqua Club ? Comment optimiser la journée p...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:20.793075Z"
+    },
+    {
+      "index": 89,
+      "original_prompt": "rabais zoo granby",
+      "enhanced_prompt": "**Persona :** Marie, 35 ans, enseignante à Montréal, mariée avec deux enfants. Aime les sorties éducatives en famille et cherche des activités abordables. Veut créer des souvenirs précieux et éducatifs.\n\n**Contexte :** Pendant les vacances de printemps, elle planifie une sortie pour ses enfants afin de les divertir tout en restant dans son budget. Elle souhaite encourager l'apprentissage dans un cadre ludique et se sentir fière de son rôle parental.\n\n**Prompt enrichi :** \"Trouver des rabais pour le Zoo de Granby en avril pour une visite éducative en famille, permettant une journée enrichissante sans dépasser le budget.\"\n\n**Questions :** Quels rabais sont disponibles pour les familles ? Y a-t-il des promotions spéciales pour les enseignan...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:20.793075Z"
+    },
+    {
+      "index": 90,
+      "original_prompt": "forfait",
+      "enhanced_prompt": "**Persona :** Clara, 32 ans, manageuse RH, Parisienne, passionnée de voyages, cherche à optimiser son budget loisirs pour offrir de nouvelles expériences à son équipe et à elle-même.\n\n**Contexte :** À la suite d'une augmentation de son rôle, Clara planifie un séminaire d'équipe et souhaite inclure des activités de team building originales sans dépasser le budget alloué.\n\n**Prompt enrichi :** \"Forfaits activités team building abordables pour séminaire à Paris. Clara vise à renforcer la cohésion d'équipe tout en étant perçue comme innovante et soucieuse du bien-être. Opportunité de découverte et renforcement de son rôle de leader inspirante.\"\n\n**Questions :**\n1. Quels forfaits incluent des activités culturelles enrichissantes ?\n2. Y a-t-il...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:20.793075Z"
+    },
+    {
+      "index": 91,
+      "original_prompt": "arbre en arbre estrie",
+      "enhanced_prompt": "**Persona :** Marie, 35 ans, architecte paysagiste, vit à Montréal. Aimant la nature et cherchant des activités familiales enrichissantes, elle veut renforcer les liens avec ses enfants.\n\n**Contexte :** Un samedi, Marie envisage une sortie inoubliable avec sa famille, mêlant aventure et éducation sur l'importance de la nature. Elle pense à une escapade dans les arbres, alliant plaisir et apprentissage pour ses enfants.\n\n**Prompt amélioré :** \"Arbre en arbre Estrie pour aventure familiale éducative, renforçant les liens tout en découvrant la nature.\"\n\n**Questions :** Quels coûts sont associés à l'activité ? Quelles sont les meilleures périodes pour cette visite ? Y a-t-il des restrictions d'âge ou des consignes de sécurité spécifiques ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 745,
+      "created_at": "2025-09-29T18:44:23.806112Z"
+    },
+    {
+      "index": 92,
+      "original_prompt": "bungee quebec",
+      "enhanced_prompt": "**Persona inventé** : Claire, 32 ans, gestionnaire de projet à Montréal, récemment promue, en quête de nouvelles sensations fortes pour célébrer sa réussite professionnelle et sortir de sa zone de confort.\n\n**Contexte inventé** : Après une année de travail intense, Claire souhaite partager une expérience unique avec ses amis pour renforcer leurs liens. Elle envisage une aventure en plein air à Québec durant un week-end de printemps.\n\n**Prompt enrichi** : \"Activités de saut à l'élastique à Québec pour adultes, visant à célébrer une promotion par une expérience exaltante, par des gestionnaires cherchant à renforcer les liens d'amitié tout en recherchant des sensations fortes.\"\n\n**Questions** : Quels sont les tarifs pour un groupe ? Y a-t-i...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:23.806112Z"
+    },
+    {
+      "index": 93,
+      "original_prompt": "via ferrata chute montmorency",
+      "enhanced_prompt": "**Persona** : Sophie, 32 ans, architecte, vit à Québec. Passionnée par l'escalade, elle cherche des activités pour se détendre le week-end. Elle souhaite impressionner ses pairs avec des photos spectaculaires.\n\n**Contexte** : Un samedi matin, Sophie a un week-end libre après avoir finalisé un projet important. Elle envisage une aventure en plein air avec des amis.\n\n**Prompt enrichi** : Sophie explore les options pour une \"via ferrata à la chute Montmorency\". Elle souhaite repousser ses limites, partageant l'expérience sur les réseaux pour renforcer son image d'aventurière audacieuse.\n\n**Questions** :\n1. Quels équipements sont nécessaires pour la via ferrata ?\n2. Comment se préparer physiquement pour cette activité ?\n3. Quelles sont les c...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:23.806112Z"
+    },
+    {
+      "index": 94,
+      "original_prompt": "karting quebec",
+      "enhanced_prompt": "**Persona :** Marc, 35 ans, chef de projet marketing, vivant à Montréal. Passionné de sports mécaniques, il cherche à organiser un événement team-building.\n\n**Contexte :** Marc planifie une journée de cohésion d'équipe à la campagne et pense au karting pour stimuler l'adrénaline et renforcer l'esprit d'équipe.\n\n**Prompt amélioré :** \"Organiser session de karting au Québec pour team-building, recherche pistes adaptées et offres de groupe.\"\n\n**Questions :** Quels sont les meilleurs circuits de karting pour des événements d'entreprise au Québec ? Quelles sont les offres spéciales pour groupes ? Comment garantir une expérience sécurisée et mémorable pour l’équipe ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 669,
+      "created_at": "2025-09-29T18:44:23.806112Z"
+    },
+    {
+      "index": 95,
+      "original_prompt": "go kart quebec",
+      "enhanced_prompt": "**Persona** : Marc, 29 ans, ingénieur en mécanique, célibataire, vit à Montréal. Passionné de sports mécaniques, il cherche à organiser une sortie mémorable avec ses amis.\n\n**Contexte** : Un long week-end approche et Marc veut défier ses amis lors d'une compétition de karting en plein air près de Québec, combinant adrénaline et camaraderie.\n\n**Prompt enrichi** : \"Meilleures pistes de karting en plein air près de Québec pour une compétition amicale, avec options pour groupes.\"\n\n**Questions** : Quels sont les horaires et disponibilités ? Existe-t-il des packages pour groupes ? Y a-t-il un service de restauration sur place ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 629,
+      "created_at": "2025-09-29T18:44:23.806112Z"
+    },
+    {
+      "index": 96,
+      "original_prompt": "karting intérieur québec",
+      "enhanced_prompt": "**Persona :** Emma, 28 ans, ingénieure à Montréal, passionnée par les sports automobiles. Elle cherche des activités dynamiques pour renforcer les liens avec ses collègues.\n\n**Contexte :** Emma organise une sortie d'équipe pour améliorer la cohésion au travail. Elle veut partager sa passion pour le karting afin de motiver ses coéquipiers.\n\n**Prompt enrichi :** \"Karting intérieur Québec pour renforcement d'équipe - activités dynamiques et conviviales pour des ingénieurs, créant des souvenirs mémorables.\"\n\n**Questions :** Quels circuits offrent des forfaits pour groupes ? Comment rendre l'activité accessible aux débutants ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 629,
+      "created_at": "2025-09-29T18:44:26.508525Z"
+    },
+    {
+      "index": 97,
+      "original_prompt": "piste cyclable",
+      "enhanced_prompt": "- Persona : Sophie, 34 ans, manager en marketing digital, vivant en banlieue parisienne, motivée par un mode de vie sain et éco-responsable.\n\n- Contexte : Sophie prépare une campagne promouvant la mobilité douce et souhaite intégrer des pistes cyclables près des bureaux de son entreprise afin de réduire l'empreinte carbone de ses employés.\n\n- Prompt enrichi : \"Rechercher pistes cyclables pour faciliter déplacements écolo employés, réduire pollution autour bureaux et encourager cyclisme urbain. Comment impacte cela engagement entreprise en RSE?\"\n\n- Questions : Quelle est la durée optimale d'un trajet à vélo pour employés? Quels avantages fiscaux pour entreprise?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 669,
+      "created_at": "2025-09-29T18:44:26.508525Z"
+    },
+    {
+      "index": 98,
+      "original_prompt": "pistes cyclables quebec",
+      "enhanced_prompt": "**Persona :** Julien, 34 ans, ingénieur logiciel en télétravail, vit à Québec. Cycliste passionné, il souhaite entretenir sa forme et réduire son empreinte carbone en utilisant son vélo pour ses déplacements quotidiens.\n\n**Contexte :** Julien vient de déménager dans un nouveau quartier et envisage de choisir son itinéraire quotidien pour profiter des pistes cyclables de manière sécuritaire, surtout avec le retour du beau temps.\n\n**Prompt enrichi :** \"Explorer les pistes cyclables de Québec pour trouver des itinéraires sécuritaires et écologiques soutenant ainsi mon mode de vie durable et actif.\"\n\n**Questions :** Quelle est la meilleure piste pour éviter la circulation ? Quelles infrastructures existent pour se reposer en chemin ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 739,
+      "created_at": "2025-09-29T18:44:26.508525Z"
+    },
+    {
+      "index": 99,
+      "original_prompt": "piste cyclable sherbrooke",
+      "enhanced_prompt": "**Persona :** Léa, 34 ans, architecte paysagiste à Sherbrooke, passionnée par le cyclisme urbain et l’environnement. Elle aime créer des espaces verts connectés et encourager le transport durable.\n\n**Contexte :** Léa prépare un projet de revitalisation urbaine axé sur la mobilité verte. Elle doit évaluer l'efficacité de nouvelles pistes cyclables à Sherbrooke.\n\n**Prompt enrichi :** Léa recherche des informations sur les pistes cyclables de Sherbrooke pour concevoir des plans d’aménagement durable, améliorer la sécurité des cyclistes et renforcer son engagement écologique.\n\n**Questions :** \n1. Quels sont les retours des cyclistes sur ces pistes ?\n2. Comment intègrer ces pistes dans un plan d'urbanisme innovant ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 720,
+      "created_at": "2025-09-29T18:44:26.508525Z"
+    },
+    {
+      "index": 100,
+      "original_prompt": "mini putt",
+      "enhanced_prompt": "- **Persona inventé :** Lucas, 34 ans, développeur web, marié avec deux enfants, passionné de golf miniature, cherche à partager des moments de qualité.\n  \n- **Contexte inventé :** En vacances, Lucas veut décompresser et divertir sa famille lors d'un après-midi ensoleillé. Il cherche un mini-golf à proximité.\n\n- **Prompt enrichi :** \"Rechercher un mini-golf proche pour un après-midi en famille, afin de créer des souvenirs agréables, se détendre et renforcer les liens familiaux tout en partageant sa passion du golf.\"\n\n- **Questions :** Où se trouve le meilleur mini-golf familial près de moi ? Quels sont les avis sur les installations locales de mini-golf ? Y a-t-il des offres spéciales pour les familles ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 713,
+      "created_at": "2025-09-29T18:44:26.508525Z"
+    },
+    {
+      "index": 101,
+      "original_prompt": "mini golf",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 30000, Requested 511. Please try again in 1.022s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:28.946180Z"
+    },
+    {
+      "index": 102,
+      "original_prompt": "mini putt granby",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29835, Requested 512. Please try again in 694ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:28.946180Z"
+    },
+    {
+      "index": 103,
+      "original_prompt": "exposition voiture ancienne granby",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 30000, Requested 517. Please try again in 1.034s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:28.946180Z"
+    },
+    {
+      "index": 104,
+      "original_prompt": "voiture ancienne granby 2024",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 30000, Requested 515. Please try again in 1.03s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:28.946180Z"
+    },
+    {
+      "index": 105,
+      "original_prompt": "calendrier exposition voiture ancienne 2024 granby",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 30000, Requested 521. Please try again in 1.042s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:28.946180Z"
+    },
+    {
+      "index": 106,
+      "original_prompt": "spa finlandais",
+      "enhanced_prompt": "**Persona :** Sophie, 34 ans, travailleuse freelance en design graphique, récemment installée à Helsinki, souhaite s'intégrer et réduire son stress.\n\n**Contexte :** Après une semaine chargée de projets, Sophie découvre les bienfaits des rituels locaux et cherche une expérience relaxante et authentique.\n\n**Prompt enrichi :** \"Trouver un spa finlandais à Helsinki qui offre une expérience authentique de sauna pour se détendre et rencontrer des locaux tout en s'immergeant dans la culture.\"\n\n**Questions :** Quels sont les meilleurs spas pour débutants ? Existe-t-il des événements sociaux dans ces spas ? Comment les locaux perçoivent-ils les nouveaux venus ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 660,
+      "created_at": "2025-09-29T18:44:33.423382Z"
+    },
+    {
+      "index": 107,
+      "original_prompt": "spa nordique",
+      "enhanced_prompt": "**Persona :** Élise, 35 ans, architecte, vit à Montréal. Elle cherche à réduire son stress tout en nourrissant son esprit créatif. Souhaite aussi renforcer les liens avec son partenaire.\n\n**Contexte :** Après plusieurs semaines intenses sur un projet, Élise souhaite une escapade relaxante pour l'anniversaire de son couple, tout en explorant de nouvelles inspirations pour ses designs.\n\n**Prompt enrichi :** \"Recherches pour un spa nordique à proximité de Montréal offrant un cadre inspirant combinant relaxation et créativité. Élise veut un espace qui détend et stimule l'imagination tout en valorisant des moments intimes en couple.\"\n\n**Questions :**\n1. Quels sont les services uniques proposés par ce spa ?\n2. Comment se rendre au spa sans voi...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:33.423382Z"
+    },
+    {
+      "index": 108,
+      "original_prompt": "spa le finlandais",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29938, Requested 513. Please try again in 902ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:33.423382Z"
+    },
+    {
+      "index": 109,
+      "original_prompt": "village du pere noel",
+      "enhanced_prompt": "**Persona :** Elise, 35 ans, mère célibataire et enseignante, jongle entre sa carrière et l'éducation de ses deux enfants, souhaitant leur offrir des expériences magiques durant les fêtes.\n\n**Contexte :** En novembre, à l'approche des vacances, Elise cherche une activité féérique pour raviver la magie de Noël chez ses enfants, tout en trouvant un moment de repos et de partage familial.\n\n**Prompt enrichi :** Recherche pour planifier un voyage au \"village du père Noël\" afin de vivre une expérience magique et renforcer les liens familiaux, tout en créant des souvenirs mémorables et en montrant l'esprit festif à ses enfants.\n\n**Questions :** Quels sont les meilleurs moments pour visiter? Quelle est la capacité d'hébergement proche? Y a-t-il ...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:33.423382Z"
+    },
+    {
+      "index": 110,
+      "original_prompt": "la fabuleuse histoire d'un royaume",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29587, Requested 517. Please try again in 208ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:33.423382Z"
+    },
+    {
+      "index": 111,
+      "original_prompt": "parc omega",
+      "enhanced_prompt": "**Persona :** Clara, 34 ans, enseignante en biologie passionnée par la faune. Elle vit à Montréal avec son partenaire et envisage d'organiser une sortie éducative et amusante pour ses élèves.\n\n**Contexte :** Avec l'arrivée du printemps, Clara souhaite trouver un espace permettant à ses élèves de découvrir la faune canadienne tout en s'amusant. Elle recherche un lieu qui pourrait concilier éducation et émerveillement.\n\n**Prompt enrichi :** \"Parc Omega pour une sortie éducative réussie : faune canadienne, ateliers interactifs, événements spéciaux pour groupes scolaires, sentir l'excitation de la découverte, partager la passion pour la nature.\"\n\n**Questions :** Quels ateliers sont disponibles pour les groupes scolaires ? Comment le Parc Ome...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:37.531822Z"
+    },
+    {
+      "index": 112,
+      "original_prompt": "st jean port joli",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29986, Requested 513. Please try again in 998ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:37.531822Z"
+    },
+    {
+      "index": 113,
+      "original_prompt": "venise en quebec",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29776, Requested 512. Please try again in 576ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:37.531822Z"
+    },
+    {
+      "index": 114,
+      "original_prompt": "les grandes bergeronnes",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29832, Requested 514. Please try again in 692ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:37.531822Z"
+    },
+    {
+      "index": 115,
+      "original_prompt": "glissade st sauveur",
+      "enhanced_prompt": "**Persona inventé :** Marianne, 34 ans, coordinatrice d'événements, mère de deux enfants, aime les activités en plein air pour créer des souvenirs familiaux et se déstresser du travail.\n\n**Contexte inventé :** Marianne envisage un week-end en famille. Elle souhaite une activité qui plaira à ses enfants et qui offrira une échappatoire à la routine.\n\n**Prompt enrichi :** Recherche glissade St-Sauveur fonctionnelle pour planifier une sortie familiale mémorable et renforcer les liens. Elle désire être perçue comme une mère attentionnée et aventureuse. En quête d'une nouvelle opportunité de détente et de souvenirs.\n\n**Questions :** \n1. Quels sont les horaires des glissades ?\n2. Y-a-t-il des offres spéciales pour les familles ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 731,
+      "created_at": "2025-09-29T18:44:37.531822Z"
+    },
+    {
+      "index": 116,
+      "original_prompt": "station de ski",
+      "enhanced_prompt": "**Persona :** Julia, 33 ans, architecte à Lyon, passionnée de sports de plein air, souhaite offrir un week-end mémorable à sa famille. \n\n**Contexte :** Avec l'hiver approchant, et après une année de projets professionnels intenses, Julia cherche une évasion montagnarde pour déconnecter et créer des souvenirs avec ses enfants.\n\n**Prompt enrichi :** \"Station de ski familiale avec activités pour enfants et détente spa à proximité pour combiner moments ludiques et relaxation.\"\n\n**Questions :** \n1. Quelles stations proposent des écoles de ski pour débutants ? \n2. Quels hébergements offrent des vues panoramiques sur les montagnes ? \n3. Y a-t-il des options de restauration locale sur place ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 693,
+      "created_at": "2025-09-29T18:44:40.829289Z"
+    },
+    {
+      "index": 117,
+      "original_prompt": "glissade sur tube st sauveur",
+      "enhanced_prompt": "**Persona :** Jules, 32 ans, ingénieur logiciel, marié, père de deux enfants. Passionné par la nature, il cherche à passer plus de temps en famille et à organiser des activités divertissantes.\n\n**Contexte :** Un samedi d'hiver, Jules veut divertir ses enfants et chercher une activité qui allie aventure et moments en famille. Il a entendu parler du parc de glissades sur tube à Saint-Sauveur et souhaite plus de détails.\n\n**Prompt enrichi :** \"Explorer les options de glissade sur tube à Saint-Sauveur pour une journée familiale inoubliable. Comment rendre cette expérience excitante pour les enfants et reposante pour les parents ?\"\n\n**Questions :** Quels sont les tarifs et horaires ? Y-a-t-il des facilités pour les enfants en bas âge ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 740,
+      "created_at": "2025-09-29T18:44:40.829289Z"
+    },
+    {
+      "index": 118,
+      "original_prompt": "souper spectacle",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29665, Requested 512. Please try again in 354ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:40.829289Z"
+    },
+    {
+      "index": 119,
+      "original_prompt": "spectacle saguenay",
+      "enhanced_prompt": "**Persona :** Mathieu, 34 ans, professeur de musique à Montréal. Récemment transféré à Saguenay, il cherche à se connecter à la scène culturelle locale. Socialement, il veut être perçu comme un passionné d'arts. Son objectif est de découvrir des inspirations pour ses cours.\n\n**Contexte :** Un week-end de novembre, Mathieu, nouvellement installé à Saguenay, souhaite explorer les spectacles locaux pour se familiariser avec la scène artistique du coin.\n\n**Prompt enrichi :** \"Quels sont les spectacles à Saguenay en novembre ?\"\n\n**Questions :** Quels artistes locaux sont en tête d'affiche ? Y a-t-il des spectacles impliquant de la musique live ? Comment réserver des places à l'avance ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 689,
+      "created_at": "2025-09-29T18:44:40.829289Z"
+    },
+    {
+      "index": 120,
+      "original_prompt": "piece de theatre autour de moi",
+      "enhanced_prompt": "**Persona inventé :** Clara, 28 ans, dramaturge en herbe, vit à Paris. Elle dirige un atelier théâtre pour adolescents et aspire à monter une pièce reflétant les défis modernes des jeunes. Elle est motivée par l'impact social et cherche à renforcer son identité professionnelle.\n\n**Contexte inventé :** Clara est au café après un atelier inspirant où les jeunes ont partagé des histoires personnelles poignantes. Elle veut créer une pièce engageante pour le festival de théâtre local.\n\n**Prompt enrichi :** \"Créer une pièce de théâtre centrée sur les luttes et réussites des jeunes, captant leur langage et émotions authentiques.\"\n\n**Questions :** Quels thèmes résonneront avec leur expérience ? Comment rendre le récit impactant et inclusif ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 743,
+      "created_at": "2025-09-29T18:44:40.829289Z"
+    },
+    {
+      "index": 121,
+      "original_prompt": "carte du quebec",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29957, Requested 512. Please try again in 938ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:45.076563Z"
+    },
+    {
+      "index": 122,
+      "original_prompt": "carte routière du québec",
+      "enhanced_prompt": "**Persona** : Sophie, 43 ans, organisatrice de voyages culturels, aime offrir des expériences authentiques. Elle souhaite découvrir des lieux peu connus pour des excursions.\n\n**Contexte** : Sophie prépare un nouveau circuit culturel au Québec afin de proposer des itinéraires exclusifs et hors des sentiers battus pour ses clients.\n\n**Prompt enrichi** : \"Carte routière détaillée du Québec permettant d'identifier des routes secondaires et des lieux culturels cachés, idéale pour concevoir des itinéraires uniques.\"\n\n**Questions** :\n1. Quels sont les sites peu touristiques à mettre en avant ?\n2. Comment éviter les zones à fort trafic ?\n3. Quelles routes offrent les paysages les plus pittoresques ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 700,
+      "created_at": "2025-09-29T18:44:45.076563Z"
+    },
+    {
+      "index": 123,
+      "original_prompt": "carte du québec détaillée",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29571, Requested 515. Please try again in 172ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:45.076563Z"
+    },
+    {
+      "index": 124,
+      "original_prompt": "train de charlevoix",
+      "enhanced_prompt": "- **Persona :** Sophie, 34 ans, architecte, mère de deux enfants, passionnée par les voyages culturels, cherche à créer des souvenirs mémorables en famille.\n\n- **Contexte :** Sophie planifie des vacances en famille au Québec durant le printemps. Elle est déjà allée à Charlevoix en voiture et préfère maintenant une expérience plus relaxante et panoramique.\n\n- **Prompt enrichi :** \"Explorer le Train de Charlevoix pour une aventure familiale inoubliable; profiter des paysages pour se détendre et se rapprocher de mes enfants tout en leur offrant une nouvelle expérience culturelle immersive.\"\n\n- **Questions :** Quels arrêts sont les plus instructifs pour les enfants ? Comment optimiser le voyage pour maximiser le confort familial ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 736,
+      "created_at": "2025-09-29T18:44:45.076563Z"
+    },
+    {
+      "index": 125,
+      "original_prompt": "voyage en train au québec",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 30000, Requested 515. Please try again in 1.03s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:45.076563Z"
+    },
+    {
+      "index": 126,
+      "original_prompt": "train touristique",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29654, Requested 513. Please try again in 334ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:48.938106Z"
+    },
+    {
+      "index": 127,
+      "original_prompt": "traversier sept iles",
+      "enhanced_prompt": "**Persona :** Lucie, 32 ans, ingénieure environnementale en télétravail, passionnée de nature et souhaitant explorer les paysages québécois pour se ressourcer et se déconnecter du stress urbain.\n\n**Contexte :** Lucie souhaite organiser une escapade de fin de semaine pour découvrir les îles environnantes de Sept-Îles en bateau, en garantissant un itinéraire sans encombre.\n\n**Prompt enrichi :** \"Informations sur le traversier à Sept-Îles pour organiser une escapade nature ce week-end : horaires, coût, réservations. Cherche à vivre une expérience sereine en explorant des paysages naturels.\"\n\n**Questions :** Quels sont les horaires des traversiers ? Y a-t-il des réductions pour les résidents ? Que puis-je visiter sur les îles ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 733,
+      "created_at": "2025-09-29T18:44:48.938106Z"
+    },
+    {
+      "index": 128,
+      "original_prompt": "croisiere lac st jean",
+      "enhanced_prompt": "**Persona inventé** : Sophie, 34 ans, gestionnaire de projet dans une entreprise de technologies, vit à Montréal, passionnée par la nature et la photographie. Elle cherche des moments de détente pour échapper au stress urbain.\n\n**Contexte inventé** : En plein été, Sophie planifie une escapade pour célébrer son anniversaire de mariage. Elle souhaite surprendre son conjoint avec une activité unique qui combine nature et relaxation.\n\n**Prompt enrichi** : \"Explorer les croisières offertes sur le lac Saint-Jean qui offrent une expérience relaxante et panoramique, idéale pour un moment romantique et mémorable.\"\n\n**Questions** : Quels lieux pittoresques peut-on voir autour du lac ? Y a-t-il des offres spéciales pour les anniversaires ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 738,
+      "created_at": "2025-09-29T18:44:48.938106Z"
+    },
+    {
+      "index": 129,
+      "original_prompt": "traversier gaspesie",
+      "enhanced_prompt": "**Persona inventé :** Sophie, 38 ans, enseignante de biologie vivant à Québec. Elle planifie une escapade en famille pour découvrir la beauté naturelle de la Gaspésie et renforcer les liens familiaux.\n\n**Contexte inventé :** Avec les vacances d'été approchant, Sophie recherche les meilleures options de transport pour sa famille et souhaite vivre une expérience mémorable et sans stress.\n\n**Prompt enrichi :** \"Sophie cherche des infos sur le traversier pour la Gaspésie, espérant une traversée agréable et des souvenirs inoubliables, tout en renforçant son image de mère organisée.\"\n\n**Questions :** Quels sont les horaires du traversier Gaspésie ? Y a-t-il des activités à bord pour les enfants ? Comment réserver à l'avance ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 729,
+      "created_at": "2025-09-29T18:44:48.938106Z"
+    },
+    {
+      "index": 130,
+      "original_prompt": "vacances avec chien",
+      "enhanced_prompt": "**Persona :** Léa, 32 ans, graphiste freelance. Elle vit seule avec son chien Max, un golden retriever. Passionnée par la nature, elle veut partager des moments uniques avec Max. \n\n**Contexte :** Avec des semaines de travail chargées, Léa souhaite s'évader le temps d'une semaine dans un cadre serein, où elle pourra se ressourcer et passer du temps de qualité avec Max sans contraintes.\n\n**Prompt enrichi :** \"Destinations vacances sereines pour profiter avec Max, mon chien, tout en explorant la nature environnante où les animaux sont les bienvenus.\"\n\n**Questions :** Où puis-je trouver des logements acceptant les chiens ? Quelles activités sont adaptées à Max et moi ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 673,
+      "created_at": "2025-09-29T18:44:48.938106Z"
+    },
+    {
+      "index": 131,
+      "original_prompt": "hotel avec chien",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29867, Requested 512. Please try again in 758ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:52.293564Z"
+    },
+    {
+      "index": 132,
+      "original_prompt": "voyager avec son chien au québec",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29570, Requested 517. Please try again in 174ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:52.293564Z"
+    },
+    {
+      "index": 133,
+      "original_prompt": "labyrinthe",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29740, Requested 511. Please try again in 502ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:52.293564Z"
+    },
+    {
+      "index": 134,
+      "original_prompt": "labyrinthe quebec",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29753, Requested 513. Please try again in 532ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:44:52.293564Z"
+    },
+    {
+      "index": 135,
+      "original_prompt": "labyrinthe extérieur",
+      "enhanced_prompt": "- Persona : Amélie, 34 ans, paysagiste passionnée, récemment mutée en province avec une envie de se connecter avec la nature pour attirer plus de clients et diversifier ses services.\n\n- Contexte : En pleine exploration d'un parc régional, Amélie envisage de créer un labyrinthe extérieur pour un domaine local, cherchant à marier esthétisme et fonction.\n\n- Prompt enrichi : Amélie recherche des idées pour concevoir un labyrinthe extérieur alliant esthétique, écologie et divertissement, séduisant ainsi potentiels clients et offrant une expérience unique au public.\n\n- Questions : Comment intégrer des éléments naturels pour un impact visuel captivant ? Quelles plantes sont les plus adaptées pour un labyrinthe durable et accessible ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 736,
+      "created_at": "2025-09-29T18:44:52.293564Z"
+    },
+    {
+      "index": 136,
+      "original_prompt": "microbrasserie la malbaie",
+      "enhanced_prompt": "**Persona :** Marie, 34 ans, graphiste freelance à Montréal, passionnée de bières artisanales, cherche de nouveaux lieux à découvrir en famille. Elle valorise l'authenticité et les expériences partagées.\n\n**Contexte :** En vacances à La Malbaie avec sa famille, Marie souhaite trouver une microbrasserie conviviale. Elle espère vivre une expérience locale unique et rencontrer des passionnés du milieu brassicole.\n\n**Prompt enrichi :** \"Recherche sur la microbrasserie à La Malbaie pour une expérience immersive et authentique en famille, et des interactions enrichissantes avec les locaux passionnés.\"\n\n**Questions :**\n1. Quels événements ou dégustations sont organisés ?\n2. Quels types de bières sont disponibles ?\n3. Y a-t-il des options pour l...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:56.273840Z"
+    },
+    {
+      "index": 137,
+      "original_prompt": "microbrasserie rimouski",
+      "enhanced_prompt": "**Persona :** Martin, 29 ans, ingénieur logiciel, passionné de bières artisanales, cherche à découvrir de nouveaux endroits pour ses loisirs et élargir son cercle social.\n\n**Contexte :** En week-end à Rimouski pour un mariage, Martin souhaite profiter de son temps libre pour explorer la scène brassicole locale. Il veut ressentir la satisfaction de découvrir des saveurs uniques et impressionner ses amis avec ses trouvailles à son retour.\n\n**Prompt enrichi :** \"Suggestions de microbrasseries tendance à Rimouski offrant des dégustations uniques et atmosphère conviviale.\"\n\n**Questions :** Quelles bières sont les plus recommandées ? Y a-t-il des événements spéciaux ce week-end ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 682,
+      "created_at": "2025-09-29T18:44:56.273840Z"
+    },
+    {
+      "index": 138,
+      "original_prompt": "microbrasserie malbaie",
+      "enhanced_prompt": "**Persona :** Maxime, 34 ans, architecte urbain à Montréal, passionné de bières artisanales et de voyages. Il cherche des expériences authentiques et souhaite enrichir ses week-ends.\n\n**Contexte :** Maxime planifie un court séjour à La Malbaie avec sa partenaire. Ils souhaitent découvrir la culture locale à travers ses saveurs uniques.\n\n**Prompt enrichi :** \"Exploration de microbrasseries à La Malbaie : Quels établissements offrent des dégustations uniques et quelle est leur histoire ? Comment ces bières reflètent-elles la culture locale ?\"\n\n**Questions :** Quelles bières sont typiques de La Malbaie ? Quels pairs alimentaires sont recommandés avec ces bières ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 668,
+      "created_at": "2025-09-29T18:44:56.273840Z"
+    },
+    {
+      "index": 139,
+      "original_prompt": "course automobile",
+      "enhanced_prompt": "**Persona inventé :** Louis, 28 ans, ingénieur mécanique, passionné de sport automobile, cherche à se lancer dans une carrière de pilote. Il souhaite impressionner les professionnels de l'industrie et prouver ses compétences.\n\n**Contexte inventé :** Louis a été invité à une compétition importante où des talents émergents sont repérés. Il veut maximiser ses chances de succès et se renseigne sur les meilleurs circuits d'entraînement.\n\n**Prompt enrichi :** \"Course automobile pour préparer une compétition clé, entraînement optimal et opportunités réseau.\"\n\n**Questions :** Quels circuits offrent les meilleures formations pour débutants ? Comment puis-je améliorer mes temps au tour ? Qui sont les principaux recruteurs dans le domaine ?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 739,
+      "created_at": "2025-09-29T18:44:56.273840Z"
+    },
+    {
+      "index": 140,
+      "original_prompt": "course automobile quebec",
+      "enhanced_prompt": "**Persona** : Simon, 28 ans, ingénieur mécanique, vit à Montréal. Passionné de sport automobile, il rêve de participer à une compétition. Il veut partager cette passion avec ses amis et se sentir vivant en relevant un nouveau défi.  \n**Contexte** : Simon a récemment économisé pour acheter une voiture de course d'occasion. Il souhaite maintenant trouver la prochaine compétition automobile au Québec pour tester ses compétences et rencontrer d'autres passionnés.  \n**Prompt enrichi** : \"Recherche course automobile Québec pour intégrer ma première compétition, rencontrer des passionnés et vivre l'adrénaline. Réputé pour mes compétences mécaniques, je vise une course qui valorise cela.\"  \n**Questions** : Où puis-je m'inscrire ? Quels événement...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:44:56.273840Z"
+    },
+    {
+      "index": 141,
+      "original_prompt": "granby international 2024",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 30000, Requested 515. Please try again in 1.03s. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:45:02.199243Z"
+    },
+    {
+      "index": 142,
+      "original_prompt": "escapade 3 jours au québec",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29554, Requested 515. Please try again in 138ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:45:02.199243Z"
+    },
+    {
+      "index": 143,
+      "original_prompt": "road trip québec: 3 jours",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29842, Requested 515. Please try again in 714ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:45:02.199243Z"
+    },
+    {
+      "index": 144,
+      "original_prompt": "escapade quebec",
+      "enhanced_prompt": null,
+      "model": "gpt-4o",
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-ltoLB2S6T8lzwtp7qDjJMWci on tokens per min (TPM): Limit 30000, Used 29882, Requested 512. Please try again in 788ms. Visit https://platform.openai.com/account/rate-limits to learn more.', 'type': 'tokens', 'param': None, 'code': 'rate_limit_exceeded'}}",
+      "character_count": 0,
+      "created_at": "2025-09-29T18:45:02.199243Z"
+    },
+    {
+      "index": 145,
+      "original_prompt": "region touristique quebec",
+      "enhanced_prompt": "- **Persona** : Marie, 34 ans, enseignante à Montréal, planifie des vacances pour se ressourcer. Elle cherche à allier détente et découverte culturelle pour impressionner ses amis et enrichir ses connaissances.\n\n- **Contexte** : Durant les vacances scolaires, Marie a enfin du temps pour explorer le Québec. Elle souhaite profiter de cette pause pour se reconnecter avec la nature et découvrir l'histoire locale.\n\n- **Prompt enrichi** : \"Région touristique au Québec offrant détente naturelle et expériences culturelles enrichissantes\"\n\n- **Questions** :\n  1. Quelles régions offrent une expérience authentique et diversifiée?\n  2. Quels sites culturels sont incontournables au Québec?\n  3. Où puis-je trouver des activités pour me ressourcer?",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 743,
+      "created_at": "2025-09-29T18:45:02.199243Z"
+    },
+    {
+      "index": 146,
+      "original_prompt": "régions touristiques du québec",
+      "enhanced_prompt": "**Persona :** Léa, 34 ans, gestionnaire de projets IT, mariée, deux enfants. Passionnée par la nature et les escapades familiales pour renforcer les liens. Elle cherche des destinations proches pour profiter en famille tout en se ressourçant.\n\n**Contexte :** Lors d'une soirée en famille, Léa planifie leurs prochaines vacances. Elle veut mêler découverte et détente, et que ses enfants apprennent en s'amusant.\n\n**Prompt amélioré :** \"Explore des régions touristiques du Québec offrant des activités familiales, éducatives et relaxantes, convenant à des enfants en bas âge, tout en optimisant les souvenirs familiaux et les découvertes culturelles.\"\n\n**Questions :** Quelles régions sont les plus adaptées aux familles avec enfants jeunes ? Quels...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:45:06.759249Z"
+    },
+    {
+      "index": 147,
+      "original_prompt": "carte du québec régions touristiques",
+      "enhanced_prompt": "**Persona inventé :** Marie, 35 ans, guide touristique indépendante, vit à Montréal. Passionnée par la nature, elle veut proposer de nouvelles destinations à ses clients. Elle est motivée par l'envie d'offrir des expériences uniques et authentiques.\n\n**Contexte inventé:** Marie planifie un road trip pour ses clients durant l’été, incluant des visites en dehors des sentiers battus. Elle cherche à inclure des points d’intérêt unique.\n\n**Prompt enrichi :** \"Carte interactive du Québec mettant en évidence les régions touristiques avec des options peu connues, afin d'organiser un itinéraire original et captivant.\"\n\n**Questions :** Quels lieux sont moins fréquentés mais tout aussi intéressants à explorer ? Comment intégrer l’histoire locale da...",
+      "model": "gpt-4o",
+      "error": null,
+      "character_count": 750,
+      "created_at": "2025-09-29T18:45:06.759249Z"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "warband": "Ogor Mawtribes",
+  "slug": "ogor-mawtribes",
+  "cards": [
+    {
+      "name": "Sur le Chemin de la Gueule",
+      "type": "[Double]",
+      "body": "Ajoutez 3 à la caractéristique de Mouvement de ce combattant pour sa prochaine action de déplacement durant cette activation.",
+      "icons": [
+        "table_2_icon_0.png",
+        "table_2_icon_1.png"
+      ]
+    },
+    {
+      "name": "Bonds Prodigieux",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il y a un combattant ennemi visible à 6\" ou moins de lui. Ce combattant effectue une action de déplacement supplémentaire et doit terminer plus près du combattant ennemi visible le plus proche qu'il ne l'était au début de cette action de déplacement.",
+      "icons": [
+        "table_2_icon_2.png",
+        "table_2_icon_3.png"
+      ]
+    },
+    {
+      "name": "Poing de Fer",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi visible à 1\" ou moins de ce combattant et lancez 2 dés. Pour chaque résultat de 3-5, infligez 1 point de dégâts à ce combattant. Pour chaque résultat de 6, infligez un nombre de points de dégâts à ce combattant égal à la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_4.png",
+        "table_2_icon_5.png"
+      ]
+    },
+    {
+      "name": "Pièges Sournois",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, chaque fois qu'un combattant ennemi termine une action de déplacement à 3\" ou moins de ce combattant, ce combattant subit des dégâts d'impact.",
+      "icons": [
+        "table_2_icon_6.png",
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Charge du Taureau",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, la prochaine fois que ce combattant termine une action de déplacement à 1\" ou moins d'un combattant ennemi, choisissez un combattant ennemi visible à 1\" ou moins de ce combattant. Infligez un nombre de points de dégâts à ce combattant égal à la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_8.png",
+        "table_2_icon_9.png"
+      ]
+    },
+    {
+      "name": "Souffle Tonitruant de Métal Brûlant",
+      "type": "[Quad]",
+      "body": "Ajoutez 3 aux caractéristiques d'Attaques et de Force de la prochaine action d'attaque à distance effectuée par ce combattant durant cette activation.",
+      "icons": [
+        "table_2_icon_10.png",
+        "table_2_icon_11.png"
+      ]
+    },
+    {
+      "name": "La Force fait Loi",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que si un combattant ennemi a été mis hors de combat par une action d'attaque effectuée par lui durant cette activation. Ce combattant effectue une action de déplacement supplémentaire ou une action d'attaque supplémentaire.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png"
+      ]
+    },
+    {
+      "name": "Mener la Meute",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié visible avec la runemarque Bête (Beast) à 4\" ou moins de ce combattant. Ce combattant allié effectue une action d'attaque supplémentaire.",
+      "icons": [
+        "table_3_icon_2.png",
+        "table_3_icon_3.png",
+        "table_3_icon_4.png"
+      ]
+    },
+    {
+      "name": "Brouet de Sang",
+      "type": "[Double]",
+      "body": "Retirez un nombre de points de dégâts de ce combattant allant jusqu'à la valeur de cette habileté.",
+      "icons": [
+        "table_3_icon_5.png",
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Brute de Premier Ordre",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant allié visible à 2\" ou moins de ce combattant. Infligez un nombre de points de dégâts à ce combattant allié égal à la moitié de la valeur de cette habileté (arrondi au supérieur). Ensuite, ce combattant allié effectue une action de déplacement supplémentaire ou une action d'attaque supplémentaire.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Ramenez-les Ici",
+      "type": "[Triple]",
+      "body": "Ce combattant effectue une action d'attaque supplémentaire. Après cette action d'attaque, la cible de cette action d'attaque effectue une action de déplacement supplémentaire directement vers ce combattant, comme si elle sautait, d'un nombre de pouces égal à la valeur de cette habileté. Ce faisant, elle peut s'éloigner des combattants ennemis à 1\" ou moins au début de cette action de déplacement.",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png"
+      ]
+    },
+    {
+      "name": "Souffle de Feu",
+      "type": "[Quad]",
+      "body": "Infligez un nombre de points de dégâts égal à la valeur de cette habileté à tous les combattants ennemis visibles à 3\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_13.png",
+        "table_3_icon_14.png",
+        "table_3_icon_15.png"
+      ]
+    },
+    {
+      "name": "Poser un Piège à Mâchoires",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté qu'une seule fois par bataille. Choisissez un point sur une plateforme ou le sol du champ de bataille à 3\" ou moins de ce combattant qui est à plus de 1\" de tous les combattants ennemis et placez le marqueur Piège de Bushwakka. Infligez 2D6 points de dégâts au premier combattant ennemi qui se déplace à 1\" ou moins du marqueur, puis retirez le marqueur.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png"
+      ]
+    },
+    {
+      "name": "Tiens, Patron !",
+      "type": "[Triple]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il est à 2\" ou moins d'un Hrothgorn Mantrapper allié. Ce Hrothgorn Mantrapper effectue une action d'attaque supplémentaire avec une runemarque Arme à Distance (Ranged).",
+      "icons": [
+        "table_4_icon_2.png",
+        "table_4_icon_3.png"
+      ]
+    },
+    {
+      "name": "Attaque Aérienne",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié visible à 6\" ou moins de ce combattant qui possède les runemarques Blackpowder's Buccaneers (Blackpowder's Buccaneers) et Vol (Fly). Ce combattant peut effectuer une action de déplacement supplémentaire ou une action d'attaque supplémentaire.",
+      "icons": [
+        "table_5_icon_0.png",
+        "table_5_icon_1.png"
+      ]
+    },
+    {
+      "name": "À l'Attaque !",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié visible à 6\" ou moins de ce combattant qui possède les runemarques Blackpowder's Buccaneers (Blackpowder's Buccaneers) et Frénétique (Frenzied). Ce combattant peut effectuer une action de déplacement supplémentaire ou une action d'attaque supplémentaire.",
+      "icons": [
+        "table_5_icon_2.png",
+        "table_5_icon_3.png"
+      ]
+    },
+    {
+      "name": "Bordée",
+      "type": "[Triple]",
+      "body": "Ajoutez 3 à la caractéristique d'Attaques de la prochaine action d'attaque effectuée par ce combattant qui cible un combattant ennemi à plus de 3\" durant cette activation.",
+      "icons": [
+        "table_5_icon_4.png",
+        "table_5_icon_5.png"
+      ]
+    }
+  ]
+}

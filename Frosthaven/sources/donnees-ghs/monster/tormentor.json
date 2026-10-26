@@ -1,0 +1,237 @@
+{
+  "name": "tormentor",
+  "edition": "fh",
+  "deck": "boss",
+  "boss": true,
+  "flying": true,
+  "hidden": true,
+  "count": 1,
+  "standeeShare": "chaos-demon",
+  "baseStat": {
+    "type": "boss",
+    "actions": [
+      {
+        "type": "condition",
+        "value": "muddle"
+      }
+    ],
+    "special": [
+      [
+        {
+          "type": "move",
+          "value": 0,
+          "valueType": "plus"
+        },
+        {
+          "type": "attack",
+          "value": "C-4",
+          "valueType": "plus",
+          "subActions": [
+            {
+              "type": "range",
+              "value": 4,
+              "small": true
+            },
+            {
+              "type": "element",
+              "value": "earth",
+              "valueType": "minus",
+              "small": true,
+              "subActions": [
+                {
+                  "type": "condition",
+                  "value": "immobilize",
+                  "small": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "custom",
+          "value": "%data.custom.fh.tormentor.1%",
+          "small": true,
+          "subActions": [
+            {
+              "type": "damage",
+              "value": "C-1"
+            },
+            {
+              "type": "element",
+              "value": "fire",
+              "valueType": "minus",
+              "small": true,
+              "subActions": [
+                {
+                  "type": "damage",
+                  "value": 1,
+                  "valueType": "add"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "value": "light"
+        }
+      ],
+      [
+        {
+          "type": "move",
+          "value": 1,
+          "valueType": "minus"
+        },
+        {
+          "type": "attack",
+          "value": "C-5",
+          "valueType": "plus",
+          "subActions": [
+            {
+              "type": "condition",
+              "value": "curse",
+              "small": true
+            },
+            {
+              "type": "element",
+              "value": "air",
+              "valueType": "minus",
+              "small": true,
+              "subActions": [
+                {
+                  "type": "target",
+                  "value": 1,
+                  "valueType": "add",
+                  "small": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "custom",
+          "value": "%data.custom.fh.tormentor.2%",
+          "small": true
+        },
+        {
+          "type": "push",
+          "value": 1,
+          "subActions": [
+            {
+              "type": "target",
+              "value": "%game.target.all%",
+              "small": true
+            },
+            {
+              "type": "range",
+              "value": 1,
+              "small": true
+            },
+            {
+              "type": "element",
+              "value": "ice",
+              "valueType": "minus",
+              "small": true,
+              "subActions": [
+                {
+                  "type": "push",
+                  "value": 2,
+                  "valueType": "add",
+                  "small": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "value": "dark"
+        }
+      ]
+    ]
+  },
+  "stats": [
+    {
+      "level": 0,
+      "health": "[Math.floor(10xCx3/2)]",
+      "movement": 4,
+      "attack": 3,
+      "immunities": [
+        "wound",
+        "stun"
+      ]
+    },
+    {
+      "level": 1,
+      "health": "[Math.floor(12xCx3/2)]",
+      "movement": 4,
+      "attack": 4,
+      "immunities": [
+        "wound",
+        "stun"
+      ]
+    },
+    {
+      "level": 2,
+      "health": "[Math.floor(14xCx3/2)]",
+      "movement": 4,
+      "attack": 5,
+      "immunities": [
+        "wound",
+        "stun"
+      ]
+    },
+    {
+      "level": 3,
+      "health": "[Math.floor(18xCx3/2)]",
+      "movement": 5,
+      "attack": 5,
+      "immunities": [
+        "wound",
+        "stun"
+      ]
+    },
+    {
+      "level": 4,
+      "health": "[Math.floor(21xCx3/2)]",
+      "movement": 5,
+      "attack": 6,
+      "immunities": [
+        "wound",
+        "stun"
+      ]
+    },
+    {
+      "level": 5,
+      "health": "[Math.floor(26xCx3/2)]",
+      "movement": 5,
+      "attack": 6,
+      "immunities": [
+        "wound",
+        "stun"
+      ]
+    },
+    {
+      "level": 6,
+      "health": "[Math.floor(33xCx3/2)]",
+      "movement": 5,
+      "attack": 8,
+      "immunities": [
+        "wound",
+        "stun",
+        "curse"
+      ]
+    },
+    {
+      "level": 7,
+      "health": "[Math.floor(39xCx3/2)]",
+      "movement": 6,
+      "attack": 9,
+      "immunities": [
+        "wound",
+        "stun",
+        "curse"
+      ]
+    }
+  ]
+}

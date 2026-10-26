@@ -1,0 +1,126 @@
+{
+  "warband": "Ossiarch Bonereapers",
+  "slug": "ossiarch-bonereapers",
+  "cards": [
+    {
+      "name": "Arme de Nadirite",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, ajoutez 1 aux points de dégâts infligés aux combattants ennemis par chaque touche et coup critique des actions d'attaque de mêlée effectuées par ce combattant.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Former le Mur de Boucliers",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique de Robustesse des combattants alliés possédant la runemarque de faction Ossiarch Bonereapers (Ossiarch Bonereapers) et la runemarque Bulwark (Bulwark) tant qu'ils sont à 3\" ou moins de ce combattant.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Traquer et Tuer",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il y a un combattant ennemi visible à 6\" ou moins de lui. Ce combattant effectue une action de déplacement supplémentaire et doit finir plus près du combattant ennemi visible le plus proche qu'il ne l'était au début de cette action de déplacement.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Charge du Cavalier de la Mort",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, la prochaine fois que ce combattant termine une action de déplacement à 1\" ou moins d'un combattant ennemi, choisissez un combattant ennemi visible à 1\" ou moins de ce combattant. Infligez un nombre de points de dégâts à ce combattant égal à la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Férocité Débridée",
+      "type": "[Triple]",
+      "body": "Ce combattant effectue une action de déplacement supplémentaire.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Aspect Frappe-Lame",
+      "type": "[Quad]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, ajoutez 3 à la caractéristique d'Attaques des actions d'attaque effectuées par ce combattant.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Devoir Éternel",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que si un combattant ennemi a été mis hors de combat par une action d'attaque effectuée par lui cette activation. Ce combattant effectue une action de déplacement supplémentaire ou une action d'attaque supplémentaire.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Créations Raffinées",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié visible possédant la runemarque de faction Ossiarch Bonereapers (Ossiarch Bonereapers) et la runemarque Fly (Fly) à 3\" ou moins de ce combattant. Jusqu'à la fin du round de bataille, ajoutez la moitié de la valeur de cette habileté (arrondi au supérieur) à la caractéristique d'Attaques de la prochaine action d'attaque de mêlée effectuée par ce combattant.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png"
+      ]
+    },
+    {
+      "name": "Guide des Âmes",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par les combattants alliés visibles tant qu'ils sont à 6\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_5.png",
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Avancée Implacable",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez la moitié de la valeur de cette habileté (arrondi au supérieur) à la caractéristique de Mouvement des combattants alliés qui sont dans le même groupe de bataille que ce combattant.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png"
+      ]
+    },
+    {
+      "name": "L'Art du Façonneur d'Os",
+      "type": "[Triple]",
+      "body": "Retirez jusqu'à D3 points de dégâts infligés à chaque combattant allié à 6\" ou moins de ce combattant (lancez pour chacun).",
+      "icons": [
+        "table_3_icon_10.png",
+        "table_3_icon_11.png",
+        "table_3_icon_12.png"
+      ]
+    },
+    {
+      "name": "Faux Moissonneuse d'Âmes",
+      "type": "[Quad]",
+      "body": "Infligez un nombre de points de dégâts égal à la valeur de cette habileté à tous les combattants ennemis visibles à 3\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_13.png",
+        "table_3_icon_14.png",
+        "table_3_icon_15.png"
+      ]
+    },
+    {
+      "name": "Frappe de l'Exécuteur",
+      "type": "[Quad]",
+      "body": "Ce combattant effectue une action d'attaque supplémentaire. De plus, ajoutez 1 aux caractéristiques d'Attaques et de Force de cette action d'attaque.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png"
+      ]
+    }
+  ]
+}

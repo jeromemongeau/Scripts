@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Lunaire</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #000;
+            overflow: hidden;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            user-select: none;
+        }
+        canvas { display: block; cursor: none; }
+
+        .overlay {
+            position: fixed;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 10;
+            pointer-events: none;
+        }
+        .overlay.interactive { pointer-events: all; }
+
+        #startScreen { background: rgba(5, 2, 20, 0.92); }
+        #startScreen h1 {
+            font-size: 52px;
+            color: #c8deff;
+            text-shadow: 0 0 40px rgba(100, 180, 255, 0.6), 0 0 80px rgba(80, 120, 255, 0.3);
+            letter-spacing: 6px;
+            margin-bottom: 24px;
+        }
+        #startScreen .subtitle {
+            font-size: 18px;
+            color: rgba(180, 200, 230, 0.7);
+            max-width: 440px;
+            text-align: center;
+            line-height: 1.7;
+            margin-bottom: 8px;
+        }
+        .btn {
+            margin-top: 32px;
+            padding: 14px 48px;
+            font-size: 20px;
+            font-family: inherit;
+            background: linear-gradient(135deg, #3a5fcf, #6a3fb5);
+            color: #fff;
+            border: none;
+            border-radius: 28px;
+            cursor: pointer;
+            letter-spacing: 2px;
+            transition: transform 0.15s, box-shadow 0.15s;
+        }
+        .btn:hover {
+            transform: scale(1.06);
+            box-shadow: 0 0 30px rgba(100, 140, 255, 0.5);
+        }
+
+        #gameOverScreen { background: rgba(10, 0, 15, 0.88); display: none; }
+        #gameOverScreen h1 {
+            font-size: 44px;
+            color: #ff6b6b;
+            text-shadow: 0 0 30px rgba(255, 80, 80, 0.5);
+            margin-bottom: 16px;
+        }
+        #gameOverScreen .info {
+            font-size: 22px;
+            color: rgba(200, 210, 230, 0.8);
+            margin-bottom: 8px;
+        }
+
+        #hud {
+            position: fixed; top: 16px; left: 20px; z-index: 5;
+            color: #c0d8ff; font-size: 16px;
+            text-shadow: 0 0 8px rgba(80, 150, 255, 0.5);
+            line-height: 1.8; pointer-events: none;
+            opacity: 0; transition: opacity 0.5s;
+        }
+
+        #hint {
+            position: fixed; bottom: 28px; left: 50%;
+            transform: translateX(-50%); z-index: 5;
+            color: rgba(180, 200, 240, 0.5);
+            font-size: 15px; font-style: italic;
+            text-align: center; pointer-events: none;
+            opacity: 0; transition: opacity 1.5s;
+        }
+
+        #centerMsg {
+            position: fixed; top: 50%; left: 50%;
+            transform: translate(-50%, -50%); z-index: 6;
+            font-size: 36px; color: #fff;
+            text-shadow: 0 0 25px rgba(100, 200, 255, 0.8);
+            pointer-events: none; opacity: 0; transition: opacity 0.3s;
+        }
+
+        #warning {
+            position: fixed; top: 50%; left: 50%;
+            transform: translate(-50%, -50%); z-index: 7;
+            font-size: 28px; color: #ff4444;
+            text-shadow: 0 0 25px rgba(255, 50, 50, 0.8);
+            pointer-events: none; opacity: 0; transition: opacity 0.4s;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="c"></canvas>
+
+    <div id="hud">
+        <div id="hudScore">Score : 0</div>
+        <div id="hudLives">Vies : * * *</div>
+        <div id="hudWave">Vague : 1</div>
+    </div>
+
+    <div id="hint"></div>
+    <div id="centerMsg"></div>
+    <div id="warning"></div>
+
+    <div id="startScreen" class="overlay interactive">
+        <h1>CHAT LUNAIRE</h1>
+        <p class="subtitle">Un chat perdu dans l'espace, poursuivi par des pucerons cosmiques.</p>
+        <p class="subtitle">Trouvez le secret pour survivre...</p>
+        <button class="btn" id="startBtn">JOUER</button>
+    </div>
+
+    <div id="gameOverScreen" class="overlay interactive">
+        <h1>FIN DE PARTIE</h1>
+        <p class="info" id="finalScore"></p>
+        <p class="info" id="finalWave"></p>
+        <button class="btn" id="replayBtn">REJOUER</button>
+    </div>
+
+    <script>
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d');
+    let W, H;
+
+    let stars = [];
+    let aphids = [];
+    let particles = [];
+    let evilCats = [];
+
+    function resize() {
+        W = canvas.width = innerWidth;
+        H = canvas.height = innerHeight;
+        if (stars.length) regenerateStars();
+    }
+    addEventListener('resize', resize);
+    resize();
+
+    // --- Constants ---
+    const ALIGN_THRESHOLD = 38;
+    const SHIELD_DURATION = 3.5;
+    const SHIELD_COOLDOWN = 5;
+    const SHIELD_RADIUS = 100;
+    const CAT_SPEED = 8;
+
+    // --- State ---
+    let gameState = 'start';
+    let mx = W / 2, my = H / 2;
+    let score = 0, lives = 3, wave = 1;
+    let shieldOn = false, shieldTimer = 0, cooldown = 0;
+    let discovered = false;
+    let hintTimer = 0;
+    let spawnTimer = 2;
+    let waveTimer = 20;
+    let shakeMag = 0, shakeX = 0, shakeY = 0;
+    let flashAlpha = 0;
+    let lastTime = 0;
+    let msgTimeout = null;
+    let warnTimeout = null;
+
+    // Moon modifiers (affected by evil cats)
+    let moonSpeedFactor = 1;
+    let moonWobbleAmp = 0;
+    let moonWobblePhase = 0;
+    let moonReversed = false;
+
+    // --- Entities ---
+    const cat = { x: 0, y: 0 };
+    const moon = { angle: 0, x: 0, y: 0 };
+
+    function regenerateStars() {
+        stars = [];
+        for (let i = 0; i < 220; i++) {
+            stars.push({
+                x: Math.random() * W,
+                y: Math.random() * H,
+                r: Math.random() * 1.6 + 0.4,
+                phase: Math.random() * Math.PI * 2,
+                speed: Math.random() * 1.5 + 0.5
+            });
+        }
+    }
+    regenerateStars();
+
+    function getEyePos() { return { x: cat.x - 9, y: cat.y - 6 }; }
+    function dist(a, b) { return Math.hypot(a.x - b.x, a.y - b.y); }
+    function lerp(a, b, t) { return a + (b - a) * t; }
+    function rand(lo, hi) { return lo + Math.random() * (hi - lo); }
+
+    // --- Input ---
+    addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+    canvas.addEventListener('touchmove', e => { e.preventDefault(); mx = e.touches[0].clientX; my = e.touches[0].clientY; }, { passive: false });
+    canvas.addEventListener('touchstart', e => { e.preventDefault(); mx = e.touches[0].clientX; my = e.touches[0].clientY; }, { passive: false });
+
+    // --- Super aphid colors ---
+    const SUPER_COLORS = [
+        { body: '#bb44ff', head: '#d080ff', glow: 'rgba(180,60,255,', trail: 'rgba(160,40,255,', eyes: '#ff00ff', legs: '#8822bb', name: 'violet' },
+        { body: '#ff6622', head: '#ffaa44', glow: 'rgba(255,100,30,', trail: 'rgba(255,80,10,', eyes: '#ffff00', legs: '#cc4400', name: 'orange' },
+        { body: '#22ddee', head: '#66eeff', glow: 'rgba(30,220,240,', trail: 'rgba(20,200,220,', eyes: '#ffffff', legs: '#1199aa', name: 'cyan' },
+    ];
+
+    // --- Spawn ---
+    function spawnAphid(forceSuper) {
+        const side = Math.floor(Math.random() * 4);
+        let x, y;
+        if (side === 0) { x = -40; y = rand(0, H); }
+        else if (side === 1) { x = W + 40; y = rand(0, H); }
+        else if (side === 2) { x = rand(0, W); y = -40; }
+        else { x = rand(0, W); y = H + 40; }
+
+        const isSuper = forceSuper || (wave >= 2 && Math.random() < Math.min(0.4, 0.05 + wave * 0.04));
+        const waveScale = 1 + wave * 0.06;
+
+        if (isSuper) {
+            const colorSet = SUPER_COLORS[Math.floor(Math.random() * SUPER_COLORS.length)];
+            aphids.push({
+                x, y,
+                speed: rand(70, 100) + wave * 10,
+                angle: 0,
+                legPhase: Math.random() * Math.PI * 2,
+                size: rand(1.2, 1.6) * waveScale,
+                dead: false,
+                type: 'super',
+                colors: colorSet,
+                teleportTimer: rand(2, 4),
+                teleporting: false,
+                teleportFlash: 0,
+                points: (200 + wave * 40),
+            });
+        } else {
+            aphids.push({
+                x, y,
+                speed: rand(55, 85) + wave * 8,
+                angle: 0,
+                legPhase: Math.random() * Math.PI * 2,
+                size: rand(0.8, 1.1) * waveScale,
+                dead: false,
+                type: 'normal',
+                points: (100 + wave * 20),
+            });
+        }
+    }
+
+    function spawnEvilCat() {
+        const angle = Math.random() * Math.PI * 2;
+        const r = Math.max(W, H) * 0.5;
+        evilCats.push({
+            x: W / 2 + Math.cos(angle) * r,
+            y: H / 2 + Math.sin(angle) * r,
+            orbitAngle: angle,
+            orbitRadius: rand(Math.min(W, H) * 0.3, Math.min(W, H) * 0.42),
+            orbitSpeed: rand(0.3, 0.6) * (Math.random() < 0.5 ? 1 : -1),
+            hp: 1,
+            dead: false,
+            effect: Math.floor(Math.random() * 3),
+            pulsePhase: Math.random() * Math.PI * 2,
+            size: rand(0.7, 1.0),
+        });
+        showWarning('Chat Maudit !');
+    }
+
+    function spawnParticle(x, y, type) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = type === 'shield' ? rand(60, 160) : type === 'death' ? rand(40, 120)
+            : type === 'teleport' ? rand(30, 90) : type === 'evilDeath' ? rand(80, 200) : rand(80, 200);
+        const life = type === 'shield' ? rand(0.5, 1.2) : type === 'death' ? rand(0.3, 0.8)
+            : type === 'teleport' ? rand(0.4, 1.0) : type === 'evilDeath' ? rand(0.6, 1.5) : rand(0.2, 0.6);
+        const colors = {
+            shield: `hsl(${rand(190, 230)}, 80%, 70%)`,
+            death: `hsl(${rand(80, 140)}, 90%, 60%)`,
+            hit: `hsl(${rand(0, 30)}, 90%, 60%)`,
+            teleport: `hsl(${rand(260, 310)}, 90%, 70%)`,
+            evilDeath: `hsl(${rand(0, 20)}, 90%, 50%)`,
+        };
+        particles.push({
+            x, y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            life, maxLife: life,
+            color: colors[type] || '#fff',
+            r: type === 'shield' ? rand(2, 4) : type === 'evilDeath' ? rand(3, 6) : rand(1.5, 3)
+        });
+    }
+
+    // --- Messages ---
+    function showCenterMsg(text, duration) {
+        const el = document.getElementById('centerMsg');
+        el.textContent = text;
+        el.style.opacity = '1';
+        if (msgTimeout) clearTimeout(msgTimeout);
+        msgTimeout = setTimeout(() => { el.style.opacity = '0'; }, duration || 2000);
+    }
+
+    function showWarning(text) {
+        const el = document.getElementById('warning');
+        el.textContent = text;
+        el.style.opacity = '1';
+        if (warnTimeout) clearTimeout(warnTimeout);
+        warnTimeout = setTimeout(() => { el.style.opacity = '0'; }, 2000);
+    }
+
+    // ===================== UPDATE =====================
+    function update(dt) {
+        if (gameState !== 'playing') return;
+
+        // Cat movement
+        cat.x = lerp(cat.x, mx, Math.min(1, dt * CAT_SPEED));
+        cat.y = lerp(cat.y, my, Math.min(1, dt * CAT_SPEED));
+
+        // --- Moon (affected by evil cats) ---
+        let activeEffects = evilCats.filter(e => !e.dead);
+        moonSpeedFactor = 1;
+        moonWobbleAmp = 0;
+        moonReversed = false;
+
+        for (const ec of activeEffects) {
+            if (ec.effect === 0) moonSpeedFactor *= 2.5;
+            else if (ec.effect === 1) moonReversed = true;
+            else if (ec.effect === 2) moonWobbleAmp += 0.15;
+        }
+
+        const baseOrbitSpeed = 0.25 + wave * 0.02;
+        const moonDir = moonReversed ? -1 : 1;
+        moon.angle += baseOrbitSpeed * moonSpeedFactor * moonDir * dt;
+        moonWobblePhase += dt * 3;
+
+        const orbitR = Math.min(W, H) * 0.34;
+        const wobbleX = Math.sin(moonWobblePhase * 2.7) * orbitR * moonWobbleAmp;
+        const wobbleY = Math.cos(moonWobblePhase * 1.9) * orbitR * moonWobbleAmp;
+        moon.x = W / 2 + Math.cos(moon.angle) * orbitR + wobbleX;
+        moon.y = H / 2 + Math.sin(moon.angle) * orbitR * 0.55 + wobbleY;
+
+        // --- Alignment ---
+        const eye = getEyePos();
+        const eyeDist = dist(eye, moon);
+
+        if (eyeDist < ALIGN_THRESHOLD && cooldown <= 0 && !shieldOn) {
+            shieldOn = true;
+            shieldTimer = SHIELD_DURATION;
+            flashAlpha = 0.25;
+            shakeMag = 6;
+            for (let i = 0; i < 35; i++) spawnParticle(cat.x, cat.y, 'shield');
+            if (!discovered) {
+                discovered = true;
+                showCenterMsg('Alignement Lunaire !', 2500);
+            }
+        }
+
+        if (shieldOn) {
+            shieldTimer -= dt;
+            if (shieldTimer <= 0) { shieldOn = false; cooldown = SHIELD_COOLDOWN; }
+        }
+        if (cooldown > 0) cooldown -= dt;
+
+        // --- Aphids ---
+        for (const a of aphids) {
+            // Super aphid teleport logic
+            if (a.type === 'super') {
+                a.teleportTimer -= dt;
+                if (a.teleportFlash > 0) a.teleportFlash -= dt;
+
+                if (a.teleportTimer <= 0 && !a.teleporting) {
+                    a.teleporting = true;
+                    for (let i = 0; i < 10; i++) spawnParticle(a.x, a.y, 'teleport');
+                    const tpAngle = Math.random() * Math.PI * 2;
+                    const tpDist = rand(120, 250);
+                    a.x = cat.x + Math.cos(tpAngle) * tpDist;
+                    a.y = cat.y + Math.sin(tpAngle) * tpDist;
+                    a.x = Math.max(20, Math.min(W - 20, a.x));
+                    a.y = Math.max(20, Math.min(H - 20, a.y));
+                    a.teleportFlash = 0.5;
+                    a.teleportTimer = rand(2.5, 5) - Math.min(1.5, wave * 0.1);
+                    a.teleporting = false;
+                    for (let i = 0; i < 10; i++) spawnParticle(a.x, a.y, 'teleport');
+                }
+            }
+
+            const dx = cat.x - a.x;
+            const dy = cat.y - a.y;
+            const d = Math.hypot(dx, dy) || 1;
+            a.x += (dx / d) * a.speed * dt;
+            a.y += (dy / d) * a.speed * dt;
+            a.angle = Math.atan2(dy, dx);
+            a.legPhase += dt * 10;
+
+            const hitR = (a.type === 'super' ? 20 : 26) * a.size;
+            if (d < hitR) {
+                if (shieldOn) {
+                    a.dead = true;
+                    score += a.points;
+                    for (let i = 0; i < 14; i++) spawnParticle(a.x, a.y, 'death');
+                } else {
+                    a.dead = true;
+                    lives--;
+                    shakeMag = 14;
+                    flashAlpha = 0.18;
+                    for (let i = 0; i < 18; i++) spawnParticle(cat.x, cat.y, 'hit');
+                    if (lives <= 0) { gameState = 'over'; showGameOver(); return; }
+                }
+            }
+
+            if (shieldOn && d < SHIELD_RADIUS + 10) {
+                a.x -= (dx / d) * 250 * dt;
+                a.y -= (dy / d) * 250 * dt;
+            }
+        }
+        aphids = aphids.filter(a => !a.dead);
+
+        // --- Evil cats ---
+        for (const ec of evilCats) {
+            ec.orbitAngle += ec.orbitSpeed * dt;
+            ec.x = W / 2 + Math.cos(ec.orbitAngle) * ec.orbitRadius;
+            ec.y = H / 2 + Math.sin(ec.orbitAngle) * ec.orbitRadius * 0.6;
+            ec.pulsePhase += dt * 4;
+
+            if (shieldOn) {
+                const d = dist(ec, cat);
+                if (d < SHIELD_RADIUS + 20) {
+                    ec.dead = true;
+                    score += 500;
+                    shakeMag = 10;
+                    for (let i = 0; i < 25; i++) spawnParticle(ec.x, ec.y, 'evilDeath');
+                    showCenterMsg('Chat Maudit detruit !', 1500);
+                }
+            }
+        }
+        evilCats = evilCats.filter(e => !e.dead);
+
+        // --- Spawn aphids ---
+        spawnTimer -= dt;
+        if (spawnTimer <= 0) {
+            const count = Math.min(4, 1 + Math.floor(wave / 2));
+            for (let i = 0; i < count; i++) spawnAphid();
+            spawnTimer = Math.max(0.3, 2.0 - wave * 0.15);
+        }
+
+        // --- Waves ---
+        waveTimer -= dt;
+        if (waveTimer <= 0) {
+            wave++;
+            waveTimer = Math.max(8, 20 - wave * 1.5);
+            showCenterMsg('Vague ' + wave + ' !', 1800);
+
+            if (wave >= 3 && Math.random() < Math.min(0.8, 0.3 + wave * 0.08)) {
+                spawnAphid(true);
+                spawnAphid(true);
+            }
+
+            if (wave >= 4 && (wave % 2 === 0 || Math.random() < 0.4)) {
+                spawnEvilCat();
+            }
+        }
+
+        score += dt * 10;
+
+        // --- Particles ---
+        for (const p of particles) {
+            p.x += p.vx * dt;
+            p.y += p.vy * dt;
+            p.vx *= 0.97;
+            p.vy *= 0.97;
+            p.life -= dt;
+        }
+        particles = particles.filter(p => p.life > 0);
+
+        // Shake
+        if (shakeMag > 0.5) {
+            shakeX = (Math.random() - 0.5) * shakeMag * 2;
+            shakeY = (Math.random() - 0.5) * shakeMag * 2;
+            shakeMag *= 0.88;
+        } else { shakeMag = 0; shakeX = 0; shakeY = 0; }
+
+        if (flashAlpha > 0) flashAlpha -= dt * 1.5;
+
+        // Hints
+        if (!discovered) {
+            hintTimer += dt;
+            const hintEl = document.getElementById('hint');
+            if (hintTimer > 8 && hintTimer < 16) {
+                hintEl.textContent = "L'oeil gauche du chat brille etrangement...";
+                hintEl.style.opacity = '1';
+            } else if (hintTimer > 18 && hintTimer < 28) {
+                hintEl.textContent = 'La lune semble attirer son regard...';
+                hintEl.style.opacity = '1';
+            } else if (hintTimer > 30) {
+                hintEl.textContent = "Alignez l'oeil magique du chat avec la lune !";
+                hintEl.style.opacity = '1';
+            } else { hintEl.style.opacity = '0'; }
+        } else {
+            document.getElementById('hint').style.opacity = '0';
+        }
+    }
+
+    // ===================== DRAW =====================
+    function drawBackground() {
+        const bg = ctx.createLinearGradient(0, 0, 0, H);
+        bg.addColorStop(0, '#06001a');
+        bg.addColorStop(0.5, '#0a0a2e');
+        bg.addColorStop(1, '#0d0020');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+        drawNebula(W * 0.15, H * 0.25, 220, 100, 20, 80);
+        drawNebula(W * 0.75, H * 0.65, 260, 20, 40, 110);
+        drawNebula(W * 0.5, H * 0.85, 180, 70, 20, 100);
+    }
+
+    function drawNebula(x, y, r, cr, cg, cb) {
+        const g = ctx.createRadialGradient(x, y, 0, x, y, r);
+        g.addColorStop(0, `rgba(${cr},${cg},${cb},0.06)`);
+        g.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = g;
+        ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+    }
+
+    function drawStars(time) {
+        for (const s of stars) {
+            const alpha = 0.4 + 0.6 * (0.5 + 0.5 * Math.sin(time * s.speed + s.phase));
+            ctx.fillStyle = `rgba(220,230,255,${alpha})`;
+            ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill();
+        }
+    }
+
+    function drawMoon() {
+        const px = moon.x, py = moon.y;
+        ctx.save();
+
+        const isDisturbed = evilCats.some(e => !e.dead);
+        const glowColor = isDisturbed ? 'rgba(255,100,100,0.18)' : 'rgba(255,255,200,0.18)';
+        const glowEdge = isDisturbed ? 'rgba(255,100,100,0)' : 'rgba(255,255,200,0)';
+
+        const g1 = ctx.createRadialGradient(px, py, 10, px, py, 70);
+        g1.addColorStop(0, glowColor);
+        g1.addColorStop(1, glowEdge);
+        ctx.fillStyle = g1;
+        ctx.beginPath(); ctx.arc(px, py, 70, 0, Math.PI * 2); ctx.fill();
+
+        const bodyA = isDisturbed ? '#ffe0d0' : '#fffde0';
+        const bodyB = isDisturbed ? '#cc8866' : '#e0d680';
+        const g2 = ctx.createRadialGradient(px - 5, py - 5, 2, px, py, 26);
+        g2.addColorStop(0, bodyA);
+        g2.addColorStop(1, bodyB);
+        ctx.fillStyle = g2;
+        ctx.beginPath(); ctx.arc(px, py, 24, 0, Math.PI * 2); ctx.fill();
+
+        ctx.fillStyle = isDisturbed ? 'rgba(160,80,60,0.4)' : 'rgba(180,170,100,0.4)';
+        ctx.beginPath(); ctx.arc(px - 8, py - 6, 5, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(px + 7, py + 6, 4, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(px + 2, py - 11, 3, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(px - 5, py + 9, 2.5, 0, Math.PI * 2); ctx.fill();
+
+        ctx.restore();
+    }
+
+    function drawAlignmentBeam() {
+        const eye = getEyePos();
+        const d = dist(eye, moon);
+
+        if (d < 200 && !shieldOn && cooldown <= 0) {
+            const intensity = Math.pow(1 - d / 200, 1.5);
+            ctx.save();
+            ctx.strokeStyle = `rgba(100,200,255,${intensity * 0.45})`;
+            ctx.lineWidth = 1 + intensity * 2.5;
+            ctx.setLineDash([4, 12 - intensity * 10]);
+            ctx.beginPath(); ctx.moveTo(eye.x, eye.y); ctx.lineTo(moon.x, moon.y); ctx.stroke();
+            ctx.setLineDash([]);
+            ctx.restore();
+        }
+
+        if (shieldOn) {
+            ctx.save();
+            ctx.shadowColor = '#64c8ff';
+            ctx.shadowBlur = 18;
+            ctx.strokeStyle = 'rgba(120,210,255,0.7)';
+            ctx.lineWidth = 3;
+            ctx.beginPath(); ctx.moveTo(eye.x, eye.y); ctx.lineTo(moon.x, moon.y); ctx.stroke();
+            ctx.shadowBlur = 0;
+            const time = performance.now() / 1000;
+            for (let i = 0; i < 8; i++) {
+                const t = ((i / 8) + time * 0.5) % 1;
+                const bx = eye.x + (moon.x - eye.x) * t;
+                const by = eye.y + (moon.y - eye.y) * t;
+                ctx.fillStyle = `rgba(150,220,255,${Math.sin(t * Math.PI) * 0.8})`;
+                ctx.beginPath(); ctx.arc(bx, by, 2.5, 0, Math.PI * 2); ctx.fill();
+            }
+            ctx.restore();
+        }
+    }
+
+    function drawShield() {
+        if (!shieldOn) return;
+        const time = performance.now() / 1000;
+        const pulse = SHIELD_RADIUS + Math.sin(time * 5) * 8;
+        const remaining = shieldTimer / SHIELD_DURATION;
+        ctx.save();
+        const g = ctx.createRadialGradient(cat.x, cat.y, pulse * 0.3, cat.x, cat.y, pulse);
+        g.addColorStop(0, 'rgba(80,180,255,0)');
+        g.addColorStop(0.6, `rgba(80,180,255,${0.06 * remaining})`);
+        g.addColorStop(1, `rgba(100,200,255,${0.2 * remaining})`);
+        ctx.fillStyle = g;
+        ctx.beginPath(); ctx.arc(cat.x, cat.y, pulse, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = `rgba(120,210,255,${0.4 * remaining})`;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath(); ctx.arc(cat.x, cat.y, pulse, 0, Math.PI * 2); ctx.stroke();
+        for (let i = 0; i < 3; i++) {
+            const a = time * 2 + i * (Math.PI * 2 / 3);
+            ctx.strokeStyle = `rgba(150,220,255,${0.3 * remaining})`;
+            ctx.lineWidth = 2;
+            ctx.beginPath(); ctx.arc(cat.x, cat.y, pulse - 6, a, a + 0.8); ctx.stroke();
+        }
+        ctx.restore();
+    }
+
+    function drawCat() {
+        const x = cat.x, y = cat.y;
+        ctx.save();
+        ctx.strokeStyle = '#556'; ctx.lineWidth = 4; ctx.lineCap = 'round';
+        const tailWag = Math.sin(performance.now() / 300) * 8;
+        ctx.beginPath(); ctx.moveTo(x + 2, y + 28);
+        ctx.quadraticCurveTo(x - 22 + tailWag, y + 18, x - 28 + tailWag, y + 2); ctx.stroke();
+        ctx.restore();
+
+        ctx.fillStyle = '#556';
+        ctx.beginPath(); ctx.ellipse(x, y + 26, 15, 11, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#667';
+        ctx.beginPath(); ctx.ellipse(x - 10, y + 34, 6, 4, -0.2, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(x + 10, y + 34, 6, 4, 0.2, 0, Math.PI * 2); ctx.fill();
+
+        ctx.fillStyle = '#667';
+        ctx.beginPath(); ctx.arc(x, y, 23, 0, Math.PI * 2); ctx.fill();
+
+        ctx.fillStyle = '#667';
+        ctx.beginPath(); ctx.moveTo(x - 19, y - 10); ctx.lineTo(x - 14, y - 34); ctx.lineTo(x - 4, y - 16); ctx.closePath(); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(x + 19, y - 10); ctx.lineTo(x + 14, y - 34); ctx.lineTo(x + 4, y - 16); ctx.closePath(); ctx.fill();
+        ctx.fillStyle = '#a07080';
+        ctx.beginPath(); ctx.moveTo(x - 17, y - 12); ctx.lineTo(x - 14, y - 29); ctx.lineTo(x - 6, y - 16); ctx.closePath(); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(x + 17, y - 12); ctx.lineTo(x + 14, y - 29); ctx.lineTo(x + 6, y - 16); ctx.closePath(); ctx.fill();
+
+        // Magic eye
+        const eyeX = x - 9, eyeY = y - 5;
+        const eyeMoonDist = dist({ x: eyeX, y: eyeY }, moon);
+        const glowI = Math.max(0, 1 - eyeMoonDist / 200);
+        if (glowI > 0 || shieldOn) {
+            const gi = shieldOn ? 0.7 : glowI;
+            const gr = ctx.createRadialGradient(eyeX, eyeY, 0, eyeX, eyeY, 15 + gi * 25);
+            gr.addColorStop(0, `rgba(80,180,255,${gi * 0.5})`); gr.addColorStop(1, 'rgba(80,180,255,0)');
+            ctx.fillStyle = gr;
+            ctx.beginPath(); ctx.arc(eyeX, eyeY, 15 + gi * 25, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.fillStyle = shieldOn ? '#c0e8ff' : '#eef';
+        ctx.beginPath(); ctx.ellipse(eyeX, eyeY, 7.5, 9, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = shieldOn ? '#40aaff' : '#4488ee';
+        ctx.beginPath(); ctx.arc(eyeX, eyeY, 5, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#112';
+        ctx.beginPath(); ctx.arc(eyeX, eyeY, 2.8, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#fff';
+        ctx.beginPath(); ctx.arc(eyeX - 1.8, eyeY - 2.2, 1.6, 0, Math.PI * 2); ctx.fill();
+
+        // Normal eye
+        ctx.fillStyle = '#eef';
+        ctx.beginPath(); ctx.ellipse(x + 9, y - 5, 6.5, 8, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#5a5';
+        ctx.beginPath(); ctx.arc(x + 9, y - 5, 4.2, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#112';
+        ctx.beginPath(); ctx.arc(x + 9, y - 5, 2.2, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#fff';
+        ctx.beginPath(); ctx.arc(x + 7.5, y - 7, 1.3, 0, Math.PI * 2); ctx.fill();
+
+        // Face
+        ctx.fillStyle = '#d8889a';
+        ctx.beginPath(); ctx.moveTo(x, y + 3); ctx.lineTo(x - 3.5, y + 7); ctx.lineTo(x + 3.5, y + 7); ctx.closePath(); ctx.fill();
+        ctx.strokeStyle = '#445'; ctx.lineWidth = 1.5; ctx.lineCap = 'round';
+        ctx.beginPath(); ctx.moveTo(x, y + 7); ctx.quadraticCurveTo(x - 6, y + 13, x - 10, y + 10); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x, y + 7); ctx.quadraticCurveTo(x + 6, y + 13, x + 10, y + 10); ctx.stroke();
+        ctx.strokeStyle = '#99a'; ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.moveTo(x - 12, y + 2); ctx.lineTo(x - 35, y - 3); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x - 12, y + 5); ctx.lineTo(x - 35, y + 5); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x - 12, y + 8); ctx.lineTo(x - 34, y + 13); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x + 12, y + 2); ctx.lineTo(x + 35, y - 3); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x + 12, y + 5); ctx.lineTo(x + 35, y + 5); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x + 12, y + 8); ctx.lineTo(x + 34, y + 13); ctx.stroke();
+
+        // Helmet
+        ctx.strokeStyle = 'rgba(160,200,240,0.25)'; ctx.lineWidth = 2.5;
+        ctx.beginPath(); ctx.arc(x, y - 1, 29, 0, Math.PI * 2); ctx.stroke();
+        ctx.strokeStyle = 'rgba(255,255,255,0.08)'; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.arc(x - 6, y - 10, 26, -0.9, 0.2); ctx.stroke();
+
+        // Cooldown
+        if (cooldown > 0 && !shieldOn) {
+            const ratio = cooldown / SHIELD_COOLDOWN;
+            ctx.strokeStyle = 'rgba(100,180,255,0.3)'; ctx.lineWidth = 2;
+            ctx.beginPath(); ctx.arc(eyeX, eyeY, 13, -Math.PI / 2, -Math.PI / 2 + (1 - ratio) * Math.PI * 2); ctx.stroke();
+        }
+    }
+
+    function drawAphid(a) {
+        ctx.save();
+        ctx.translate(a.x, a.y);
+        ctx.rotate(a.angle);
+        const s = a.size;
+        const isSuper = a.type === 'super';
+        const c = isSuper ? a.colors : null;
+
+        // Teleport flash
+        if (isSuper && a.teleportFlash > 0) {
+            ctx.globalAlpha = a.teleportFlash * 2;
+            const fg = ctx.createRadialGradient(0, 0, 0, 0, 0, 30 * s);
+            fg.addColorStop(0, (c.glow + '0.6)'));
+            fg.addColorStop(1, (c.glow + '0)'));
+            ctx.fillStyle = fg;
+            ctx.beginPath(); ctx.arc(0, 0, 30 * s, 0, Math.PI * 2); ctx.fill();
+            ctx.globalAlpha = 1;
+        }
+
+        // Trail glow
+        const trailColor = isSuper ? c.trail : 'rgba(100,255,50,';
+        const tg = ctx.createRadialGradient(-8 * s, 0, 0, -8 * s, 0, 14 * s);
+        tg.addColorStop(0, trailColor + '0.15)');
+        tg.addColorStop(1, trailColor + '0)');
+        ctx.fillStyle = tg;
+        ctx.beginPath(); ctx.arc(-8 * s, 0, 14 * s, 0, Math.PI * 2); ctx.fill();
+
+        // Super aura
+        if (isSuper) {
+            const time = performance.now() / 1000;
+            const auraR = (16 + Math.sin(time * 6) * 3) * s;
+            const ag = ctx.createRadialGradient(0, 0, 6 * s, 0, 0, auraR);
+            ag.addColorStop(0, (c.glow + '0.1)'));
+            ag.addColorStop(1, (c.glow + '0)'));
+            ctx.fillStyle = ag;
+            ctx.beginPath(); ctx.arc(0, 0, auraR, 0, Math.PI * 2); ctx.fill();
+        }
+
+        // Body
+        ctx.fillStyle = isSuper ? c.body : '#5ad42a';
+        ctx.beginPath(); ctx.ellipse(0, 0, 12 * s, 7 * s, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = isSuper ? 'rgba(0,0,0,0.2)' : 'rgba(30,80,10,0.3)';
+        ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.moveTo(-4 * s, -7 * s); ctx.lineTo(-4 * s, 7 * s); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(3 * s, -7 * s); ctx.lineTo(3 * s, 7 * s); ctx.stroke();
+
+        // Head
+        ctx.fillStyle = isSuper ? c.head : '#72e846';
+        ctx.beginPath(); ctx.arc(10 * s, 0, 5.5 * s, 0, Math.PI * 2); ctx.fill();
+
+        // Eyes
+        const eyeColor = isSuper ? c.eyes : '#ff3030';
+        ctx.fillStyle = eyeColor;
+        ctx.shadowColor = eyeColor; ctx.shadowBlur = isSuper ? 8 : 4;
+        ctx.beginPath(); ctx.arc(13 * s, -3 * s, 2 * s, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(13 * s, 3 * s, 2 * s, 0, Math.PI * 2); ctx.fill();
+        ctx.shadowBlur = 0;
+
+        // Legs
+        ctx.strokeStyle = isSuper ? c.legs : '#3a8a15';
+        ctx.lineWidth = 1.5 * s; ctx.lineCap = 'round';
+        for (let i = 0; i < 3; i++) {
+            const lx = (-5 + i * 5) * s;
+            const legOff = Math.sin(a.legPhase + i * 1.8) * 3;
+            ctx.beginPath(); ctx.moveTo(lx, -6.5 * s); ctx.lineTo(lx - 3 * s, (-14 + legOff) * s); ctx.stroke();
+            ctx.beginPath(); ctx.moveTo(lx, 6.5 * s); ctx.lineTo(lx - 3 * s, (14 - legOff) * s); ctx.stroke();
+        }
+
+        // Antennae
+        ctx.strokeStyle = isSuper ? c.head : '#72e846';
+        ctx.lineWidth = 1 * s;
+        ctx.beginPath(); ctx.moveTo(14 * s, -4 * s); ctx.quadraticCurveTo(20 * s, -12 * s, 22 * s, -9 * s); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(14 * s, 4 * s); ctx.quadraticCurveTo(20 * s, 12 * s, 22 * s, 9 * s); ctx.stroke();
+
+        ctx.restore();
+    }
+
+    function drawEvilCat(ec) {
+        const x = ec.x, y = ec.y, s = ec.size;
+        const t = performance.now() / 1000;
+        ctx.save();
+
+        // Dark aura
+        const auraR = (40 + Math.sin(ec.pulsePhase) * 8) * s;
+        const ag = ctx.createRadialGradient(x, y, 5 * s, x, y, auraR);
+        ag.addColorStop(0, 'rgba(180,0,0,0.15)');
+        ag.addColorStop(1, 'rgba(100,0,0,0)');
+        ctx.fillStyle = ag;
+        ctx.beginPath(); ctx.arc(x, y, auraR, 0, Math.PI * 2); ctx.fill();
+
+        // Effect indicator ring
+        const effectColors = ['#ff4400', '#8800ff', '#ff00aa'];
+        ctx.strokeStyle = effectColors[ec.effect];
+        ctx.lineWidth = 1.5 * s;
+        ctx.globalAlpha = 0.3 + Math.sin(t * 3) * 0.15;
+        ctx.setLineDash([6, 8]);
+        ctx.beginPath(); ctx.arc(x, y, 30 * s, 0, Math.PI * 2); ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.globalAlpha = 1;
+
+        // Dark body
+        ctx.fillStyle = '#1a0a0a';
+        ctx.beginPath(); ctx.arc(x, y, 18 * s, 0, Math.PI * 2); ctx.fill();
+
+        // Dark ears
+        ctx.fillStyle = '#1a0a0a';
+        ctx.beginPath(); ctx.moveTo(x - 15 * s, y - 8 * s); ctx.lineTo(x - 11 * s, y - 28 * s); ctx.lineTo(x - 3 * s, y - 12 * s); ctx.closePath(); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(x + 15 * s, y - 8 * s); ctx.lineTo(x + 11 * s, y - 28 * s); ctx.lineTo(x + 3 * s, y - 12 * s); ctx.closePath(); ctx.fill();
+
+        // Inner ears
+        ctx.fillStyle = '#440000';
+        ctx.beginPath(); ctx.moveTo(x - 13 * s, y - 10 * s); ctx.lineTo(x - 11 * s, y - 24 * s); ctx.lineTo(x - 5 * s, y - 13 * s); ctx.closePath(); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(x + 13 * s, y - 10 * s); ctx.lineTo(x + 11 * s, y - 24 * s); ctx.lineTo(x + 5 * s, y - 13 * s); ctx.closePath(); ctx.fill();
+
+        // Evil eyes
+        ctx.fillStyle = '#ff2200';
+        ctx.shadowColor = '#ff0000'; ctx.shadowBlur = 12 * s;
+        ctx.beginPath(); ctx.ellipse(x - 6 * s, y - 3 * s, 4 * s, 3 * s, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(x + 6 * s, y - 3 * s, 4 * s, 3 * s, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.shadowBlur = 0;
+
+        // Slit pupils
+        ctx.fillStyle = '#000';
+        ctx.beginPath(); ctx.ellipse(x - 6 * s, y - 3 * s, 1.5 * s, 3 * s, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(x + 6 * s, y - 3 * s, 1.5 * s, 3 * s, 0, 0, Math.PI * 2); ctx.fill();
+
+        // Mouth
+        ctx.strokeStyle = '#ff3300'; ctx.lineWidth = 1.5 * s; ctx.lineCap = 'round';
+        const grin = Math.sin(t * 2) * 2;
+        ctx.beginPath(); ctx.moveTo(x - 8 * s, y + 6 * s); ctx.quadraticCurveTo(x, y + (12 + grin) * s, x + 8 * s, y + 6 * s); ctx.stroke();
+
+        // Effect label
+        const labels = ['VITESSE', 'INVERSE', 'CHAOS'];
+        ctx.font = `${10 * s}px monospace`;
+        ctx.fillStyle = effectColors[ec.effect];
+        ctx.globalAlpha = 0.6;
+        ctx.textAlign = 'center';
+        ctx.fillText(labels[ec.effect], x, y + 26 * s);
+        ctx.globalAlpha = 1;
+
+        ctx.restore();
+    }
+
+    function drawParticles() {
+        for (const p of particles) {
+            const alpha = Math.max(0, p.life / p.maxLife);
+            ctx.globalAlpha = alpha;
+            ctx.fillStyle = p.color;
+            ctx.beginPath(); ctx.arc(p.x, p.y, p.r * alpha, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+    }
+
+    function drawHUD() {
+        const el = document.getElementById('hud');
+        el.style.opacity = '1';
+        document.getElementById('hudScore').textContent = 'Score : ' + Math.floor(score);
+        let livesStr = '';
+        for (let i = 0; i < 3; i++) livesStr += i < lives ? '* ' : 'x ';
+        document.getElementById('hudLives').textContent = 'Vies : ' + livesStr.trim();
+        document.getElementById('hudWave').textContent = 'Vague : ' + wave;
+    }
+
+    // --- MAIN DRAW ---
+    function draw(time) {
+        ctx.save();
+        ctx.translate(shakeX, shakeY);
+        drawBackground();
+        drawStars(time / 1000);
+        drawMoon();
+        drawAlignmentBeam();
+        drawShield();
+        for (const a of aphids) drawAphid(a);
+        for (const ec of evilCats) if (!ec.dead) drawEvilCat(ec);
+        drawCat();
+        drawParticles();
+        ctx.restore();
+
+        if (flashAlpha > 0) {
+            ctx.fillStyle = `rgba(100,200,255,${Math.max(0, flashAlpha)})`;
+            ctx.fillRect(0, 0, W, H);
+        }
+
+        if (gameState === 'playing') {
+            ctx.save();
+            ctx.strokeStyle = 'rgba(200,220,255,0.3)'; ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.arc(mx, my, 6, 0, Math.PI * 2); ctx.stroke();
+            ctx.beginPath(); ctx.moveTo(mx - 10, my); ctx.lineTo(mx + 10, my);
+            ctx.moveTo(mx, my - 10); ctx.lineTo(mx, my + 10); ctx.stroke();
+            ctx.restore();
+            drawHUD();
+        }
+    }
+
+    // --- SCREENS ---
+    function showGameOver() {
+        document.getElementById('gameOverScreen').style.display = 'flex';
+        document.getElementById('finalScore').textContent = 'Score final : ' + Math.floor(score);
+        document.getElementById('finalWave').textContent = 'Vague atteinte : ' + wave;
+        document.getElementById('hud').style.opacity = '0';
+    }
+
+    function startGame() {
+        cat.x = W / 2; cat.y = H / 2;
+        mx = W / 2; my = H / 2;
+        moon.angle = 0;
+        aphids = []; particles = []; evilCats = [];
+        score = 0; lives = 3; wave = 1;
+        shieldOn = false; shieldTimer = 0; cooldown = 0;
+        discovered = false; hintTimer = 0;
+        spawnTimer = 3; waveTimer = 20;
+        shakeMag = 0; shakeX = 0; shakeY = 0;
+        flashAlpha = 0;
+        moonSpeedFactor = 1; moonWobbleAmp = 0; moonReversed = false;
+        gameState = 'playing';
+        document.getElementById('startScreen').style.display = 'none';
+        document.getElementById('gameOverScreen').style.display = 'none';
+        document.getElementById('hint').style.opacity = '0';
+        document.getElementById('warning').style.opacity = '0';
+    }
+
+    document.getElementById('startBtn').addEventListener('click', startGame);
+    document.getElementById('replayBtn').addEventListener('click', startGame);
+
+    // --- GAME LOOP ---
+    function loop(timestamp) {
+        const dt = Math.min(0.05, (timestamp - lastTime) / 1000);
+        lastTime = timestamp;
+        update(dt);
+        draw(timestamp);
+        requestAnimationFrame(loop);
+    }
+
+    lastTime = performance.now();
+    requestAnimationFrame(loop);
+    </script>
+</body>
+</html>

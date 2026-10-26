@@ -1,0 +1,261 @@
+{
+  "warband": "Stormcast Eternals Thunderstrike Stormcasts",
+  "slug": "stormcast-eternals-thunderstrike-stormcasts",
+  "cards": [
+    {
+      "name": "Éclat de gloire",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il a 15 points de dégâts ou plus qui lui sont infligés. Ce combattant effectue une action d'attaque supplémentaire.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Gardiens forgés par l'âme",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il est à 3\" ou moins d'un combattant allié visible avec la runemarque Héros (Hero). Retirez un nombre de points de dégâts infligés à ce combattant allié jusqu'à la valeur de cette habileté. Ensuite, infligez D3 points de dégâts à ce combattant.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Quête ordonnée",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi ou un objectif. Les utilisations précédentes de cette habileté par tout combattant allié n'ont plus aucun effet et cette habileté ne peut plus être utilisée tant que le combattant ennemi choisi n'est pas mis hors de combat ou que vous ne contrôlez pas l'objectif choisi. Si vous avez choisi un combattant ennemi, pour le reste de la bataille, ajoutez 1 à la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par ce combattant et les combattants alliés avec la runemarque Questor Soulsworn (Stormcast Eternals: Questor Soulsworn) qui ciblent ce combattant ennemi. Si vous avez choisi un objectif, pour le reste de la bataille, ce combattant et les combattants alliés avec la runemarque Questor Soulsworn (Stormcast Eternals: Questor Soulsworn) comptent chacun comme 1 combattant supplémentaire pour déterminer quel joueur contrôle cet objectif.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Foudre directrice",
+      "type": "[Triple]",
+      "body": "Un combattant ne peut utiliser cette habileté qu'après avoir effectué une action d'attaque à distance lors de cette activation. Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique d'Attaques des actions d'attaque qui ciblent la cible de cette action d'attaque.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Attaque éclair",
+      "type": "[Triple]",
+      "body": "Ce combattant effectue une action d'attaque supplémentaire. Ensuite, il peut effectuer une action de désengagement supplémentaire.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Anéantir la horde",
+      "type": "[Triple]",
+      "body": "Lancez un dé pour chaque combattant ennemi visible à 3\" ou moins de ce combattant. Sur un résultat de 3-4, infligez 1 point de dégâts au combattant concerné. Sur un résultat de 5+, infligez un nombre de points de dégâts au combattant concerné égal à la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Chevaucher pour la vengeance",
+      "type": "[Triple]",
+      "body": "Pour le reste du round de bataille, ajoutez le nombre de combattants alliés avec la runemarque Thunderstrike Stormcasts (Stormcast Eternals: Thunderstrike Stormcasts) qui sont mis hors de combat et qui n'ont pas la runemarque Bête (Beast) à la caractéristique de Mouvement de ce combattant et à la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par ce combattant.",
+      "icons": [
+        "table_2_icon_11.png",
+        "table_2_icon_12.png"
+      ]
+    },
+    {
+      "name": "Force d'une étoile filante",
+      "type": "[Quad]",
+      "body": "Ce combattant effectue une action de déplacement supplémentaire. Si ce combattant termine cette action de déplacement à 1\" ou moins d'un combattant ennemi, choisissez un combattant ennemi visible à 1\" ou moins de ce combattant. Infligez un nombre de points de dégâts égal au double de la valeur de cette habileté à ce combattant ennemi.",
+      "icons": [
+        "table_2_icon_13.png",
+        "table_2_icon_14.png"
+      ]
+    },
+    {
+      "name": "Choc et effroi",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que si un combattant ennemi a été mis hors de combat par une action d'attaque effectuée par ce combattant lors de cette activation. Ce combattant effectue une action de déplacement supplémentaire ou une action d'attaque supplémentaire.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png"
+      ]
+    },
+    {
+      "name": "Planter la bannière des Reforgés",
+      "type": "[Double]",
+      "body": "Retirez jusqu'à D3 points de dégâts infligés à chaque combattant allié à 6\" ou moins de ce combattant (lancez pour chacun).",
+      "icons": [
+        "table_3_icon_2.png",
+        "table_3_icon_3.png",
+        "table_3_icon_4.png"
+      ]
+    },
+    {
+      "name": "Éclair des cieux",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi visible à 18\" ou moins de ce combattant et lancez un nombre de dés égal à la moitié de la valeur de cette habileté (arrondie au supérieur). Pour chaque résultat de 4+, infligez 3 points de dégâts à ce combattant.",
+      "icons": [
+        "table_3_icon_5.png",
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Encens purificateur",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, soustrayez 1 aux points de dégâts infligés par chaque touche et coup critique (jusqu'à un minimum de 1) des actions d'attaque qui ciblent des combattants alliés tant qu'ils sont à 6\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Frappe coordonnée",
+      "type": "[Triple]",
+      "body": "Choisissez un nombre de combattants alliés visibles égal à la moitié de la valeur de cette habileté (arrondie au supérieur) à 9\" ou moins de ce combattant. Ces combattants peuvent chacun effectuer une action de déplacement supplémentaire ou une action d'attaque supplémentaire (certains peuvent effectuer une action de déplacement supplémentaire et d'autres peuvent effectuer une action d'attaque supplémentaire).",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Attirer le regard de Sigmar",
+      "type": "[Quad]",
+      "body": "Choisissez un point sur le champ de bataille qui est visible par ce combattant. Infligez un nombre de points de dégâts égal à la moitié de la valeur de cette habileté (arrondie au supérieur) à tous les combattants ennemis à 3\" ou moins de ce point.",
+      "icons": [
+        "table_3_icon_14.png",
+        "table_3_icon_15.png",
+        "table_3_icon_16.png"
+      ]
+    },
+    {
+      "name": "Lanterne Astrala",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, soustrayez 2 à la valeur des habiletés (jusqu'à un minimum de 1) utilisées par les combattants ennemis visibles tant qu'ils sont à 9\" ou moins de ce combattant.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png"
+      ]
+    },
+    {
+      "name": "Coup étourdissant",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi visible à 1\" ou moins de ce combattant. Ce combattant ennemi doit effectuer une action de désengagement supplémentaire. S'il ne peut pas le faire, infligez D6 points de dégâts à ce combattant ennemi à la place.",
+      "icons": [
+        "table_4_icon_2.png",
+        "table_4_icon_3.png"
+      ]
+    },
+    {
+      "name": "Volée rapide",
+      "type": "[Triple]",
+      "body": "Ajoutez 2 à la caractéristique d'Attaques de la prochaine action d'attaque effectuée par ce combattant qui cible un combattant ennemi à plus de 3\" lors de cette activation.",
+      "icons": [
+        "table_4_icon_4.png",
+        "table_4_icon_5.png"
+      ]
+    },
+    {
+      "name": "Aetherforce",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique de Robustesse de ce combattant et ajoutez 2 à la caractéristique de Mouvement de ce combattant.",
+      "icons": [
+        "table_5_icon_0.png"
+      ]
+    },
+    {
+      "name": "Coups purificateurs",
+      "type": "[Double]",
+      "body": "Lors de la prochaine action d'attaque de mêlée effectuée par ce combattant, les coups critiques sont obtenus sur un résultat de 5+ pour cette action d'attaque.",
+      "icons": [
+        "table_5_icon_1.png",
+        "table_5_icon_2.png"
+      ]
+    },
+    {
+      "name": "Rafales impétueuses",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, les combattants alliés avec la runemarque Domitan's Stormcoven (Domitan's Stormcoven) peuvent voler lorsqu'ils effectuent des actions de déplacement.",
+      "icons": [
+        "table_5_icon_3.png",
+        "table_5_icon_4.png"
+      ]
+    },
+    {
+      "name": "Explosion électrocinétique",
+      "type": "[Quad]",
+      "body": "Choisissez un point sur le champ de bataille à 12\" ou moins et visible par ce combattant, et lancez un nombre de dés égal à la valeur de cette habileté. Pour chaque résultat de 4+, infligez D3 points de dégâts à chaque combattant ennemi à 3\" ou moins de ce point.",
+      "icons": [
+        "table_5_icon_5.png",
+        "table_5_icon_6.png"
+      ]
+    },
+    {
+      "name": "Esprit incisif",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, chaque fois qu'un combattant ennemi à 6\" ou moins de ce combattant est activé, vous pouvez lancer un dé. Sur un résultat de 4+, ce combattant ne peut pas utiliser d'habiletés lors de cette activation.",
+      "icons": [
+        "table_6_icon_0.png",
+        "table_6_icon_1.png"
+      ]
+    },
+    {
+      "name": "Plus ils sont gros...",
+      "type": "[Triple]",
+      "body": "Ce combattant effectue une action de déplacement supplémentaire. Cette action de déplacement doit se terminer à 1\" ou moins d'un combattant ennemi qui est à 3\" ou moins d'un autre combattant allié avec la runemarque Thunderstrike Stormcasts. Si ce combattant ennemi a une caractéristique de Robustesse supérieure à celle de ce combattant et/ou a la runemarque Héros (Hero), ce combattant peut également effectuer une action d'attaque supplémentaire.",
+      "icons": [
+        "table_6_icon_2.png",
+        "table_6_icon_3.png"
+      ]
+    },
+    {
+      "name": "Pousser jusqu'à la limite",
+      "type": "[Triple]",
+      "body": "Chaque autre combattant allié avec la runemarque Thunderstrike Stormcasts (Stormcast Eternals: Thunderstrike Stormcasts) qui est à 6\" ou moins de ce combattant et qui a des points de dégâts qui lui sont infligés peut effectuer une action de déplacement supplémentaire ou une action d'attaque supplémentaire. Cela ne peut pas affecter les combattants alliés avec la runemarque Bête (Beast).",
+      "icons": [
+        "table_6_icon_4.png",
+        "table_6_icon_5.png"
+      ]
+    },
+    {
+      "name": "Enseignement rigoureux",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant allié visible avec la runemarque Thunderstrike Stormcasts (Stormcast Eternals: Thunderstrike Stormcasts) à 6\" ou moins de ce combattant. Jusqu'à la fin du round de bataille, ajoutez 2 à la caractéristique de Mouvement de ce combattant, ajoutez 2 à la caractéristique de Robustesse de ce combattant, et ajoutez 2 à la caractéristique d'Attaques de la prochaine action d'attaque de mêlée effectuée par ce combattant. Cela ne peut pas affecter les combattants alliés avec la runemarque Bête (Beast).",
+      "icons": [
+        "table_6_icon_6.png",
+        "table_6_icon_7.png"
+      ]
+    },
+    {
+      "name": "Concentration du faucheur",
+      "type": "[Triple]",
+      "body": "Ce combattant gagne un nombre de Points de Concentration égal à la valeur de cette habileté. Jusqu'à la fin de l'activation de ce combattant, chaque fois que vous lancez pour toucher lors d'une action d'attaque de mêlée effectuée par ce combattant, vous pouvez dépenser n'importe quel nombre de Points de Concentration. Pour chaque Point de Concentration dépensé, comptez 1 touche obtenue lors de cette action d'attaque comme un coup critique à la place. Tous les Points de Concentration non dépensés sont perdus à la fin de l'activation de ce combattant.",
+      "icons": [
+        "table_6_icon_8.png",
+        "table_6_icon_9.png"
+      ]
+    },
+    {
+      "name": "Défense inébranlable",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, comptez chaque coup critique obtenu lors de chaque action d'attaque qui cible un combattant allié avec la runemarque Thunderstrike Stormcasts (Stormcast Eternals: Thunderstrike Stormcasts) qui est à 3\" ou moins de ce combattant comme une touche à la place. Cela ne peut pas affecter les combattants alliés avec la runemarque Bête (Beast).",
+      "icons": [
+        "table_6_icon_10.png",
+        "table_6_icon_11.png"
+      ]
+    },
+    {
+      "name": "Étincelle d'invention",
+      "type": "[Triple]",
+      "body": "Choisissez un nombre de combattants alliés égal à la moitié de la valeur de cette habileté, arrondie au supérieur, qui sont à 6\" ou moins de ce combattant et qui ont la runemarque Thunderstrike Stormcasts (Stormcast Eternals: Thunderstrike Stormcasts). Jusqu'à la fin du round de bataille, chaque fois qu'un de ces combattants effectue une action d'attaque, vous pouvez choisir l'un des effets suivants : - Ajoutez 1 à la caractéristique de Force des armes de ce combattant pour cette action d'attaque. - Ajoutez 1 aux points de dégâts infligés par chaque coup critique de cette action d'attaque. Ce combattant ne peut pas affecter les combattants alliés avec la runemarque Bête (Beast).",
+      "icons": [
+        "table_6_icon_12.png",
+        "table_6_icon_13.png"
+      ]
+    }
+  ]
+}

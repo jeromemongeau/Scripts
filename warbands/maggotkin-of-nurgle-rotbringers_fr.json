@@ -1,0 +1,106 @@
+{
+  "warband": "Maggotkin Of Nurgle Rotbringers",
+  "slug": "maggotkin-of-nurgle-rotbringers",
+  "cards": [
+    {
+      "name": "Mucus Jaillissant",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, chaque fois que ce combattant se voit infliger un point de dégâts par une action d'attaque de mêlée effectuée par un combattant ennemi, lancez un dé. Sur un résultat de 3+, infligez 1 point de dégâts à ce combattant ennemi.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Dard Venimeux",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi visible à 1\" ou moins de ce combattant et lancez un dé. Sur un résultat de 2+, jusqu'à la fin de ce round de bataille, ce combattant ne peut pas effectuer d'actions de déplacement ni d'actions de désengagement.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Son du Tocsin Sonore",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique de Mouvement des combattants alliés lorsqu'ils effectuent une action de déplacement qui débute à 7\" ou moins de ce combattant.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Icône Corrompue",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique de Robustesse des combattants alliés visibles tant qu'ils sont à 7\" ou moins de ce combattant.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Régénération Surnaturelle",
+      "type": "[Triple]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il n'y a aucun combattant ennemi à 1\" ou moins de ce combattant. Retirez un nombre de points de dégâts infligés à ce combattant jusqu'à un maximum du double de la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Tête de Mort Trois Fois Mûrie",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi visible à 7\" ou moins de ce combattant et lancez 2 dés. Pour chaque résultat de 4-5, infligez 1 point de dégâts à ce combattant. Pour chaque résultat de 6, infligez un nombre de points de dégâts à ce combattant égal à la valeur de cette habileté.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Flot de Corruption",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant ennemi visible à 7\" ou moins de ce combattant et lancez 3 dés. Pour chaque résultat de 5+, infligez 1 point de dégâts à ce combattant et, jusqu'à la fin du round de bataille, soustrayez 1 de la caractéristique de Robustesse de ce combattant (jusqu'à un minimum de 1).",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Bénédiction du Grand-père",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique de Force des actions d'attaque de mêlée effectuées par les combattants alliés visibles tant qu'ils sont à 7\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Estoc de l'Épée Putride",
+      "type": "[Triple]",
+      "body": "Ce combattant peut effectuer une action d'attaque de mêlée supplémentaire. Si cette action d'attaque supplémentaire obtient des coups critiques, lancez un dé. Sur un résultat de 4+, jusqu'à la fin de la bataille, soustrayez 1 de la caractéristique de Mouvement (jusqu'à un minimum de 1) du combattant ciblé.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Son de la Cloche du Destin",
+      "type": "[Quad]",
+      "body": "Jusqu'à la fin du round de bataille, les combattants ennemis ne peuvent pas utiliser de réactions ni d'habiletés tant qu'ils sont à 7\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png"
+      ]
+    },
+    {
+      "name": "Puiser dans le Pouvoir du Retchling",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté qu'une seule fois par bataille. Ce combattant effectue une action d'attaque supplémentaire qui possède la runemarque Blast (Blast).",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "index": "98.1",
+  "name": "The Eternal Crave",
+  "edition": "fh",
+  "parent": "122",
+  "blockedSections": [
+    "152.1"
+  ],
+  "marker": "1",
+  "monsters": [
+    "hungry-maw",
+    "snow-imp"
+  ],
+  "rules": [
+    {
+      "round": "true",
+      "always": true,
+      "once": true,
+      "sections": [
+        "151.1"
+      ],
+      "figures": [
+        {
+          "identifier": {
+            "type": "monster",
+            "name": "hungry-maw",
+            "health": "[Math.floor(H/2)]"
+          },
+          "type": "present"
+        },
+        {
+          "identifier": {
+            "type": "monster",
+            "name": "hungry-maw"
+          },
+          "type": "setHp",
+          "value": "H/2"
+        }
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "roomNumber": 1,
+      "ref": "15-C",
+      "initial": true,
+      "monster": [
+        {
+          "name": "hungry-maw",
+          "type": "boss"
+        },
+        {
+          "name": "snow-imp",
+          "type": "normal"
+        },
+        {
+          "name": "snow-imp",
+          "type": "normal"
+        },
+        {
+          "name": "snow-imp",
+          "player2": "elite",
+          "player4": "elite"
+        },
+        {
+          "name": "snow-imp",
+          "player3": "elite",
+          "player4": "elite"
+        },
+        {
+          "name": "snow-imp",
+          "player3": "elite",
+          "player4": "elite"
+        }
+      ]
+    }
+  ]
+}

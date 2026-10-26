@@ -1,0 +1,135 @@
+{
+  "index": "159.1",
+  "name": "Work Freeze",
+  "edition": "fh",
+  "parent": "114",
+  "marker": "1",
+  "monsters": [
+    "hound",
+    "polar-bear",
+    "snow-imp"
+  ],
+  "objectives": [
+    {
+      "name": "Ice Pillar",
+      "health": "(2xL)+2",
+      "actions": [
+        {
+          "type": "shield",
+          "value": "[Math.ceil(L/2)]"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "round": "R % 2 == 0",
+      "start": true,
+      "spawns": [
+        {
+          "monster": {
+            "name": "hound",
+            "player2": "normal",
+            "player3": "elite"
+          },
+          "marker": "e"
+        },
+        {
+          "monster": {
+            "name": "polar-bear",
+            "player4": "normal"
+          },
+          "marker": "e"
+        }
+      ]
+    },
+    {
+      "round": "R % 2 == 1",
+      "start": true,
+      "spawns": [
+        {
+          "monster": {
+            "name": "snow-imp",
+            "player2": "normal",
+            "player3": "elite",
+            "player4": "normal"
+          },
+          "marker": "f"
+        },
+        {
+          "monster": {
+            "name": "snow-imp",
+            "player4": "elite"
+          },
+          "marker": "f"
+        }
+      ]
+    },
+    {
+      "round": "true",
+      "always": true,
+      "disableRules": [
+        {
+          "edition": "fh",
+          "scenario": "114",
+          "index": 0,
+          "section": false
+        },
+        {
+          "edition": "fh",
+          "scenario": "114",
+          "index": 1,
+          "section": false
+        }
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "roomNumber": 1,
+      "ref": "13-C",
+      "initial": true,
+      "monster": [
+        {
+          "name": "hound",
+          "player3": "normal",
+          "player4": "normal"
+        },
+        {
+          "name": "hound",
+          "player4": "normal"
+        },
+        {
+          "name": "polar-bear",
+          "type": "normal"
+        },
+        {
+          "name": "polar-bear",
+          "player2": "normal",
+          "player3": "elite",
+          "player4": "elite"
+        },
+        {
+          "name": "snow-imp",
+          "type": "normal"
+        },
+        {
+          "name": "snow-imp",
+          "player2": "normal",
+          "player3": "elite",
+          "player4": "elite"
+        },
+        {
+          "name": "snow-imp",
+          "player4": "elite"
+        }
+      ],
+      "objectives": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

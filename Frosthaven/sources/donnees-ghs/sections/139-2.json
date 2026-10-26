@@ -1,0 +1,43 @@
+{
+  "index": "139.2",
+  "name": "Boat Build",
+  "edition": "fh",
+  "conclusion": true,
+  "rewards": {
+    "envelopes": [
+      "B"
+    ],
+    "prosperity": 1,
+    "overlayCampaignSticker": {
+      "name": "boat",
+      "location": "A",
+      "coordinates": {
+        "x": 1696.125,
+        "y": 2563.875,
+        "width": 234,
+        "height": 160
+      }
+    },
+    "custom": "%data.section.rewards.fh.139-2.1%",
+    "hints": {
+      "globalAchievements": [
+        "(read section 33 on page 12)"
+      ],
+      "overlayCustomText": "%data.section.rewards.fh.139-2.3%",
+      "eventDecks": [
+        "%data.section.rewards.fh.139-2.2%"
+      ]
+    },
+    "overlayCustomText": {
+      "coordinates": {
+        "x": 1740,
+        "y": 2687,
+        "width": 165,
+        "height": 20
+      }
+    },
+    "eventDecks": [
+      "boat:B-01|B-13"
+    ]
+  }
+}

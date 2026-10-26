@@ -1,0 +1,170 @@
+{
+  "warband": "Nighthaunt",
+  "slug": "nighthaunt",
+  "cards": [
+    {
+      "name": "Aura of Dread",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within a number of inches of this fighter equal to the value of this ability. Until the end of the battle round, subtract 1 from the Strength characteristic (to a minimum of 1) of attack actions made by that fighter. A fighter can only be targeted once per battle round by this ability.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Chilling Horde",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if there is a visible friendly fighter with the Minion (Minion) runemark within 3\" of them. Until the end of this fighter's activation, add 1 to the Attacks and Strength characteristics of attack actions made by this fighter.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Soul-marked Prey",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 3\" of this fighter with 1 or more damage points allocated to them. Until the end of the battle round, add 1 to the Strength characteristic of melee attack actions made by friendly fighters that target that fighter. A fighter can only be targeted once per battle round by this ability.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Harrowing Shriek",
+      "type": "[Triple]",
+      "body": "Pick an enemy fighter within a number of inches of this fighter equal to the value of this ability and roll a dice. On a roll of 3+, until the end of the battle round, that fighter cannot make move actions or disengage actions.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Frightful Touch",
+      "type": "[Triple]",
+      "body": "Until the end of this fighter's activation, count each hit from melee attack actions made by them as a critical hit instead. In addition, if this fighter has the Destroyer (Destroyer) runemark, add 1 to the Attacks characteristic of melee attack actions made by this fighter this activation.'",
+      "icons": [
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Reaped Like Corn",
+      "type": "[Quad]",
+      "body": "Allocate a number of damage points equal to the value of this ability to all visible enemy fighters within 3\" of this fighter.",
+      "icons": [
+        "table_2_icon_8.png",
+        "table_2_icon_9.png"
+      ]
+    },
+    {
+      "name": "Stolen Hours",
+      "type": "[Double]",
+      "body": "At the end of this fighter's activation, heal a number of damage points allocated to this fighter up to the number of damage points allocated to enemy fighters this activation.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Unholy Light",
+      "type": "[Triple]",
+      "body": "Remove up to D3 damage points allocated to each friendly fighter within 6\" of this fighter (roll for each).",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Phantasmal Discorporation",
+      "type": "[Triple]",
+      "body": "A fighter can only use this ability if they are not within 3\" of any enemy fighters. Remove this fighter from the battlefield, then set this fighter up on a platform or the battlefield floor, more than 5\" from all enemy fighters.",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png",
+        "table_3_icon_8.png"
+      ]
+    },
+    {
+      "name": "Sentenced to Eternal Torment",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter. Roll a dice for that fighter. If the roll is equal to or less than the number of the current battle round, allocate 6 damage points to that fighter.",
+      "icons": [
+        "table_3_icon_9.png",
+        "table_3_icon_10.png",
+        "table_3_icon_11.png"
+      ]
+    },
+    {
+      "name": "Spectral Summon",
+      "type": "[Triple]",
+      "body": "Pick a friendly fighter that has been taken down. Set that fighter up on a platform or the battlefield floor, wholly within 3\" of this fighter. The fighter set up on the battlefield no longer counts as being taken down. Remove a number of damage points allocated to that fighter equal to the value of this ability.",
+      "icons": [
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Spectral Alchemy",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter that was allocated any damage points by this fighter’s missile attack actions this activation to be the target. Add 1 to the damage points allocated by each hit from melee attack actions made by friendly fighters with the Nighthaunt (Nighthaunt) runemark that target that enemy fighter for the rest of the battle round.",
+      "icons": [
+        "table_3_icon_14.png",
+        "table_3_icon_15.png",
+        "table_3_icon_16.png"
+      ]
+    },
+    {
+      "name": "Captured Soul-energy",
+      "type": "[Quad]",
+      "body": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. Remove a number of damage points from all visible friendly fighters within 6\" of this fighter up to the value of this ability.",
+      "icons": [
+        "table_3_icon_17.png",
+        "table_3_icon_18.png",
+        "table_3_icon_19.png"
+      ]
+    },
+    {
+      "name": "Howling Vortex",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter within 9\" of this fighter and roll a number of dice equal to the value of this ability. For each 4+, allocate 3 damage points to that fighter. In addition, for each 4+, subtract 1 from the Move characteristic (to a minimum of 1) of that fighter until the end of the battle round.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png"
+      ]
+    },
+    {
+      "name": "Swift Judgement",
+      "type": "[Double]",
+      "body": "This fighter makes a bonus move action of up to a number of inches equal to the value of this ability and must finish closer to the closest visible enemy fighter than they were at the start of that move action.",
+      "icons": [
+        "table_5_icon_0.png"
+      ]
+    },
+    {
+      "name": "Sharpen",
+      "type": "[Double]",
+      "body": "Pick a friendly fighter with the Hero (Hero) runemark and The Headsmen's Curse (The Headsmen's Curse) runemark within 3\" of this fighter. Add 2 to the damage points allocated to enemy fighters by each critical hit from the next melee attack action made by that fighter.",
+      "icons": [
+        "table_5_icon_1.png",
+        "table_5_icon_2.png"
+      ]
+    },
+    {
+      "name": "Hold Them Still",
+      "type": "[Triple]",
+      "body": "Pick an enemy fighter within 1\" of this fighter. That fighter cannot make disengage actions until the end of the battle round. In addition, subtract the value of this ability from that fighter's Move characteristic until the end of the battle round (to a minimum of 0).",
+      "icons": [
+        "table_5_icon_3.png"
+      ]
+    },
+    {
+      "name": "The Court Sentences You... To Death!",
+      "type": "[Quad]",
+      "body": "This fighter makes a bonus move action. Add x to the Attacks characteristic of the next melee attack action made by this fighter in this activation and add x to the damage points allocated to enemy fighters by each critical hit from that attack action, where x is the number of friendly fighters with The Headsmen's Curse (The Headsmen's Curse) runemark within 3\" of the target.",
+      "icons": [
+        "table_5_icon_4.png",
+        "table_5_icon_5.png"
+      ]
+    }
+  ]
+}

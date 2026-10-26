@@ -1,0 +1,194 @@
+{
+  "warband": "Slaves To Darkness",
+  "slug": "slaves-to-darkness",
+  "cards": [
+    {
+      "name": "Imbued with Dark Power",
+      "type": "[Double]",
+      "body": "Until the end of this fighter's activation, add the value of this ability to the Strength characteristic of melee attack actions made by this fighter.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Throw Javelin",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 6\" of this fighter and roll a dice. On a roll of 3-4, allocate 1 damage point to that fighter. On a roll of 5+, allocate a number of damage points to that fighter equal to the value of this ability.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Shield Ram",
+      "type": "[Double]",
+      "body": "Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter and roll a dice. On a roll of 2-5, allocate 2 damage points to that fighter. On a roll of 6, allocate a number of damage points to that fighter equal to the value of this ability.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Unleashed Savagery",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability once per battle. Roll a number of dice equal to the value of this ability. For each roll of 4+, add 1 to the Strength and Attacks characteristics of the next melee attack action made by this fighter this activation. Add 1 to each roll if there is a visible friendly Ogroid Myrmidon within 6\" of this fighter.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Trampling Hooves",
+      "type": "[Triple]",
+      "body": "Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points to that fighter equal to the value of this ability.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Lead the Slaughter",
+      "type": "[Quad]",
+      "body": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. Until the end of the battle round, add 3 to the Attacks characteristic of melee attack actions made by visible friendly fighters while they are within 6\" of this fighter.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Daemonic Power",
+      "type": "[Double]",
+      "body": "Pick a visible friendly fighter within 8\" of this fighter. Until the end of the battle round, add 1 to the Strength and Attacks characteristics of the next melee attack action made by that fighter.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Relentless Killers",
+      "type": "[Double]",
+      "body": "Add half the value of this ability (rounding up) to the Attacks characteristic of the next melee attack action made by this fighter in this activation.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Spurred by the Gods",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by friendly fighters while they are within 3\" of this fighter.",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png",
+        "table_3_icon_8.png"
+      ]
+    },
+    {
+      "name": "Knights of Chaos",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, add 2 to the Move characteristic of friendly fighters with the Mount (Mount) runemark and a Toughness characteristic of 5 or more.",
+      "icons": [
+        "table_3_icon_9.png",
+        "table_3_icon_10.png",
+        "table_3_icon_11.png"
+      ]
+    },
+    {
+      "name": "Champion of Darkness",
+      "type": "[Triple]",
+      "body": "A fighter can use this ability only if an enemy fighter has been taken down by an attack action made by them this activation. This fighter makes a bonus move action. Then, they can make a bonus attack action.",
+      "icons": [
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Deathblow",
+      "type": "[Quad]",
+      "body": "Add the value of this ability to the damage points allocated to enemy fighters by each hit and critical hit from the next melee attack action made by this fighter in this activation.",
+      "icons": [
+        "table_3_icon_14.png",
+        "table_3_icon_15.png",
+        "table_3_icon_16.png"
+      ]
+    },
+    {
+      "name": "Unleash",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, add 1 to this fighter's Move characteristic, add 1 to the Attacks characteristic of melee attack actions made by this fighter, and this fighter has the Beast runemark (Beast).",
+      "icons": [
+        "table_4_icon_0.png"
+      ]
+    },
+    {
+      "name": "Self-Command",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, add 1 to the Toughness characteristic of this fighter and add 1 to the damage points allocated to enemy fighters by each hit and critical hit from melee attack actions made by this fighter.",
+      "icons": [
+        "table_4_icon_1.png"
+      ]
+    },
+    {
+      "name": "In Control",
+      "type": "[Quad]",
+      "body": "Each other friendly fighter with the Gnarlspirit Pack runemark (Gnarlspirit Pack) can make a bonus move action or a bonus attack action (some can make a bonus move action and others can make a bonus attack action).",
+      "icons": [
+        "table_4_icon_2.png"
+      ]
+    },
+    {
+      "name": "Spite-tongue Curse",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 9\" of this fighter and roll a number of dice equal to the value of this ability. For each 4+, allocate 1 damage point to that fighter. For each 1, allocate 1 damage point to this fighter.",
+      "icons": [
+        "table_5_icon_0.png",
+        "table_5_icon_1.png"
+      ]
+    },
+    {
+      "name": "Mask of Darkness",
+      "type": "[Triple]",
+      "body": "Pick a friendly fighter with the Khagra's Ravagers runemark (Khagra's Ravagers) within 12\" of this fighter. Remove that fighter from the battlefield and then immediately set them up anywhere on the battlefield within 6\" of this fighter.",
+      "icons": [
+        "table_5_icon_2.png",
+        "table_5_icon_3.png"
+      ]
+    },
+    {
+      "name": "Desecration",
+      "type": "[Quad]",
+      "body": "This fighter makes a bonus attack action. In addition, if this fighter is within 3\" of any objective markers, add half the value of this ability (rounding up) to the Attacks and Strength characteristics of that attack action.",
+      "icons": [
+        "table_5_icon_4.png"
+      ]
+    },
+    {
+      "name": "Hunting Hound",
+      "type": "[Double]",
+      "body": "Pick a visible friendly fighter with both the Godsworn Hunt runemark (Godsworn Hunt) and the Beast runemark (Beast) within 6\" of this fighter. That fighter makes a bonus move action.",
+      "icons": [
+        "table_6_icon_0.png",
+        "table_6_icon_1.png"
+      ]
+    },
+    {
+      "name": "Enfeeble",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter within 12\" of this fighter and roll a dice. Until the end of the battle round, subtract the value of the roll from the Toughness characteristic of that fight (to a minimum of 1).",
+      "icons": [
+        "table_6_icon_2.png",
+        "table_6_icon_3.png"
+      ]
+    },
+    {
+      "name": "Oathsworn Attack",
+      "type": "[Quad]",
+      "body": "This fighter makes a bonus attack action. In addition, add half the value of this ability (rounding up) to the Attacks characteristic of that attack action.",
+      "icons": [
+        "table_6_icon_4.png"
+      ]
+    }
+  ]
+}

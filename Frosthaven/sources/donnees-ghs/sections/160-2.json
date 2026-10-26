@@ -1,0 +1,21 @@
+{
+  "index": "160.2",
+  "name": "Tavern Built",
+  "edition": "fh",
+  "conclusion": true,
+  "named": true,
+  "rewards": {
+    "events": [
+      "winter-outpost:WO-79",
+      "summer-road:SR-50"
+    ],
+    "hints": {
+      "lootDeckCards": [
+        "%data.section.rewards.fh.160-2%"
+      ]
+    },
+    "lootDeckCards": [
+      1418
+    ]
+  }
+}

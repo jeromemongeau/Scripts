@@ -1,0 +1,43 @@
+{
+  "index": "50.1",
+  "name": "Among the Wreckage",
+  "edition": "fh",
+  "parent": "54",
+  "parentSections": [
+    [
+      "13.3"
+    ]
+  ],
+  "monsters": [
+    "seeker-of-the-abyss"
+  ],
+  "rules": [
+    {
+      "round": "true",
+      "always": true,
+      "once": true,
+      "figures": [
+        {
+          "identifier": {
+            "type": "monster",
+            "name": "seeker-of-the-abyss"
+          },
+          "type": "setHp",
+          "value": "[Math.ceil(HP/2)]"
+        }
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "roomNumber": 3,
+      "initial": true,
+      "monster": [
+        {
+          "name": "seeker-of-the-abyss",
+          "type": "boss"
+        }
+      ]
+    }
+  ]
+}

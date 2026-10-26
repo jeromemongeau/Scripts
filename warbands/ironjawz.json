@@ -1,0 +1,141 @@
+{
+  "warband": "Ironjawz",
+  "slug": "ironjawz",
+  "cards": [
+    {
+      "name": "Charge!",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if there is a visible enemy fighter within 6\" of them. This fighter makes a bonus move action and must finish closer to the closest visible enemy fighter than they were at the start of that move action.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Duff Up Da Big Thing",
+      "type": "[Double]",
+      "body": "Until the end of this fighter's activation, add 1 to the Attacks and Strength characteristics of melee attack actions made by this fighter that target an enemy fighter with a Wounds characteristic of 15 or more.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "You Ain't That Big",
+      "type": "[Double]",
+      "body": "The following apply to this fighter's next melee attack action if the target has a higher Wounds characteristic than this fighter or has the Hero (Hero) runemark:Add 2 to the Attacks characteristic of that attack action.Critical hits are scored on a 5+ for that attack action.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Berserk Whirlwind",
+      "type": "[Double]",
+      "body": "Allocate a number of damage points equal to half the value of this ability (rounding up) to each visible enemy fighter within 3\" of this fighter.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "You Messin'",
+      "type": "[Triple]",
+      "body": "Until control of objectives has been determined at the end of the battle round, enemy fighters with a Wounds characteristic of 14 or less are not counted when determining which player controls an objective within 3\" of this fighter.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Gore-grunta Charge",
+      "type": "[Triple]",
+      "body": "Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points to that fighter equal to the value of this ability.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Shield Smash",
+      "type": "[Triple]",
+      "body": "Pick an enemy fighter within 1\" of this fighter to be the target. The target moves 3\" directly away from this fighter as if they were jumping, even if they are within 1\" of any enemy fighters. In addition, if this fighter is within 6\" of a friendly fighter with the Ironjawz (Ironjawz) runemark and the Icon Bearer (Icon Bearer) runemark, allocate a number of damage points to the target equal to the value of this ability.",
+      "icons": [
+        "table_2_icon_11.png",
+        "table_2_icon_12.png"
+      ]
+    },
+    {
+      "name": "Rampaging Destroyer",
+      "type": "[Quad]",
+      "body": "Until the end of this fighter's activation, add 1 to the Attacks characteristic of attack actions made by this fighter. In addition, until the end of this fighter's activation, after an enemy fighter is taken down by an attack action made by this fighter, this fighter can make a bonus move action.",
+      "icons": [
+        "table_2_icon_13.png"
+      ]
+    },
+    {
+      "name": "Warchanter's Beat",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by other friendly fighters while they are within 6\" of this fighter.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Foot of Gork",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter within 12\" of this fighter and roll a number of dice equal to the value of this ability. For each roll of 3-5, allocate 1 damage point to that fighter. For each roll of 6, allocate 3 damage points to that fighter.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Waaagh!",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, add half the value of this ability (rounding up) to the Move characteristic of friendly fighters while they make a move action that starts within 6\" of this fighter.",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Da Grab an' Bash",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter within 1\" of this fighter and roll a dice. On a roll of 3+, until the end of the battle round, that fighter cannot make move actions or disengage actions. In addition, on a roll of 6, this fighter can make a bonus attack action that targets that enemy fighter.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Mighty Waaagh!",
+      "type": "[Quad]",
+      "body": "Until the end of the battle round, add 3 to the Move characteristic of friendly fighters while they make a move action that starts within 9\" of this fighter.",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Beastbashas",
+      "type": "[Triple]",
+      "body": "A fighter can use this ability only if they are within 1\" of a visible enemy fighter with the Monster runemark (Monster). This fighter can make a bonus attack action that targets that fighter.",
+      "icons": [
+        "table_4_icon_0.png"
+      ]
+    },
+    {
+      "name": "Dead 'Ard",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, subtract 1 from the damage points allocated by each hit and critical hit (to a minimum of 1) from attack actions that target this fighter.",
+      "icons": [
+        "table_5_icon_0.png"
+      ]
+    }
+  ]
+}

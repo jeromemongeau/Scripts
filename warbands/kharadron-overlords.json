@@ -1,0 +1,144 @@
+{
+  "warband": "Kharadron Overlords",
+  "slug": "kharadron-overlords",
+  "cards": [
+    {
+      "name": "Ancestral Fortitude",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, add 1 to the Toughness characteristic of this fighter.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Master the Skies",
+      "type": "[Double]",
+      "body": "Until the end of this fighter's activation, add 1 to the damage points allocated to enemy fighters with the Fly (Fly) runemark by each hit and critical hit from attack actions made by this fighter.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "I Think You'll Find…",
+      "type": "[Double]",
+      "body": "Enemy fighters cannot use abilities or reactions until the next time a friendly fighter activates this battle round or until the end of the battle round, whichever comes first.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Light Endrinpack",
+      "type": "[Double]",
+      "body": "This fighter makes a bonus move action of 3\". If they are within 1\" of any enemy fighters, they instead make a bonus move action of 10\" and can pass through enemy fighters when they do so.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Spotter’s Flaregun",
+      "type": "[Double]",
+      "body": "Pick an enemy fighter or objective within 6\" of this fighter to be the target. For the rest of the battle round, subtract 1 from the toughness of enemy fighters while they are within 3\" of and visible to the target.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Keep Your Distance",
+      "type": "[Triple]",
+      "body": "A fighter can only use this ability if they are within 3\" of an enemy fighter. This fighter makes a bonus disengage action.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Grapnel Launcher",
+      "type": "[Triple]",
+      "body": "A fighter can only use this ability if they are more than 3\" from any enemy fighters. Pick a point that is on an obstacle and is within 20\" of this fighter. Remove this fighter from the battlefield, then set that fighter up on a platform or the battlefield floor, wholly within 3\" of the point picked.",
+      "icons": [
+        "table_2_icon_11.png",
+        "table_2_icon_12.png"
+      ]
+    },
+    {
+      "name": "Timed Charges",
+      "type": "[Quad]",
+      "body": "A fighter can only use this ability if they are within 3\" of an enemy fighter. Allocate a number of damage points equal to the value of this ability to enemy fighters within 1\" of this fighter. Then, this fighter makes a bonus disengage action or a bonus move action.",
+      "icons": [
+        "table_2_icon_13.png",
+        "table_2_icon_14.png"
+      ]
+    },
+    {
+      "name": "Supercharged Endrinharness",
+      "type": "[Double]",
+      "body": "Until the end of this fighter's activation, add 1 to the Strength and Attacks characteristics of melee attack actions made by this fighter.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Harrying Drillbill",
+      "type": "[Double]",
+      "body": "Pick an enemy fighter within 20\" of this fighter. Until the end of the battle round, that fighter cannot make disengage actions.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Fight for Profit",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by friendly fighters while they are within 3\" of this fighter. If this fighter is carrying treasure or is within 3\" of an objective, add 1 to the Attacks characteristic of all attack actions made by those fighters instead.",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Atmospheric Isolation",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, subtract 1 from the Attacks characteristic (to a minimum of 1) of attack actions made by enemy fighters while they are within 6\" of this fighter.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Protection of the Void",
+      "type": "[Triple]",
+      "body": "This unit cannot be affected by enemy abilities until the start of their next activation. In addition, for the rest of the battle round, add 2 to the Damage characteristics of this unit’s attack actions if the target has the Mystic (Mystic) and / or Priest (Priest) runemarks.",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Aetherstorm",
+      "type": "[Quad]",
+      "body": "Pick a visible enemy fighter and roll a number of dice equal to the value of this ability. For each roll of 3+, allocate 3 damage points to that fighter.",
+      "icons": [
+        "table_3_icon_14.png",
+        "table_3_icon_15.png",
+        "table_3_icon_16.png"
+      ]
+    },
+    {
+      "name": "Win Recognition",
+      "type": "[Triple]",
+      "body": "A fighter can use this ability only if they are within 6\" of a visible friendly Bjorgen Thundrik and it is the third battle round or later. This fighter can make a bonus attack action.",
+      "icons": [
+        "table_4_icon_0.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "warband": "Fyreslayers",
+  "slug": "fyreslayers",
+  "cards": [
+    {
+      "name": "Fyresteel Throwing Axe",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 6\" of this fighter and roll 2 dice. For each roll of 4-5, allocate 1 damage point to that fighter. For each roll of 6, allocate a number of damage points to that fighter equal to the value of this ability.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Encase in Molten Rock",
+      "type": "[Double]",
+      "body": "The next time this fighter makes an attack action in this activation, subtract half the value of this ability (rounding up) from the Move characteristic of the target fighter (to a minimum of 1) until the end of the battle round.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Relentless Zeal",
+      "type": "[Double]",
+      "body": "Add 3 to the Move characteristic of the next move action made by this fighter in this activation.",
+      "icons": [
+        "table_2_icon_3.png"
+      ]
+    },
+    {
+      "name": "Duty Unto Death",
+      "type": "[Triple]",
+      "body": "A fighter can only use this ability if they have 5 or more damage points allocated to them. This fighter makes a bonus move action. Then, they can make a bonus attack action.",
+      "icons": [
+        "table_2_icon_4.png",
+        "table_2_icon_5.png"
+      ]
+    },
+    {
+      "name": "Slingshield Charge",
+      "type": "[Triple]",
+      "body": "Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points to that fighter equal to the value of this ability.",
+      "icons": [
+        "table_2_icon_6.png",
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Unleash Runic Fury",
+      "type": "[Quad]",
+      "body": "Until the end of this fighter's activation, add the value of this ability to the Attacks characteristic of melee attack actions made by this fighter.",
+      "icons": [
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Volcano's Call",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter on the battlefield floor within 12\" of this fighter and roll a number of dice equal to the value of this ability. For each roll of 4-5, allocate 1 damage point to that fighter. For each roll of 6, allocate 2 damage points to that fighter.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Runic Empowerment",
+      "type": "[Double]",
+      "body": "Pick a visible friendly fighter within 3\" of this fighter. Until the end of the battle round, add the value of this ability to the Strength characteristic of the next melee attack action made by that fighter.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Lodge Leader",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, add 1 to the Strength characteristic of melee attack actions made by visible friendly fighters while they are within 6\" of this fighter.",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png",
+        "table_3_icon_8.png"
+      ]
+    },
+    {
+      "name": "Honour Our Oaths",
+      "type": "[Triple]",
+      "body": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by visible friendly fighters while they are within 6\" of this fighter.",
+      "icons": [
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Icon of Grimnir",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, add half the value of this ability (rounding up) to the Toughness characteristic of friendly fighters while they are within 3\" of this fighter.",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Lodge-fire Blaze",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter within 3\" of this fighter and roll 6 dice. For each roll of 4+, allocate 1 damage point to that fighter. If that fighter has a Wounds characteristic of 25 or more, for each roll of 3+, allocate a number of damage points to that fighter equal to half the value of this ability (rounding up) instead.",
+      "icons": [
+        "table_3_icon_14.png",
+        "table_3_icon_15.png"
+      ]
+    },
+    {
+      "name": "Battle Fury",
+      "type": "[Quad]",
+      "body": "Until the end of the battle round, add the value of this ability to the Move characteristic of this fighter. In addition, this fighter makes a bonus move action. Then, they can make a bonus attack action.",
+      "icons": [
+        "table_3_icon_16.png",
+        "table_3_icon_17.png",
+        "table_3_icon_18.png"
+      ]
+    },
+    {
+      "name": "The Chosen Kin",
+      "type": "[Double]",
+      "body": "A fighter can use this ability only if they are within 6\" of a visible friendly Fjul-Grimnir. Until the end of this fighter's activation, add 2 to the Attacks characteristic of attack actions made by this fighter that have the Axe runemark (Axe).",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png"
+      ]
+    }
+  ]
+}

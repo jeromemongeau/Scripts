@@ -1,0 +1,2717 @@
+{
+  "campaignSticker": {
+    "42-temple": "Temple"
+  },
+  "challenges": {
+    "fh": {
+      "1482": {
+        "": "Armor Testing",
+        "text": "Whenever any character suffers%game.damage% from an attack that is not reduced by%game.action.shield%,%game.action.push:2% is added to the attack."
+      },
+      "1483": {
+        "": "Empathy",
+        "text": "Whenever any enemy suffers%game.damage%, all other enemies gain advantage on all their attacks for the round."
+      },
+      "1484": {
+        "": "Optimism",
+        "text": "Whenever you reveal a negative or %game.attackmodifier.null% attack modifier card from the monster attack modifier deck, treat it as a %game.attackmodifier.plus0% instead."
+      },
+      "1485": {
+        "": "Foul Luck",
+        "text": "Whenever you reveal a %game.attackmodifier.minus2% attack modifier card from the monster attack modifier deck, treat it as a %game.attackmodifier.double% instead."
+      },
+      "1486": {
+        "": "Divine Intervention",
+        "text": "Add three %game.attackmodifier.bless% attack modifier cards to the monster attack modifier deck at the start of the scenario."
+      },
+      "1487": {
+        "": "Hypochondria",
+        "text": "Whenever any character gains a negative condition, they also gain%game.condition.wound%."
+      },
+      "1488": {
+        "": "Upwind",
+        "text": "All enemy ranged attacks have %game.action.range.valueSign:1%.<br>Add %game.action.move.valueSign:1% to all enemy move abilities."
+      },
+      "1489": {
+        "": "Sleep Trashing",
+        "text": "Whenever any character short or long rests, all adjacent allies suffer hazardous terrain damage."
+      },
+      "1490": {
+        "": "Greed is Good",
+        "text": "Enemies perform%game.action.loot:1% at the end of each of their turns. Whenever an enemy loots a loot token, it gains%game.condition.strengthen%. If this scenario has no loot deck, draw a new challenge and place this card on the bottom of the deck."
+      },
+      "1491": {
+        "": "Alternate Tactics",
+        "text": "During ordering of initiative each round, initiative is ordered from highest to lowest."
+      },
+      "1492": {
+        "": "Barbed",
+        "text": "All undamaged enemies have%game.action.retaliate:2%."
+      },
+      "1493": {
+        "": "Hardy Stock",
+        "text": "All enemies add L/2 (rounded up) to their maximum hit point value."
+      },
+      "1494": {
+        "": "Keep Watch",
+        "text": "Whenever you perform an attack targeting an enemy that has not yet acted this round, gain disadvantage on the attack. Whenever you perform an attack targeting an enemy that has already acted this round, gain advantage on the attack."
+      },
+      "1495": {
+        "": "Toxic Termination",
+        "text": "The first time any enemies dies each round, each character adjacent to it gains%game.condition.poison%."
+      },
+      "1496": {
+        "": "Feast or Famine",
+        "text": "Remove all %game.attackmodifier.plus0% attack modifier cards from the monster attack modifier deck at the start of the scenario.<br>All enemies are immune to%game.condition.curse%."
+      },
+      "1497": {
+        "": "Combustible",
+        "text": "Whenever any enemy dies, one character closest to it suffers%game.damage:1% (or%game.damage:2% for scenario levels 4-7)."
+      },
+      "1498": {
+        "": "Beguiling Force",
+        "text": "All enemy ranged attacks have%game.action.push:1%."
+      },
+      "1499": {
+        "": "Glittering Distraction",
+        "text": "Whenever there are three or more revealed loot tokens on the map at the end of any round, all characters gain%game.condition.impair%. If this scenario has no loot deck, draw a new challenge and place this card on the bottom of the deck."
+      },
+      "1500": {
+        "": "Increasing Aggression",
+        "text": "Whenever a %game.attackmodifier.minus1% or %game.attackmodifier.minus2% attack modifier card is drawn from the monster attack modifier deck, after the attack, remove the card from the deck for the remainder of the scenario."
+      },
+      "1501": {
+        "": "Heightened Reflexes",
+        "text": "Decrease all enemy initiative values by 10."
+      },
+      "1502": {
+        "": "Frozen Numb",
+        "text": "Characters cannot use%game.itemSlot:small%."
+      },
+      "1503": {
+        "": "Imitation",
+        "hint": "For implementation reasons, the character is chosen randomly!",
+        "text": "Add five random attack modifier cards to the monster attack modifier deck from among the perk attack modifier cards of any unlocked Frosthaven characters (player's choice) not participating in the scenario."
+      },
+      "1504": {
+        "": "Fool's Gold",
+        "text": "Whenever any character loots one or more loot tokens, they gain%game.condition.curse%. If this scenario has no loot deck, draw a new challenge and place this card on the bottom of the deck."
+      },
+      "1505": {
+        "": "Hungover",
+        "text": "Increase all character initiative values by 10."
+      },
+      "1506": {
+        "": "Tight Formation",
+        "text": "Whenever any character performs an attack while not adjacent to an ally, add %game.action.attack.valueSign:-1% to the attack."
+      },
+      "1507": {
+        "": "Shoddy Craftsmanship",
+        "text": "Whenever an item would be spent, it is lost instead."
+      },
+      "1508": {
+        "": "Staggered Formation",
+        "text": "At the end of each character's turn, all adjacent characters suffer%game.damage:1%."
+      },
+      "1509": {
+        "": "Budget Rations",
+        "text": "Whenever any character rests, they gain%game.condition.curse%."
+      },
+      "1510": {
+        "": "United Advance",
+        "text": "Whenever any character ends their turn more than two hexes away from any other character (three hexes away for three characters, or four hexes for four characters), the character ending their turn gains%game.condition.muddle%."
+      },
+      "1511": {
+        "": "Dense Fog",
+        "text": "All characters' move abilities of value 4 or greater are reduced by 1."
+      },
+      "1512": {
+        "": "Spiked Armor",
+        "text": "All characters gain%game.action.retaliate:X%,%game.action.range:3%, where X is their%game.action.shield% value. Add %game.action.attack.valueSign:-1% to all character attacks."
+      },
+      "1513": {
+        "": "Fight Fair",
+        "text": "Whenever any character kills an enemy, that character gains all negative conditions the enemy had when it died."
+      },
+      "1514": {
+        "": "Phalanx",
+        "text": "Each enemy gains%game.action.shield:1% while it is adjacent to one or more of its allies."
+      },
+      "1515": {
+        "": "Dominating Presence",
+        "text": "While any elite enemy is present on the map, all normal enemies of the same type gain%game.action.shield:1%."
+      },
+      "1516": {
+        "": "Arcane Tactics",
+        "text": "Whenever one or more elements move from waning to inert at the end of a round, one character suffers hazardous terrain damage."
+      },
+      "1517": {
+        "": "Warm Up",
+        "text": "While any character's hit point value is equal to or greater than half their maximum hit point value (rounded down), that character gains disadvantage on all their attacks."
+      },
+      "1518": {
+        "": "Bloodlink",
+        "text": "The first time any enemy suffers%game.damage% each round, one other damaged enemy performs%game.action.heal:X%, self, where X is the damage suffered."
+      },
+      "1519": {
+        "": "Caltrops",
+        "text": "Characters and their allies treat all hexes with loot tokens as hazardous terrain. This does not affect enemies."
+      },
+      "1520": {
+        "": "Shared Pain",
+        "text": "Each time any enemy causes a character to suffer%game.damage%, another character suffers%game.damage:1%."
+      },
+      "1521": {
+        "": "Swarming Tactics",
+        "text": "All enemies add%game.action.jump% to all their move abilities."
+      },
+      "1522": {
+        "": "Offensive Spread",
+        "hint": "Only applied for monsters!",
+        "text": "All figures add %game.action.attack.valueSign:-1% and %game.action.target.valueSign:1% to all of their single-target attack abilities."
+      },
+      "1523": {
+        "": "Pack Hunting",
+        "text": "At the start of the third round, spawn one normal Hound in any starting hex for each character in the party. If the scenario has Hounds in the first room or six types of monsters not counting the Hounds, draw a new challenge and place this card on the bottom of the deck."
+      },
+      "1524": {
+        "": "Healthy Vigor",
+        "text": "Each enemy gains%game.action.shield:1% while it has no negative condition. Whenever any enemy loses on or more negative conditions at the end of its turn, it suffers%game.damage:1%."
+      },
+      "1525": {
+        "": "Spiteful Retribution",
+        "text": "Whenever any negative condition is removed from any enemy, it gains%game.condition.strengthen%."
+      },
+      "1526": {
+        "": "Hunker Down",
+        "text": "During ordering of initiative each round, if there are fewer monsters than characters on the map, all monsters gain%game.condition.ward.%."
+      }
+    }
+  },
+  "character": {
+    "fh": {
+      "astral": {
+        "": "Infuser",
+        "imbue-with-life": {
+          "": "Imbue with Life",
+          "hint": "Whenever you do not have %game.condition.disarm%, gain %game.condition.disarm% while %data.summon.animated-claymore% is summoned."
+        },
+        "veil-of-protection": {
+          "": "Veil of Protection",
+          "hint": "Your current and maximum hitpoint values are increased by 3."
+        }
+      },
+      "coral": {
+        "": "Crashing Tide",
+        "perk9": {
+          "": "Perk 9",
+          "hint": "%data.custom.fh.coral.3%"
+        }
+      },
+      "drill": {
+        "": "Metal Mosaic",
+        "high": "High",
+        "low": "Low",
+        "over": "Over",
+        "regular": "Regular"
+      },
+      "fist": {
+        "": "Frozen Fist",
+        "gift-of-the-mountain": {
+          "": "Gift of the Mountain",
+          "hint": "At end of each of your turns, perform: %game.action.heal:2%, self"
+        },
+        "one-with-the-mountain": {
+          "": "One with the Mountain",
+          "hint": "Whenever you do not have %game.condition.regenerate%, gain %game.condition.regenerate%."
+        }
+      },
+      "kelp": {
+        "": "Deepwraith",
+        "tokens": {
+          "trophy": "Trophy Token"
+        },
+        "trophy_tokens": {
+          "": "Perk 11",
+          "hint": "%data.custom.fh.kelp.4%"
+        }
+      },
+      "meteor": "Pyroclast",
+      "prism": {
+        "": "HIVE",
+        "autoapply_mode": {
+          "": "Autoapply Mode",
+          "hint": "When activating %data.characterToken.prism.mode%, automatically apply damage and conditions."
+        },
+        "code_geminate": {
+          "": "Code Geminate",
+          "hint": "Allowing multiple summons to have %data.characterToken.prism.mode% Mode activated."
+        },
+        "long_rest": {
+          "": "Perk 8",
+          "hint": "%data.custom.fh.prism.8%"
+        },
+        "prism_mode": {
+          "": "%data.characterToken.prism.mode% Mode Token",
+          "hint": "%data.characterToken.prism.mode% Mode is activated for summon, summon does not act on turn."
+        },
+        "repair_mode": {
+          "": "Reconstructive Aid",
+          "hint": "%data.characterToken.prism.mode% Repair Drone Mode: At the start of each of your turns, perform: %game.action.heal:2%, self"
+        },
+        "spider_mode": {
+          "": "Swarming Bulwark",
+          "hint": "%data.characterToken.prism.mode% Shield Spider Mode: At the start of each of your turns, perform: %game.condition.ward% 2, self"
+        },
+        "tokens": {
+          "mode": "Mode Token"
+        }
+      },
+      "shackles": {
+        "": "Pain Conduit",
+        "delayed_malady": {
+          "": "Delayed Malady",
+          "hint": "Negative conditions do not apply/expire for 4 rounds (Automatic %game.card.experience%)"
+        }
+      },
+      "shards": {
+        "": "Shattersong",
+        "extra_resonance_tokens": {
+          "": "Perk 10",
+          "hint": "%data.custom.fh.shards.5%"
+        },
+        "resonance_tokens": {
+          "": "%data.characterToken.shards.resonance% Resonance Tokens",
+          "hint": "At the end of each of your turns, you gain one %data.characterToken.shards.resonance%"
+        },
+        "tokens": {
+          "resonance": "Resonance Token"
+        }
+      },
+      "snowflake": {
+        "": "Snowdancer",
+        "muddle-monster": {
+          "": "Perk 9",
+          "hint": "%data.custom.fh.snowflake.4%"
+        }
+      },
+      "trap": "Trapper"
+    }
+  },
+  "custom": {
+    "fh": {
+      "astral": {
+        "1": "Move one waning element to strong",
+        "2": "%game.action.attack.valueSign:1% for each pair of active %game.action.custom.fh-infusion%",
+        "3": "Whenever you become exhausted, keep all your active bonuses in play, with your summons acting on initiative 99 each round",
+        "4": "Whenever you short rest, you may %game.element.consume.wild% to %game.card.recover% on spent %game.items.slots.onehand% or %game.items.slots.twohand% item",
+        "5": "Once each scenario, during ordering of initiative, after all ability cards have been revealed, %game.element.wild%",
+        "6": "Have five active %game.action.custom.fh-infusion% bonuses",
+        "7": "Kill at least four enemies, but never attack"
+      },
+      "coral": {
+        "1": "If you performed a %data.action.custom.fh-tides% action this round, %game.attackmodifier.plus2% instead",
+        "2": "and whenever you would gain %game.condition.impair%, prevent the condition",
+        "3": "Whenever you declare a long rest during card selection, gain %game.action.shield:1% for the round",
+        "4": "Gain advantage on all your attacks performed while occupying or targeting enemies occupying water hexes",
+        "5": "Never suffer damage from attacks, and be targeted by at least five attacks",
+        "6": "At the start of each of your rests, have more active %game.action.custom.fh-tides% than cards in your discard pile",
+        "abilities": {
+          "474": {
+            "1": "You may play three cards instead of two each round, using one card as initiative. At least one top and one bottom action must still be performed."
+          },
+          "475": {
+            "1": "Whenever an adjacent enemy dies, perform:",
+            "2": "If you are occupying water, perform:"
+          },
+          "476": {
+            "1": "Add %game.condition.poison% to all your attacks.",
+            "2": "Create one 1-hex water tile in an adjacent featureless hex.",
+            "3": "2 enemies occupying water"
+          },
+          "477": {
+            "1": "All adjacent enemies suffer %game.damage:1%, %game.card.experience:1%."
+          },
+          "478": {
+            "1": "After each of your attacks, if the target has 3 or fewer hit points, the target gains %game.condition.bane%.",
+            "2": "Ignore hazardous terrain during this movement."
+          },
+          "479": {
+            "1": "Add %game.action.target.valueSign:1% if you are occupying water.",
+            "2": "When you rest, you may keep one %data.action.custom.fh-tides% card in your active area."
+          },
+          "480": {
+            "1": "During all your move abilities, add %game.action.move.valueSign:1% and ignore difficult terrain."
+          },
+          "481": {
+            "1": "At the start of your rest, you may perform:",
+            "2": "where X is the number of active %data.action.custom.fh-tides%."
+          },
+          "482": {
+            "1": "where X is the number of active %data.action.custom.fh-tides%."
+          },
+          "483": {
+            "1": "You may create 1-hex water tiles in any number of featureless red hexes of the attack ability.",
+            "2": "Create one 1-hex water tile in an adjacent featureless hex."
+          },
+          "484": {
+            "1": "All attacks targeting you this round gain disadvantage, %game.card.experience:1%."
+          },
+          "485": {
+            "1": "Add %game.action.attack.valueSign:2% and gain %game.card.experience:1% if the target is occupying water.",
+            "2": "The first four hexes with water tiles you enter with this movement cost 0 movement points to enter."
+          },
+          "486": {
+            "1": "Create one 2-hex water tile such that at least one hex is adjacent to you and both hexes are featureless.",
+            "2": "Enemies in those hexes suffer %game.damage:1% and gain %game.condition.immobilize%.",
+            "3": "Designate one adjacent 1-hex water tile and perform:",
+            "4": "Regardless of your line-of-sight, relocate the designated water tile to an adjacent featureless hex."
+          },
+          "487": {
+            "1": "1 adjacent normal or elite enemy occupying water"
+          },
+          "488": {
+            "1": "One adjacent normal enemy suffers %game.damage% equal to its %game.action.shield% value.",
+            "2": "All enemies gain %game.action.shield:-1% this round while adjacent to you."
+          },
+          "489": {
+            "1": "Immediately after one of your move abilities each turn, all adjacent enemies suffer %game.damage:1%."
+          },
+          "490": {
+            "1": "Add %game.action.attack.valueSign:2% and %game.condition.wound% if the target is occupying water.",
+            "2": "Create one 2-hex water tile such that at least one hex is adjacent to you and both hexes are featureless."
+          },
+          "491": {
+            "1": "Add %game.action.pierce:2% and %game.condition.wound% to all your attacks.",
+            "2": "For each active %data.action.custom.fh-tides%, perform:"
+          },
+          "492": {
+            "1": "%game.card.recover% up to X of your discarded cards, where X is the number of your active %data.action.custom.fh-tides% at the start of this action.",
+            "2": "+2 %game.card.recover%, %game.card.experience:1%.",
+            "3": "If you are occupying water, perform:"
+          },
+          "493": {
+            "1": "This %game.action.shield% only applies to melee attacks."
+          },
+          "495": {
+            "1": "where X is the number of active %data.action.custom.fh-tides%.",
+            "2": "Add %game.action.attack.valueSign:1% to one of your attacks and %game.action.move.valueSign:1% to one of your move abilities each turn."
+          },
+          "496": {
+            "1": "%game.action.teleport% to an unoccupied hex with a water tile within 5 hexes.",
+            "2": "%game.action.teleport% to any unoccupied and revealed hex with a water tile instead, %game.card.experience:1%."
+          },
+          "497": {
+            "1": "During your melee attack abilities, you may %game.element.consume.light% %game.element.consume.dark% to add %game.condition.disarm% to one attack and gain %game.card.experience:1%."
+          },
+          "498": {
+            "1": "2 normal enemies occupying water"
+          },
+          "499": {
+            "1": "You are immune to forced movement this round, %game.card.experience:1%.",
+            "2": "At the end of each of your turns, if you did not move during your turn, perform:"
+          },
+          "500": {
+            "1": "The effects of <i>Smashing Torrent</i> and <i>Tidal Blast's</i> %data.action.custom.fh-tides% abilities can be used more than once each turn this round.",
+            "2": "All enemies within %game.action.range:5% occupying water suffer %game.damage:2%."
+          },
+          "501": {
+            "1": "Add %game.action.attack.valueSign:2% to all your attacks targeting enemies adjacent to at least one of your allies."
+          },
+          "502": {
+            "1": "If the hex the target is occupying is featureless, you may create one 1-hex water tile in it."
+          },
+          "503": {
+            "1": "where X is the number of active %data.action.custom.fh-tides%.",
+            "2": "You do not have to discard %data.action.custom.fh-tides% cards when you rest.",
+            "3": "You cannot long rest."
+          },
+          "504": {
+            "1": "Play two cards from your lost pile for their %data.action.custom.fh-tides% actions and place character tokens on them. You may choose not to discard these cards when you rest. If they are removed from your active area, return them to your lost pile.",
+            "2": "If you have two or fewer active %data.action.custom.fh-tides%, perform:"
+          }
+        }
+      },
+      "drill": {
+        "1": "%game.action.custom.fh-pressure-up% or %game.action.custom.fh-pressure-down%",
+        "2": "The target and all enemies adjacent to it suffer %game.damage:1%",
+        "3": "Whenever you long rest, you may %game.action.custom.fh-pressure-up% or %game.action.custom.fh-pressure-down%",
+        "4": "Whenever you would gain %game.condition.poison%, you may suffer %game.damage:1% to prevent the condition",
+        "5": "Once each scenario, when you would become exhausted, instead gain %game.condition.stun% and %game.condition.invisible%, lose all your cards, %game.card.recover% four lost cards, and then discard the recovered cards",
+        "6": "Never attack",
+        "7": "For four consecutive rounds, move the pressure gauge up or down three levels from where is started the round (%game.action.custom.fh-pressure-low% to %game.action.custom.fh-pressure-over%, or vice versa)"
+      },
+      "fist": {
+        "1": "Create one 1-hex icy terrain tile in a featureless hex adjacent to the target",
+        "2": "and whenever you enter icy terrain with a move ability, you may ignore the effect to add %game.action.move.valueSign:1%",
+        "3": "Whenever you heal from a long rest, you may %game.elementHalf.consume:ice|earth% to add %game.action.heal.valueSign:2%",
+        "4": "Once each scenario, when you would suffer %game.damage%, you may negate the %game.damage%",
+        "5": "%game.card.recover% at least one card from your discard pile each round",
+        "6": "Enter at least ten different hexes with one move ability, then cause one enemy to suffer at least %game.damage:10% with one attack ability in the same turn",
+        "abilities": {
+          "360": {
+            "1": "At the end of each round, either before or after discarding all active round bonuses, you may %game.card.recover% one card you played this round from your discard pile by suffering %game.damage:2+(X/2)% (rounded down), where X is equal to the card's level.",
+            "2": "Whenever you do not have %game.condition.regenerate%, gain %game.condition.regenerate%."
+          },
+          "361": {
+            "1": "Create one 1-hex icy terrain tile in an adjacent featureless hex.",
+            "2": "all enemies occupying or adjacent to the hex",
+            "3": "Whenever you suffer %game.damage% from an attack this round, after the attack perform:"
+          },
+          "362": {
+            "1": "Create one 1-hex icy terrain tile in one featureless red hex of the attack ability."
+          },
+          "363": {
+            "1": "Whenever you suffer %game.damage% this round, suffer 1 less %game.damage%."
+          },
+          "364": {
+            "1": "Add %game.action.attack.valueSign:1% if the target is occupying icy terrain.",
+            "2": "Whenever you suffer %game.damage% this round, one adjacent enemy suffers %game.damage:1%."
+          },
+          "365": {
+            "1": "Add %game.action.heal.valueSign:1% to all heals targeting you this round."
+          },
+          "366": {
+            "1": "where X is the amount of %game.damage% suffered by the targets of the attack ability."
+          },
+          "368": {
+            "1": "The target suffers %game.damage:1%."
+          },
+          "369": {
+            "1": "All adjacent enemies suffer %game.damage:1%.",
+            "2": "Create one 1-hex icy terrain tile in a featureless hex within %game.action.range:3%."
+          },
+          "370": {
+            "1": "Remove any %game.condition.disarm% and %game.condition.muddle% you have.",
+            "2": "Whenever you would gain %game.condition.disarm% or %game.condition.muddle% this round, prevent the condition.",
+            "3": "One adjacent enemy suffers %game.damage:1%."
+          },
+          "372": {
+            "1": "Create one 1-hex icy terrain tile in an adjacent featureless hex, %game.card.experience:1%."
+          },
+          "374": {
+            "1": "Create two 1-hex icy terrain tiles in adjacent featureless hexes.",
+            "2": "Enemies in those hexes gain %game.condition.brittle%, %game.card.experience:1%."
+          },
+          "375": {
+            "1": "If the attack ability killed an enemy, perform:"
+          },
+          "377": {
+            "1": "You cannot use <i>One with the Mountain</i> to %game.card.recover% this card.",
+            "2": "%game.card.recover% up to one of your discarded cards.",
+            "3": "+1 %game.card.recover%"
+          },
+          "378": {
+            "1": "Add %game.action.attack.valueSign:1% and %game.action.push:2% if the target is occupying icy terrain."
+          },
+          "379": {
+            "1": "Whenever you suffer %game.damage% this round, suffer 1 less %game.damage%."
+          },
+          "380": {
+            "1": "Add %game.action.pierce:3% if the target is occupying icy terrain.",
+            "2": "All adjacent enemies suffer %game.damage:1%."
+          },
+          "381": {
+            "1": "At the end of each of your move abilities this round, perform:",
+            "2": "all enemies adjacent to at least one hex you entered during the move ability",
+            "3": "Perform these attacks regardless of your line-of-sight.",
+            "4": "At the end of each of your turns, perform:"
+          },
+          "384": {
+            "1": "If the attack ability targeted two enemies, perform:",
+            "2": "All enemies within %game.action.range:3% suffer %game.damage:1%.",
+            "3": "For each enemy that suffered %game.damage% with this action, perform:"
+          },
+          "385": {
+            "1": "Create three 1-hex obstacle tiles in empty hexes within %game.action.range:4%.",
+            "2": "all enemies adjacent to at least one created obstacle"
+          },
+          "386": {
+            "1": "Create three 1-hex icy terrain tiles in featureless red hexes of the attack ability, %game.card.experience:1%.",
+            "2": "One adjacent enemy suffers %game.damage:3%, %game.card.experience:1%."
+          }
+        }
+      },
+      "kelp": {
+        "1": "Gain 1 %game.characterToken.kelp.trophy%",
+        "2": "Gain 1 %game.action.custom.fh-trophy%",
+        "3": "Whenever you long rest, you may %game.action.loot% one adjacent hex. If you gain any loot tokens, gain 1 %game.action.custom.fh-trophy%",
+        "4": "At the start of each scenario gain 2 %game.action.custom.fh-trophy%",
+        "5": "While you have %game.condition.invisible%, gain advantage on all your attacks",
+        "6": "Perform all your attacks with advantage",
+        "7": "Infuse %game.element.dark% each round",
+        "abilities": {
+          "445": {
+            "1": "During your turn, you may perform any number of the following abilities:"
+          },
+          "446": {
+            "1": "Gain 1 %data.action.custom.fh-trophy%."
+          },
+          "448": {
+            "1": "1 adjacent normal or elite enemy that has three or more negative conditions"
+          },
+          "450": {
+            "1": "Add %game.action.attack.valueSign:1% if the target is different from the target of the previous attack ability.",
+            "2": "Add %game.action.attack.valueSign:2% if the target is different from the targets of both previous attack abilities."
+          },
+          "452": {
+            "1": "After one of your move or teleport abilities each turn, give %game.condition.wound% or %game.condition.muddle% to one adjacent enemy."
+          },
+          "453": {
+            "1": "Gain 1 %data.action.custom.fh-trophy%."
+          },
+          "455": {
+            "1": "1 adjacent normal or elite enemy that has two or more negative conditions",
+            "2": "If you have %game.condition.invisible%, gain 1 %data.action.custom.fh-trophy%."
+          },
+          "456": {
+            "1": "If this attack kills an enemy, gain %game.condition.invisible% and %game.card.experience:1%.",
+            "2": "If this movement ends in a hex with a loot token, gain %game.condition.invisible%."
+          },
+          "457": {
+            "1": "All adjacent enemies suffer %game.damage:2%."
+          },
+          "458": {
+            "1": "If you killed an enemy with the attack ability, perform:",
+            "2": "1 normal enemy adjacent to the hex the killed enemy occupied",
+            "3": "1 adjacent damaged enemy that has 4 or fewer hit points"
+          },
+          "459": {
+            "1": "Add %game.action.range.valueSign:1% if you have %game.condition.invisible%."
+          },
+          "460": {
+            "1": "You and all allies add %game.action.pierce:3% to all your attacks this round targeting enemies within %game.action.range:2% (of yourself) that have any negative conditions."
+          },
+          "461": {
+            "1": "All enemies that have %game.condition.immobilize% suffer %game.damage:2%."
+          },
+          "463": {
+            "1": "Gain 1 %data.action.custom.fh-trophy% for each loot token looted.",
+            "2": "Spend any number of %data.action.custom.fh-trophy%. For each %data.action.custom.fh-trophy% spent, perform:"
+          },
+          "464": {
+            "1": "Add %game.action.attack.valueSign:2% and gain %game.card.experience:1% if you have %game.condition.invisible%.",
+            "2": "If you killed an enemy with the attack ability, gain 1 (additional) %data.action.custom.fh-trophy%.",
+            "3": "All adjacent enemies suffer %game.damage:1%."
+          },
+          "465": {
+            "1": "Add %game.condition.stun%, %game.condition.curse%, and %game.condition.curse% to your next bane ability.",
+            "2": "Gain advantage on and add %game.action.pierce:2% to all your attacks this round.",
+            "3": "If you have %game.condition.invisible%, perform:"
+          },
+          "467": {
+            "1": "1 adjacent enemy that has %game.condition.bane%",
+            "2": "Gain 1 %data.action.custom.fh-trophy%."
+          },
+          "468": {
+            "1": "1 adjacent damaged normal or elite enemy that has %game.condition.wound%"
+          },
+          "469": {
+            "1": "If you have %game.condition.invisible%, perform:"
+          },
+          "470": {
+            "1": "Add %game.action.attack.valueSign:1%, %game.condition.brittle%, and gain %game.card.experience:1% if the target has none of its allies in line-of-sight.",
+            "2": "Ignore the line-of-sight restriction.",
+            "3": "While you have %game.condition.invisible%, once during your turn, you may spend 1 %data.action.custom.fh-trophy% to add %game.action.attack.valueSign:1% and %game.condition.wound% to all your attacks for the turn."
+          },
+          "471": {
+            "1": "Gain 1 %data.action.custom.fh-trophy% for each enemy targeted with the attack ability."
+          },
+          "473": {
+            "1": "1 adjacent enemy that has %game.condition.immobilize% or %game.condition.stun%",
+            "2": "At the end of each round, if you gained at least 1 %data.action.custom.fh-trophy% this round, perform:"
+          }
+        }
+      },
+      "meteor": {
+        "1": "Create one 1-hex hazardous terrain tile in a featureless hex adjacent to the target",
+        "2": "Whenever you long rest, you may destroy one adjacent obstacle to gain %game.condition.ward%",
+        "3": "Whenever you short rest, you may %game.element.consume.fire% to perform %game.condition.wound%, %game.action.target:1% enemy occupying or adjacent to hazardous terrain",
+        "4": "You and all allies are unaffected by hazardous terrain you create",
+        "5": "Create or destroy at least one obstacle or hazardous terrain tile each round",
+        "6": "Move enemies through six different hexes of hazardous terrain you created in one turn",
+        "abilities": {
+          "215": {
+            "1": "Replace one 1-hex hazardous terrain tile in an unoccupied hex within %game.action.range:4% with one 1-hex obstacle tile. All enemies adjacent to that tile suffer %game.damage:2%.",
+            "2": "On your next three move abilities, add %game.action.move.valueSign:-1%."
+          },
+          "216": {
+            "1": "Double the %game.damage% inflicted by any hazardous terrain the target moved through, then, regardless of your line-of-sight, replace those hazardous terrain tiles with obstacle tiles of the same size, %game.card.experience:1%.",
+            "2": "On your next three attacks, add %game.action.attack.valueSign:-1%, then double the value of your following attack."
+          },
+          "217": {
+            "1": "Create hazardous terrain in each empty red hex of the attack ability, %game.card.experience:1%.",
+            "2": "Now and at the start of your next two turns, suffer %game.damage:1%."
+          },
+          "218": {
+            "1": "Create one 1-hex obstacle tile in an empty hex within %game.action.range:5%.",
+            "2": "Create 1-hex hazardous terrain tiles in all occupied featureless hexes adjacent to the obstacle. The figures in those hexes suffer %game.damage:4%."
+          },
+          "219": {
+            "1": "Create one 1-hex hazardous terrain tile in the featureless hex occupied by the target."
+          },
+          "220": {
+            "1": "Designate a featureless hex within %game.action.range:4%. Create 1-hex hazardous terrain tiles in that hex and all featureless hexes on a direct path to it. Figures occupying hexes with the created tiles suffer %game.damage:3%. Gain %game.card.experience:1% for each figure damaged.",
+            "2": "Create one 1-hex hazardous terrain tile in each featureless hex you leave during the movement."
+          },
+          "221": {
+            "1": "Add %game.action.attack.valueSign:2% and gain %game.card.experience:1% if the target is adjacent to at least 2 hexes with obstacles, objectives, or walls.",
+            "2": "All adjacent enemies suffer %game.damage:1%."
+          },
+          "222": {
+            "1": "Add %game.action.attack.valueSign:1%, %game.action.pierce:3%, and gain %game.card.experience:1% if the target is occupying hazardous terrain.",
+            "2": "All attacks targeting you add %game.action.attack.valueSign:1%.",
+            "3": "On your next 3 attacks, add %game.action.attack.valueSign:1%."
+          },
+          "224": {
+            "1": "Designate a hex containing an obstacle tile within %game.action.range:4%. Destroy the tile to perform:",
+            "2": "Perform the attacks as if you were occupying the designated hex.",
+            "3": "Replace one or two adjacent 1-hex hazardous terrain tiles in unoccupied hexes with 1-hex obstacle tiles. If you do, %game.element.earth% and %game.card.experience:1%."
+          },
+          "225": {
+            "1": "Destroy one adjacent hazardous terrain tile. If you do, on your next three attacks, add %game.condition.wound%, %game.condition.poison%, and %game.element.fire%."
+          },
+          "226": {
+            "1": "Destroy one adjacent obstacle tile. If you do, on the next two heals targeting you, add %game.action.heal.valueSign:3%."
+          },
+          "227": {
+            "1": "Move the character token on one of your persistent abilities forward one space."
+          },
+          "228": {
+            "1": "All enemies moved through gain %game.condition.muddle%."
+          },
+          "229": {
+            "1": "Add %game.action.attack.valueSign:1%, %game.action.push:2%, and gain %game.card.experience:1% if you are occupying hazardous terrain.",
+            "2": "If you are occupying hazardous terrain, perform:",
+            "3": "On your next attack targeting an enemy occupying hazardous terrain, double the value of the attack."
+          },
+          "230": {
+            "1": "Now and at the start of your next two turns, perform:",
+            "2": "1 enemy adjacent to hazardous terrain",
+            "3": "Move one adjacent 1-hex hazardous terrain tile up to two hexes. If it enters any hex occupied by a figure, that figure suffers hazardous terrain damage."
+          },
+          "231": {
+            "1": "Add %game.action.attack.valueSign:1% and gain %game.card.experience:1% if the target is occupying hazardous terrain.",
+            "2": "Now and at the start of your next two turns, suffer %game.damage:1%.",
+            "3": "Add %game.action.attack.valueSign:1% to your next attack this round targeting an enemy adjacent to an obstacle.",
+            "4": "%game.action.attack.valueSign:3% instead, %game.card.experience:1%"
+          },
+          "232": {
+            "1": "Create one 1-hex hazardous terrain tile in the featureless hex occupied by the target."
+          },
+          "233": {
+            "1": "All adjacent enemies suffer %game.damage:2%.",
+            "2": "At the start of your next turn, suffer %game.damage:2%.",
+            "3": "Create one 1-hex obstacle in an adjacent empty hex."
+          },
+          "234": {
+            "1": "Create two 1-hex hazardous terrain tiles in featureless hexes within %game.action.range:3%.",
+            "2": "All allies and enemies occupying or adjacent to any of those hexes suffer %game.damage:1%."
+          },
+          "235": {
+            "1": "Create one 1-hex hazardous terrain tile in an adjacent empty hex."
+          },
+          "236": {
+            "1": "When the next enemy would suffer %game.damage% from entering a hazardous terrain hex, negate the %game.damage%.",
+            "2": "Ignore hazardous terrain during this movement.",
+            "3": "where X is the number of different hazardous terrain hexes you entered during the move ability."
+          },
+          "237": {
+            "1": "On the next four sources of %game.damage% you suffer from attacks targeting you, gain %game.action.shield:1%.",
+            "2": "When your token moves off the last use slot, the attacking enemy suffers %game.damage:5%, and you create one 1-hex obstacle in an adjacent empty hex.",
+            "3": "Suffer %game.damage:2% or destroy an adjacent obstacle.",
+            "4": "Negate the next %game.damage% you suffer this round."
+          },
+          "238": {
+            "1": "You may push the target into hexes with 1-hex obstacle tiles. In each case, regardless of your line-of-sight, replace the obstacle tile with one 1-hex hazardous terrain tile, and the target suffers hazardous terrain damage.",
+            "2": "Create one 1-hex hazardous terrain tile in an adjacent empty hex."
+          },
+          "239": {
+            "1": "Designate a hex containing a hazardous terrain tile within %game.action.range:4%. Destroy the tile to perform:",
+            "2": "all enemies occupying or adjacent to the designated hex",
+            "3": "All enemies in the same room as you suffer %game.damage% equal to the number of hazardous tiles in the room, up to a maximum of %game.damage:5% per enemy."
+          },
+          "240": {
+            "1": "Designate a hex containing a hazardous terrain tile within %game.action.range:3%. Destroy one adjacent (to you) obstacle tile to create two 1-hex hazardous terrain tiles in featureless hexes adjacent to the designated hex. Each enemy occupying the designated hex or the hexes with the created tiles suffers %game.damage:5%.",
+            "2": "Destroy one adjacent hazardous terrain tile to cause the target of your next attack this round to suffer hazardous terrain damage after the attack."
+          },
+          "242": {
+            "1": "Whenever you would suffer %game.damage%, you may destroy an adjacent obstacle to negate the %game.damage%.",
+            "2": "where X is the number of adjacent hexes with obstacles or objectives."
+          },
+          "243": {
+            "1": "Create three 1-hex hazardous terrain tiles in featureless hexes and three 1-hex obstacle tiles in empty hexes in the same room as you. All enemies in this room suffer %game.damage:4%.",
+            "2": "+2 hazardous terrain tiles",
+            "3": "+2 obstacle tiles",
+            "4": "Control all enemies in the same room as you:",
+            "5": "with you controlling the abilities."
+          }
+        }
+      },
+      "prism": {
+        "1": "At the end of turn perform:",
+        "10": "Whenever you would gain %game.condition.wound%, prevent the condition",
+        "11": "%game.action.custom.fh-mode% each round",
+        "12": "%game.action.custom.fh-mode% into four different summons in one round",
+        "2": "Focus on the enemy farthest from HIVE.",
+        "3": "All adjacent allies gain %game.action.shield:1%.",
+        "4": "When attacked reduce %game.damage% by 1 for each negative condition the attacker has.",
+        "5": "Give %game.condition.wound% to all adjacent figures and self at the end of turn.",
+        "6": "After this attack ability, grant one of your summons %game.action.move:2% card",
+        "7": "After this attack ability, %game.action.custom.fh-mode%",
+        "8": "Whenever you long rest, you may do so on any initiative value, choosing your initiative after all ability cards have been revealed, and you decide how your summons perform their abilities for the round",
+        "9": "At the end of each of your short rests, you may %game.action.custom.fh-mode%"
+      },
+      "shackles": {
+        "1": "When attacking, ignore %game.action.retaliate%",
+        "2": "all enemies within 2 hexes",
+        "3": "Add %game.action.attack.valueSign:1% for each negative condition you have",
+        "4": "Each round in which you long rest, you may ignore all negative conditions you have.<br>If you do, they cannot be removed that round",
+        "5": "Whenever you become exhausted, first perform %game.condition.curse%, %game.action.target% all, %game.action.range:3%",
+        "6": "Increase your maximum hit point value by 5",
+        "7": "Cause other figures to suffer a total of at least %game.damage:40% in one round",
+        "8": "Start a turn with %game.condition.wound%,%game.condition.brittle%,%game.condition.bane%,%game.condition.poison%,%game.condition.immobilize%,%game.condition.disarm%,%game.condition.stun% and %game.condition.muddle%"
+      },
+      "shards": {
+        "1": "Reveal the top card of the target's monster ability deck",
+        "2": "Gain 1 %game.characterToken.shards.resonance%",
+        "3": "Gain 1 %game.action.custom.fh-resonance%",
+        "4": "Whenever you short rest, you may %game.element.consume.air% to perform %game.condition.strengthen%, %game.action.range:3% and %game.element.consume.light% to perform %game.condition.bless%, %game.action.range:3%",
+        "5": "At the start of each scenario you may gain %game.condition.brittle% to gain 2 %game.action.custom.fh-resonance%",
+        "6": "Whenever a new room is revealed, you may reveal the top card of both the monster attack modifier deck and all allies' attack modifier decks",
+        "7": "Always have 0 %game.action.custom.fh-resonance% directly before you gain %game.action.custom.fh-resonance% at the end of each of your turns",
+        "8": "Spend 5 %game.action.custom.fh-resonance% on each of five different Wave abilities"
+      },
+      "snowflake": {
+        "1": "If this action forces the target to move, it suffers %game.damage:1%",
+        "2": "Whenever you long rest, you may %game.elementHalf:ice|air%",
+        "3": "Whenever you short rest, you may %game.element.consume.ice% to perform %game.condition.regenerate%, %game.action.range:3% and %game.element.consume.air% to perform %game.condition.ward%, %game.action.range:3%",
+        "4": "At the start of each scenario, all enemies gain %game.condition.muddle%. Whenever a new room is revealed, all enemies in the newly revealed room gain %game.condition.muddle%",
+        "5": "Cause at least one ally or enemy to move each round",
+        "6": "Ensure the first ally to suffer %game.damage% each round, directly before suffering the %game.damage%, has at least one condition you applied"
+      },
+      "trap": {
+        "1": "Create one %game.damage:2% trap in an adjacent empty hex at end of turn.",
+        "10": "Move enemies through seven or more traps with one ability",
+        "2": "Create one %game.action.heal:2% trap in an empty hex adjacent to the target",
+        "3": "Create one %game.damage:1% trap in an empty hex adjacent to the target",
+        "4": "Add %game.damage:2% or %game.action.heal:2% to a trap within %game.action.range:2% of you",
+        "5": "Add %game.action.push:2% or %game.action.pull:2%",
+        "6": "Whenever you long rest, you may create one %game.damage:1% trap in an adjacent empty hex",
+        "7": "Whenever you enter a hex with a trap, you may choose to not spring the trap",
+        "8": "At the start of each scenario, you may create one %game.damage:2% trap in an adjacent empty hex",
+        "9": "Have one %game.action.heal% trap on the map with a value of at least 20",
+        "abilities": {
+          "273": {
+            "1": "Create two %game.damage:1% traps in empty hexes within %game.action.range:2% %game.enhancement.square%."
+          },
+          "274": {
+            "1": "Perform:",
+            "2": "at end of turn"
+          },
+          "275": {
+            "1": "Create one %game.damage:4% %game.enhancement.square% trap in an empty hex within %game.action.range:2%."
+          },
+          "276": {
+            "1": "Create one %game.damage:3% %game.enhancement.square%, %game.condition.immobilize% trap in an empty hex within %game.action.range:2%.",
+            "2": "Relocate up to two traps within %game.action.range:2% to empty hexes within %game.action.range:4%."
+          },
+          "277": {
+            "1": "Create three %game.damage:2%, %game.condition.stun% traps in empty hexes within %game.action.range:2%.",
+            "2": "Create one %game.condition.strengthen% trap in an adjacent empty hex."
+          },
+          "278": {
+            "1": "You may choose to not collect any number of loot tokens with this ability. For each empty hex with a loot token you did not collect, create one %game.damage:2% trap in that hex.",
+            "2": "Create one %game.action.heal:2% trap in an adjacent empty hex."
+          },
+          "279": {
+            "1": "Create one %game.action.heal:4% %game.enhancement.square% trap in an adjacent empty hex.",
+            "2": "Control all enemies targeted by the muddle ability:"
+          },
+          "280": {
+            "1": "Designate the hex you are occupying and perform:",
+            "2": "If the designated hex is empty, create one %game.damage:2% trap in that hex, regardless of line-of-sight."
+          },
+          "281": {
+            "1": "Increase the %game.damage% or %game.action.heal% value of up to two traps you move through by 1."
+          },
+          "282": {
+            "1": "Destroy one adjacent trap to perform:",
+            "2": "where X is the %game.damage% value of the destroyed trap. Also add all conditions of the destroyed trap to the attack.",
+            "3": "Destroy one adjacent trap.",
+            "4": "Add the effects of the destroyed trap to an adjacent trap."
+          },
+          "283": {
+            "1": "Whenever you or an ally springs a trap during a move ability, add %game.action.move.valueSign:2% and %game.action.jump% to that move ability.",
+            "2": "Place a character token on an enemy with %game.action.fly% within %game.action.range:3%. That enemy no longer has %game.action.fly%. When that enemy dies, discard this card."
+          },
+          "284": {
+            "1": "Replace one adjacent trap with a %game.damage:5% %game.enhancement.square%, %game.condition.wound% trap.",
+            "2": "Create one %game.condition.bless% trap in an adjacent empty hex."
+          },
+          "285": {
+            "1": "If the target is adjacent to a trap, spring the trap, applying its effects to the target.",
+            "2": "On the next instance of an enemy ending its movement in a hex adjacent to any trap, regardless of your line-of-sight, spring one trap adjacent to that enemy and apply its effects to that enemy."
+          },
+          "286": {
+            "1": "For each trap the target springs due to this attack, add %game.action.push.valueSign:2%.",
+            "2": "Create one %game.condition.wound% trap in an adjacent empty hex."
+          },
+          "287": {
+            "1": "Create one %game.damage:5% %game.enhancement.square% trap in an empty hex within %game.action.range:3%.",
+            "2": "Destroy all adjacent traps to create a trap in an empty hex within %game.action.range:2% that has the effects of all the destroyed traps added together. The new trap cannot apply the same condition more than once."
+          },
+          "288": {
+            "1": "Create one %game.action.heal:3% %game.enhancement.square%, %game.condition.strengthen%, %game.condition.bless% trap in an adjacent empty hex.",
+            "2": "Increase the %game.damage% or %game.action.heal% value of the next trap you create this round by 3."
+          },
+          "289": {
+            "1": "Create two %game.damage:3% traps in empty hexes within %game.action.range:2% %game.enhancement.square%.",
+            "2": "Regardless of your line-of-sight, spring all traps and apply the effects of each individual trap to one figure within %game.action.range:2% of that trap."
+          },
+          "290": {
+            "1": "Create two %game.action.heal:3% traps in empty hexes within %game.action.range:2% %game.enhancement.square%.",
+            "2": "where X is the number of loot tokens gained with the loot ability."
+          },
+          "291": {
+            "1": "Designate a hex containing a trap within %game.action.range:3%. Spring the trap and apply its effects to one figure adjacent to the trap.",
+            "2": "This movement must end in or adjacent to the designated hex."
+          },
+          "292": {
+            "1": "Increase the %game.damage% or %game.action.heal% value of one trap you create each round by 2.",
+            "2": "Create one %game.condition.regenerate% trap in an adjacent empty hex."
+          },
+          "293": {
+            "1": "Replace one adjacent trap with one %game.damage:6% %game.enhancement.square%, %game.condition.stun% trap.",
+            "2": "Immediately after any trap with a %game.damage% value of 2 or more is sprung this round and its effects are applied, create a trap that has half the %game.damage% value (rounded down) and all conditions of the sprung trap in the empty hex nearest to the sprung trap."
+          },
+          "294": {
+            "1": "Create one %game.damage:1% trap in each empty hex adjacent to the target.",
+            "2": "Relocate up to two traps within %game.action.range:4% to empty hexes adjacent to one enemy within %game.action.range:2%."
+          },
+          "295": {
+            "1": "Create one %game.damage:2%, %game.condition.wound%, %game.condition.poison%, %game.condition.muddle%, %game.condition.curse% trap in an adjacent empty hex.",
+            "2": "All traps affect figures with %game.action.fly% and %game.action.jump% movements this round. If any figure with %game.action.fly% is currently occupying a hex with a trap, it springs the trap."
+          },
+          "296": {
+            "1": "Destroy one adjacent %game.damage% trap to perform:",
+            "2": "where X is the %game.damage% value of the destroyed trap. Also add all conditions of the destroyed trap to the attacks."
+          },
+          "297": {
+            "1": "Designate an empty hex within %game.action.range:4%. Create one %game.damage:2% trap in that hex and each empty hex on a direct path to it.",
+            "2": "Create one %game.condition.immobilize% trap in each empty hex you leave during the movement."
+          },
+          "298": {
+            "1": "Create two %game.action.heal:1% %game.enhancement.square%, %game.condition.regenerate%, %game.condition.ward% traps in adjacent empty hexes."
+          },
+          "299": {
+            "1": "Once each round, during one of your move abilities, place one %game.damage:3% trap in one empty hex you leave.",
+            "2": "Designate all traps within %game.action.range:3%.",
+            "3": "Regardless of your line-of-sight, relocate any number of designated traps to adjacent empty hexes."
+          },
+          "300": {
+            "1": "Destroy three traps within %game.action.range:3% to create one %game.damage:9% %game.enhancement.square%, %game.condition.wound%, %game.condition.poison%, %game.condition.stun% trap in an empty hex within %game.action.range:3%.",
+            "2": "During this movement, you may apply any effects of traps sprung to any figure adjacent to the sprung trap instead of yourself."
+          }
+        }
+      }
+    }
+  },
+  "favors": {
+    "fh": {
+      "capacity": {
+        "": "Capacity",
+        "automation": "Capacity of small items automatically increased for each favor. Unused item must be applied manually.",
+        "text": "Each character may bring one extra small item into this scenario, but they must have one unused small item at all times during this scenario."
+      },
+      "discovery": {
+        "": "Discovery",
+        "automation": "Must be applied manual in the Loot Deck Menu!",
+        "text": "The party chooses a material or herb resource not included in the loot deck for this scenario. Add one random loot card of that type to the loot deck for this scenario."
+      },
+      "knowledge": {
+        "": "Knowledge",
+        "automation": "Fully automated (applied in scenario summary)",
+        "reward": "Knowledge Favor",
+        "text": "Each character will gain 3 experience if they achieve their battle goal."
+      },
+      "potential": {
+        "": "Potential",
+        "automation": "No automation. Must be applied phyisically.",
+        "text": "Each character may add one ability card, from among those they have passed over when leveling up, to their pool for this scenario. If they do, they must remove a different card of equal or higher level from their pool for this scenario."
+      },
+      "strategy": {
+        "": "Strategy",
+        "automation": "Must be applied manual in the Monster Ability Deck Menu!",
+        "text": "The party chooses a monster ability deck and draws two cards at random, removing one from this scenario and shuffling the other back into the deck. This can only be done once per deck."
+      },
+      "wealth": {
+        "": "Wealth",
+        "automation": "Fully automated (applied in scenario summary)",
+        "level": "(incl. +{0} Wealth bonus)",
+        "reward": "Wealth Favor",
+        "text": "Each character will gain +1 gold per coin on their loot cards."
+      }
+    }
+  },
+  "items": {
+    "fh-1": {
+      "": "Spyglass",
+      "1": "During your attack ability, gain advantage on one attack."
+    },
+    "fh-10": {
+      "": "Crude Shield",
+      "1": "When an enemy would apply a negative condition to you, prevent the condition"
+    },
+    "fh-100": {
+      "": "Major Stamina Potion",
+      "1": "During your turn, %game.card.recover% one card from your discard pile."
+    },
+    "fh-101": {
+      "": "Major Power Potion",
+      "1": "During your turn, add %game.action.attack.valueSign:2% to all your attacks."
+    },
+    "fh-102": {
+      "": "Major Element Potion",
+      "1": "During your turn, %game.element.wild% %game.element.wild%"
+    },
+    "fh-103": {
+      "": "Major Cure Potion",
+      "1": "During your turn, remove all negative conditions you have. This item can be used while you have %game.condition.impair% or %game.condition.stun%."
+    },
+    "fh-104": {
+      "": "Swiftness Potion",
+      "1": "During your move ability, add %game.action.move.valueSign:3% and %game.action.jump%."
+    },
+    "fh-105": {
+      "": "Major Fireshield Potion",
+      "1": "During your turn, perform, %game.action.retaliate:2% %game.action.range:3%"
+    },
+    "fh-106": {
+      "": "Stonewall Potion",
+      "1": "During your turn, perform %game.condition.ward% %game.action.target:2% adjacent allies and self"
+    },
+    "fh-107": {
+      "": "Vigor Potion",
+      "1": "During your turn, perform %game.condition.strengthen% %game.action.target:2% adjacent allies and self"
+    },
+    "fh-108": {
+      "": "Holy Rain",
+      "1": "During your turn, perform %game.condition.bless% %game.action.target:2% adjacent allies and self"
+    },
+    "fh-109": {
+      "": "Major Renewing Potion",
+      "1": "During your turn, %game.card.recover% up to one of your lost 2-herb potions."
+    },
+    "fh-11": {
+      "": "Simple Charm",
+      "1": "At the start of the scenario remove one %game.attackmodifier.minus1% modifier card from your attack modifier deck."
+    },
+    "fh-110": {
+      "": "Precision Potion",
+      "1": "When you reveal a %game.attackmodifier.null% attack modifier card from your attack modifier deck, treat it as a %game.attackmodifier.plus2% instead."
+    },
+    "fh-111": {
+      "": "Major Frenzy Potion",
+      "1": "During your turn, perform:"
+    },
+    "fh-112": {
+      "": "Hammer Potion",
+      "1": "During your turn suffer %game.damage% 10."
+    },
+    "fh-113": {
+      "": "Expertise Potion",
+      "1": "At the start of your turn, discard one of your played cards to perform both the top and bottom actions of your other played card. At most one action can trigger a %game.card.lost% icon."
+    },
+    "fh-114": {
+      "": "Foresight Potion",
+      "1": "During your turn, reveal the top card of one monster ability deck. You may place the card on the bottom of the deck."
+    },
+    "fh-115": {
+      "": "Infusion Potion",
+      "1": "During your turn, ignore one elemental consumption symbol on an action you played and gain its effect."
+    },
+    "fh-116": {
+      "": "Plague Flask",
+      "1": "During your turn perform:"
+    },
+    "fh-117": {
+      "": "Inferno Flask",
+      "1": "During your turn perform:"
+    },
+    "fh-118": {
+      "": "Fulminant Flask",
+      "1": "During your turn, one enemy within %game.action.range:2% suffers %game.damage% 4."
+    },
+    "fh-119": {
+      "": "Deadly Mixture",
+      "1": "During your turn, perform:"
+    },
+    "fh-12": {
+      "": "Crude Chain Armor",
+      "1": "When you suffer %game.damage% from an attack, gain %game.action.shield:2% for the attack."
+    },
+    "fh-120": {
+      "": "Amulet of Life",
+      "1": "During your turn, perform:"
+    },
+    "fh-121": {
+      "": "Circlet of Elements",
+      "1": "During your turn, perform:"
+    },
+    "fh-122": {
+      "": "Warden's Robes",
+      "1": "When one of your summons suffers %game.damage% from an attack, that summons gains %game.action.shield:2% for the attack."
+    },
+    "fh-123": {
+      "": "Leather Armor",
+      "1": "When you are attacked, before drawing an attack modifier card, the attacker gains disadvantage on the attack."
+    },
+    "fh-124": {
+      "": "Winged Shoes",
+      "1": "During your turn, add %game.action.jump% to all your move abilities."
+    },
+    "fh-125": {
+      "": "Boots of Speed",
+      "1": "During ordering of initiative after all ability card have been revealed, increase or decrease your initiative by 10."
+    },
+    "fh-126": {
+      "": "Weighted Net",
+      "1": "During your ranged attack ability, add %game.condition.immobilize% one attack."
+    },
+    "fh-127": {
+      "": "Poison Dagger",
+      "1": "During your melee attack ability, add %game.condition.poison% one attack."
+    },
+    "fh-128": {
+      "": "Heater Shield",
+      "1": "When you suffer %game.damage% from an attack, gain %game.action.shield:1% for the attack."
+    },
+    "fh-129": {
+      "": "Eagle-Eye Goggles",
+      "1": "During your attack ability, gain advantage on all attacks."
+    },
+    "fh-13": {
+      "": "Dancing Slippers",
+      "1": "After you suffer %game.damage% from an attack, perform:"
+    },
+    "fh-130": {
+      "": "Iron Helmet",
+      "1": "When you are attacked, treat any %game.attackmodifier.double% attack modifier card the enemy draws as a %game.attackmodifier.plus0% instead."
+    },
+    "fh-131": {
+      "": "Chainmail",
+      "1": "On the next three sources of %game.damage% from attacks targeting you, you gain %game.action.shield:1% for the attacks."
+    },
+    "fh-132": {
+      "": "Cloak of Pockets",
+      "1": "At the start of the scenario, bring one additional %game.items.slots.small% items."
+    },
+    "fh-133": {
+      "": "Nimble Legguards",
+      "1": "When an adjacent ally would be targeted by an attack, you are targeted instead, regardless of range and line-of-sight."
+    },
+    "fh-134": {
+      "": "Comfortable Shoes",
+      "1": "When you use the basic bottom action of an ability card, perform %game.action.move:3% instead of %game.action.move:2%."
+    },
+    "fh-135": {
+      "": "Armorbane Bow",
+      "1": "During your attack, add %game.action.pierce:3% to all your ranged attacks."
+    },
+    "fh-136": {
+      "": "Battle Axe",
+      "1": "During your single-target melee attack ability, change the targeting of the ability to:"
+    },
+    "fh-137": {
+      "": "Tower Shield",
+      "1": "When you suffer %game.damage% from an attack, gain %game.action.shield:2% for the attack."
+    },
+    "fh-138": {
+      "": "Heavy Basinet",
+      "1": "When an enemy would give you %game.condition.disarm%, %game.condition.stun%, or %game.condition.muddle%, prevent the condition."
+    },
+    "fh-139": {
+      "": "Horned Helm",
+      "1": "After your move 4 or more hexes on your turn, add %game.action.attack.valueSign:1% to your next melee attack this turn."
+    },
+    "fh-14": {
+      "": "Heavy Sword",
+      "1": "During your melee attack ability, add %game.action.attack.valueSign:1% to one attack."
+    },
+    "fh-140": {
+      "": "Mantle of Summoning",
+      "1": "During your turn, grant one of your summons: %game.action.shield:2%."
+    },
+    "fh-141": {
+      "": "Studded Leather",
+      "1": "When you are attacked, before drawing an attack modifier card, the attacker gains disadvantage on the attack and you gain %game.action.shield:1% for the attack."
+    },
+    "fh-142": {
+      "": "Boots of Quickness",
+      "1": "During ordering of initiative after all ability card have been revealed, increase or decrease your initiative by 20."
+    },
+    "fh-143": {
+      "": "Endurance Footwraps",
+      "1": "After you move 4 or more hexes during your turn, after the move ability perform:"
+    },
+    "fh-144": {
+      "": "Staff of Eminence",
+      "1": "During your turn, %game.element.consume.wild% to add %game.action.attack.valueSign:1% to all your attacks."
+    },
+    "fh-145": {
+      "": "Versatile Dagger",
+      "1": "When you use the basic top action of an ability card, perform %game.action.attack:3% instead of %game.action.attack:2%."
+    },
+    "fh-146": {
+      "": "Hooked Chain",
+      "1": "During your attack, add %game.action.pull% to all your ranged attacks."
+    },
+    "fh-147": {
+      "": "Mask of Terror",
+      "1": "During your melee attack, add %game.action.push%."
+    },
+    "fh-148": {
+      "": "Circlet of Sanctity",
+      "1": "After the next three attacks targeting an ally within %game.action.range:2%, flip this card over.",
+      "2": "During your turn, perform:",
+      "4": "then flip this card over."
+    },
+    "fh-149": {
+      "": "Platemail",
+      "1": "On the next five sources of %game.damage% from attacks targeting you, you gain %game.action.shield:1% for the attacks."
+    },
+    "fh-15": {
+      "": "Reinforced Shield",
+      "1": "When an enemy would apply a negative condition to you, prevent the condition."
+    },
+    "fh-150": {
+      "": "Robes of the Oak",
+      "1": "During your turn, perform:"
+    },
+    "fh-151": {
+      "": "Serene Sandals",
+      "1": "When you use the basic bottom action of an ability card, perform %game.action.move:4% instead of %game.action.move:2%."
+    },
+    "fh-152": {
+      "": "Steel Sabatons",
+      "1": "At the end of your turn, if you have moved 1 or fewer hexes during your turn, gain %game.action.shield:1% for the round."
+    },
+    "fh-153": {
+      "": "Long Spear",
+      "1": "During your single-target melee attack ability, change the targeting of the ability to:"
+    },
+    "fh-154": {
+      "": "volatile Bomb",
+      "1": "During your single-target ranged attack ability, change the targeting of the ability to:"
+    },
+    "fh-155": {
+      "": "Wall Shield",
+      "1": "When you suffer %game.damage% from an attack, gain %game.action.shield:4% for the attack."
+    },
+    "fh-156": {
+      "": "Moon Earring",
+      "1": "When you short rest, %game.card.recover% up to three of your spent items."
+    },
+    "fh-157": {
+      "": "Steel Ring",
+      "1": "When you suffer %game.damage% from an attack, gain %game.action.shield:4% for the attack."
+    },
+    "fh-158": {
+      "": "Deep Earth Brooch",
+      "1": "During your turn, perform:"
+    },
+    "fh-159": {
+      "": "Glorious Bracelet",
+      "1": "After your attack ability during which one enemy suffered at least %game.damage% 6, perform:"
+    },
+    "fh-16": {
+      "": "Inspiring Helmet",
+      "1": "During your turn, grant all adjacent allies: %game.action.move:2%"
+    },
+    "fh-160": {
+      "": "Sun Earring",
+      "1": "When you short rest, %game.card.recover% up to three of your spent items, and perform:"
+    },
+    "fh-161": {
+      "": "Strategists Ring",
+      "1": "At the end of your turn, play one card from your hand and perform all persistent and mandatory abilities on either the top or bottom action of the card."
+    },
+    "fh-162": {
+      "": "Howling Ice Brooch",
+      "1": "During your turn, perform:"
+    },
+    "fh-163": {
+      "": "Stunning Bracelet",
+      "1": "During your turn, give %game.condition.stun% to half (rounded up) the enemies adjacent to you."
+    },
+    "fh-164": {
+      "": "Star Earring",
+      "1": "When you short rest, %game.card.recover% up to three of your spent items, choose which card to lose during the rest, and perform:"
+    },
+    "fh-165": {
+      "": "Ring of Haste",
+      "1": "At the end of you turn, play one card from your hand and perform the bottom action of the card."
+    },
+    "fh-166": {
+      "": "Blazing Sun Brooch",
+      "1": "During your turn, perform:"
+    },
+    "fh-167": {
+      "": "Attractive Bracelet",
+      "1": "At the start of the enemy's turn, before it determines its focus, perform:",
+      "2": "the enemy"
+    },
+    "fh-168": {
+      "": "Circlet of Eyes",
+      "1": "During your ranged attack ability, add %game.action.target.valueSign:1%."
+    },
+    "fh-169": {
+      "": "Fateful Charm",
+      "1": "During your turn, reveal the top card of your attack modifier deck. You may place the card on the bottom of the deck."
+    },
+    "fh-17": {
+      "": "Cured Leather Armor",
+      "1": "On the next two attacks targeting you, the attacker gains disadvantage."
+    },
+    "fh-170": {
+      "": "Eye of Truth",
+      "1": "During your turn, reveal the top card of each monster ability deck."
+    },
+    "fh-171": {
+      "": "Rejuvenating Charm",
+      "1": "Whenever you lose a card to negate %game.damage%, %game.card.recover% up to one card from your discard pile and gain %game.condition.regenerate%."
+    },
+    "fh-172": {
+      "": "Cap of Premonition",
+      "1": "During your turn, look at the top four cards of your attack modifier deck and put them back in any order."
+    },
+    "fh-173": {
+      "": "Multi Colored Cloak",
+      "1": "When attacked: %game.element.wild%."
+    },
+    "fh-174": {
+      "": "Magnetic Cape",
+      "1": "During your turn, perform: %game.action.teleport:20% This teleport must end in a hex adjacent to one of your allies."
+    },
+    "fh-175": {
+      "": "Mirrored Armor",
+      "1": "When you suffer %game.damage% from an attack, the attacker suffers and equal amount of %game.damage%."
+    },
+    "fh-176": {
+      "": "Blinking Cape",
+      "1": "During your turn, perform: %game.action.teleport:4% This teleport must end in a hex adjacent to one of your enemies."
+    },
+    "fh-177": {
+      "": "Boots of Transference",
+      "1": "When you spring a trap by entering its hex, you may apply its effects to a figure within %game.action.range:3% instead of yourself."
+    },
+    "fh-178": {
+      "": "Tranquil Shoes",
+      "1": "At the start of your turn in which your initiative is 60 or higher and you are not performing a long rest, perform %game.action.heal:1% self."
+    },
+    "fh-179": {
+      "": "Burst Boots",
+      "1": "During your move ability, add %game.action.move.valueSign:4%. After the move ability gain %game.condition.immobilize%."
+    },
+    "fh-18": {
+      "": "Rough Boots",
+      "1": "During your turn add %game.action.move.valueSign:1% to all your move abilities."
+    },
+    "fh-180": {
+      "": "Boots of Greed",
+      "1": "When you loot two or more tokens at once, perform: %game.condition.bless% self."
+    },
+    "fh-181": {
+      "": "Translocation Rod",
+      "1": "During your turn, designate two allies or any two normal or elite monsters. Each designated figure simultaneously %game.action.teleport% to the hex occupied by the other designated figure."
+    },
+    "fh-182": {
+      "": "Wing Clippers",
+      "1": "After your melee attack , place a character token on the target. The target loses %game.action.fly%."
+    },
+    "fh-183": {
+      "": "Decanter of Mists",
+      "1": "During your turn, all figures gain disadvantage on and add %game.action.range.valueSign:-1% to all ranged attacks this round. "
+    },
+    "fh-184": {
+      "": "Flashing Axe",
+      "1": "During your multi-target melee attack ability, add %game.action.target.valueSign:1%."
+    },
+    "fh-185": {
+      "": "Mirrored Knife",
+      "1": "During your melee attack ability, add all negative conditions you have except %game.condition.brittle%, %game.condition.bane% %game.condition.stun% one attack."
+    },
+    "fh-186": {
+      "": "Wild Growth Seeds",
+      "1": "During your turn, create one 1-hex obstacle in an adjacent empty hex."
+    },
+    "fh-187": {
+      "": "Dangerous Gear",
+      "1": "During your turn, create one %game.damage% 3 trap in an adjacent empty hex."
+    },
+    "fh-188": {
+      "": "Freezing Crystal",
+      "1": "During your turn, create one 1-hex hazardous terrain, icy terrain, or water tile in an adjacent featureless hex."
+    },
+    "fh-189": {
+      "": "Ring of the Night",
+      "1": "During your, perform"
+    },
+    "fh-19": {
+      "": "Ringing Hammer",
+      "1": "During your attack ability add %game.condition.muddle% all your attacks."
+    },
+    "fh-190": {
+      "": "White Card",
+      "1": "During your turn, place a character token on one normal or elite enemy within %game.action.range:3%. This enemy adds %game.action.attack.valueSign:-1% to all its attacks."
+    },
+    "fh-191": {
+      "": "Corrupted Scroll",
+      "1": "During your turn, perform:"
+    },
+    "fh-192": {
+      "": "Enticing Bell",
+      "1": "At the end of your turn, designate one enemy within %game.action.range:3%. You are its primary focus and it does not avoid negative hexes when determining movement this round. "
+    },
+    "fh-193": {
+      "": "Mind Thieving Helmet",
+      "1": "During your turn, control one enemy within %game.action.range:3%:"
+    },
+    "fh-194": {
+      "": "Temporal Amulet",
+      "1": "During ordering of initiative after all ability card have been revealed, increase or decrease a monster set's initiative by 30."
+    },
+    "fh-195": {
+      "": "Tri-Corner Hat",
+      "1": "During your turn add %game.action.range.valueSign:1% and %game.action.pierce:1% to one of your ranged attacks."
+    },
+    "fh-196": {
+      "": "Choker of Sacrifice",
+      "1": "During your turn, discard one loot card except Random Item to perform:"
+    },
+    "fh-197": {
+      "": "Aesther Diadem",
+      "1": "After ordering of initiative, exchange a card in your hand for one which you have played. Your initiative is unaffected."
+    },
+    "fh-198": {
+      "": "Hunter's Necklace",
+      "1": "During your turn, perform:"
+    },
+    "fh-199": {
+      "": "Opulent Shoes",
+      "1": "At the start of the scenario, consider yourself to be your summons in initiative order when determining monster focus for the remainder of the scenario."
+    },
+    "fh-2": {
+      "": "Crude Helmet",
+      "1": "When you are attacked, treat any %game.attackmodifier.double% attack modifier card the enemy draws as a %game.attackmodifier.plus1% instead."
+    },
+    "fh-20": {
+      "": "Well Strung Bow",
+      "1": "During your turn, add %game.action.range.valueSign:1% to all your ranged attacks."
+    },
+    "fh-200": {
+      "": "Eventide Scepter",
+      "1": "During your heal ability targeting an ally, %game.element.consume.light% to add %game.condition.regenerate% one heal and flip this card over.",
+      "2": "During your attack ability, %game.element.consume.dark% to add %game.condition.curse% to one attack and flip this card over."
+    },
+    "fh-201": {
+      "": "Wave Blade",
+      "1": "During your melee attack ability performed while occupying or adjacent to a hex with a water tile, add %game.action.push:1% and %game.condition.immobilize% to one attack."
+    },
+    "fh-202": {
+      "": "Giant Piranha Pig Spine",
+      "1": "During your melee attack ability, add %game.action.pierce:2% and %game.condition.wound% one attack."
+    },
+    "fh-203": {
+      "": "Scepter of Control",
+      "1": "After your ability control one target:"
+    },
+    "fh-204": {
+      "": "Severed Claw",
+      "1": "During your turn, one adjacent normal or elite enemy suffers %game.damage% equal to their %game.action.shield% value."
+    },
+    "fh-205": {
+      "": "Harpoon",
+      "1": "During your, perform:"
+    },
+    "fh-206": {
+      "": "Giant Sword",
+      "1": "During your melee attack ability, if you have not move this round, add %game.action.attack.valueSign:2% to one attack, and you may perform no move abilities this turn."
+    },
+    "fh-207": {
+      "": "Fishhook",
+      "1": "After your attack, if the target's current hit point is 3 or less, give the target %game.condition.bane%"
+    },
+    "fh-208": {
+      "": "Titan Nail",
+      "1": "During your attack ability add %game.action.pierce:3% to one attack targeting an enemy whose current hit point value is 4 or less."
+    },
+    "fh-209": {
+      "": "Sword of Mastery",
+      "1": "During your melee attack ability, give advantage on one attack. For each master you have completed also add one following to the attack: %game.action.attack.valueSign:1%, %game.condition.wound%, or %game.condition.poison%. "
+    },
+    "fh-21": {
+      "": "Chain Hood",
+      "1": "While you are adjacent to three or more enemies, gain %game.action.shield:1%."
+    },
+    "fh-210": {
+      "": "Tanjo",
+      "1": "During your turn, add %game.action.attack.valueSign:-3% to all your attacks performed by Lurkers targeting you this round. "
+    },
+    "fh-211": {
+      "": "Boom Barrel",
+      "1": "During your turn, designate one adjacent hex. At the end of your turn, all figures within %game.action.range:2% of the designated hex suffer %game.damage% 1."
+    },
+    "fh-212": {
+      "": "Elemental Stone",
+      "1": "After ordering of initiative, choose one element. This element cannot be infused or consume by any monster this round. "
+    },
+    "fh-213": {
+      "": "Key of Seasons",
+      "1": "During your attack ability %game.element.consume.ice% to add %game.condition.immobilize% one attack, then flip this card over at the end of your turn.",
+      "2": "During your attack ability, %game.element.consume.fire% to add %game.condition.wound% to one attack and flip this card over."
+    },
+    "fh-214": {
+      "": "Cup of Ventillion",
+      "1": "During your heal ability add one positive condition you have to one heal."
+    },
+    "fh-215": {
+      "": "Befuddling Mug",
+      "1": "During your, add %game.action.attack.valueSign:1% and %game.condition.muddle% to all your attacks. At the end of your turn, perform:"
+    },
+    "fh-216": {
+      "": "Tome of Elements",
+      "1": "During your turn,",
+      "3": "Elements do not move from strong to waning at the end of this round. "
+    },
+    "fh-217": {
+      "": "Tome of Time",
+      "1": "During ordering of initiative after all ability card have been revealed, shuffle all monster ability decks and draw a new card for each active monster set."
+    },
+    "fh-218": {
+      "": "Tome of Life",
+      "1": "During your turn, remove all conditions from all figures then grant all figures:"
+    },
+    "fh-219": {
+      "": "Tome of Conflict",
+      "1": "During your turn all figures gain %game.condition.strengthen%. Until any monster is killed, the first attack modifier card drawn for every attack is treated as rolling."
+    },
+    "fh-22": {
+      "": "Heavy Chain Armor",
+      "1": "When you suffer %game.damage% from an attack, gain %game.action.shield:3% for the attack."
+    },
+    "fh-220": {
+      "": "Belaras Quill",
+      "1": "During your turn, %game.card.recover% up to one Tome item."
+    },
+    "fh-221": {
+      "": "Ice Shiv",
+      "1": "During your melee attack ability, %game.element.consume.ice% to add %game.action.pierce:3% to one attack."
+    },
+    "fh-222": {
+      "": "Black Box",
+      "1": "During yor turn, discard two cards from your hand to perform:"
+    },
+    "fh-223": {
+      "": "Lightning Rod",
+      "1": "After ordering of initiative, all monsters consider you to be first in initiative order when determining focus this round. "
+    },
+    "fh-224": {
+      "": "Armor of Empathy",
+      "1": "After the next three attacks targeting you, flip this card over.",
+      "2": "During your turn, perform:",
+      "4": "then flip this card over."
+    },
+    "fh-225": {
+      "": "Algox Carving",
+      "1": "During your melee attack ability, %game.element.consume.earth% to add %game.action.attack.valueSign:1% to one attack and flip this card over.",
+      "2": "During your ranged attack ability, %game.element.consume.air% to add %game.action.push:2% to one attack and flip this card over."
+    },
+    "fh-226": {
+      "": "Unfettered Arm",
+      "1": "During your attack ability, double the numerical value of the next attack modifier card you draw. %game.attackmodifier.double% and %game.attackmodifier.null% modifier cards are unaffected."
+    },
+    "fh-227": {
+      "": "Data Drive",
+      "1": "When you short rest, place half (rounded down) of your discard pile on this item, lose of the remaining cards randomly as normal, then draw the cards on this item."
+    },
+    "fh-228": {
+      "": "Extendable Pole",
+      "1": "During your turn, open one unlocked door while within %game.action.range:2%."
+    },
+    "fh-229": {
+      "": "Exquisite Map",
+      "1": "During your turn grant one ally within %game.action.range:3%:"
+    },
+    "fh-23": {
+      "": "Sturdy Greaves",
+      "1": "At the start of your turn, add %game.action.move.valueSign:-2% to all your move abilities to gain %game.action.shield:1% this round. "
+    },
+    "fh-230": {
+      "": "Examination Glass",
+      "1": "After you draw one loot card, draw one additional card, keep one, and place the other on either the top or bottom of the loot deck."
+    },
+    "fh-231": {
+      "": "Skinning Knife",
+      "1": "When you gain a loot token, gain 3 %game.resource.hide% instead of drawing a loot card."
+    },
+    "fh-232": {
+      "": "Orchid Wand",
+      "1": "During your turn lose 1 morale to perform:"
+    },
+    "fh-233": {
+      "": "Dead Raven",
+      "1": "During an ally's ranged attack ability, add %game.condition.muddle% and %game.condition.curse% one attack."
+    },
+    "fh-234": {
+      "": "Ooze Vial",
+      "1": "During your turn, create one %game.condition.poison%, %game.condition.immobilize% in an empty hex within %game.action.range:2%."
+    },
+    "fh-235": {
+      "": "Small Rat",
+      "1": "During your turn, loot one loot token within %game.action.range:2%."
+    },
+    "fh-236": {
+      "": "Cracked Mirror",
+      "1": "During your turn, lose one card from your hand to %game.card.recover% one card from your lost pile of equal of lower level."
+    },
+    "fh-237": {
+      "": "Mesmerizing Seashell",
+      "1": "During your turn, choose one of six directions. You and all figures within %game.action.range:2% are forced to simultaneously move 2 hexes in the chosen direction."
+    },
+    "fh-238": {
+      "": "Cracked Idol",
+      "1": "When you would become exhausted from suffering %game.damage%, set your hit point value to 1 instead."
+    },
+    "fh-239": {
+      "": "Eye of the Storm",
+      "1": "During your turn, all allies and enemies within %game.action.range:2% suffer %game.damage% 1."
+    },
+    "fh-24": {
+      "": "Corrupted Blade",
+      "1": "During your melee attack ability, add %game.condition.wound%, %game.condition.poison%, and %game.condition.muddle% to one attack."
+    },
+    "fh-240": {
+      "": "Demons Gem",
+      "1": "When you fail a scenario, still earn all %game.checkmark% from your battle goal if it was completed."
+    },
+    "fh-241": {
+      "": "Shimmering Powder",
+      "1": "After you draw one loot card, draw one additional loot card."
+    },
+    "fh-242": {
+      "": "Lucky Dice",
+      "1": "During your attack ability, treat the next three attack modifier cards you draw as rolling"
+    },
+    "fh-243": {
+      "": "Cursed Rock",
+      "1": "This item cannot be sold and must be brought into and used every scenario.",
+      "2": "At the start of the scenario perform:"
+    },
+    "fh-244": {
+      "": "Ember Energy Source",
+      "1": "During your turn, increase the printed %game.action.attack%, %game.action.move%, %game.action.target%, or %game.action.range% numerical value on one of your abilities by 1."
+    },
+    "fh-245": {
+      "": "Ancient Coin"
+    },
+    "fh-246": {
+      "": "Key Card"
+    },
+    "fh-247": {
+      "": "Trainers Net",
+      "1": "During your turn, capture an adjacent enemy whose hit point value is 1 or 2."
+    },
+    "fh-248": {
+      "": "Wanderer's Club",
+      "1": "During your attack ability, move one character token on one of your persistent abilities backward one slot and add +X %game.action.attack% to one attack, where X is the number of active persistent abilities."
+    },
+    "fh-249": {
+      "": "Recalibration Trigger",
+      "1": "During our turn, perform one of the two following abilities: Lose one card from your hand to gain 3 %data.action.custom.fh-hourglass%.",
+      "2": "%game.card.recover% up to two of your discarded cards"
+    },
+    "fh-25": {
+      "": "Soothing Scepter",
+      "1": "During your turn, perform %game.condition.regenerate% %game.action.target:1% ally, %game.action.range:2%"
+    },
+    "fh-250": {
+      "": "Spear of Justice",
+      "1": "During your turn perform:",
+      "2": "All your banners are treated as additionally occupying the hex of the attack target of their bonuses and that hex is treated as occupied by an ally this round."
+    },
+    "fh-251": {
+      "": "Soul Urn",
+      "1": "Place one %data.action.custom.fh-shadow% in an adjacent hex. %game.element.dark%"
+    },
+    "fh-252": {
+      "": "Black Earth Codex",
+      "1": "On the next three deaths of any of your summons, %game.elementHalf:earth|dark% and perform:"
+    },
+    "fh-253": {
+      "": "Mask of Duality",
+      "1": "During your ranged attack ability while in %game.characterIconIdentityColored.geminate.1%, gain advantage for one attack, then flip this card over.",
+      "2": "When an enemy performs an attack targeting you while you are in %game.characterIconIdentityColored.geminate.0%, the attacker gains disadvantage, then flip this card over."
+    },
+    "fh-254": {
+      "": "Ancestral Blade",
+      "1": "During your turn, activate all your %data.action.custom.fh-infusion% as if you just performed a %data.action.custom.fh-infusion% action."
+    },
+    "fh-255": {
+      "": "Mountain's Heart",
+      "1": "During your turn, you may create either one 1-hex obstacle or hazardous terrain tile in an empty tile within %game.action.range:2%."
+    },
+    "fh-256": {
+      "": "Sonorous Shard",
+      "1": "Gain 3 %data.action.custom.fh-resonance%"
+    },
+    "fh-257": {
+      "": "Sly Camouflage",
+      "1": "When you create a trap, place a character token on it. Monsters do not treat the trap as negative. Remove the token when you %game.card.recover% this item."
+    },
+    "fh-258": {
+      "": "Skull of Agony",
+      "1": "When you suffer damage, if your hit point value is reduced to below half your maximum, perform:",
+      "2": "This heal is not affect by and cannot remove negative conditions."
+    },
+    "fh-259": {
+      "": "Storm Carving",
+      "1": "During an attack ability you grant an ally, add %game.action.push:2% to one of their attacks, then flip this card over.",
+      "2": "During your attack ability you, add %game.action.pull:2% to one attack, then flip this card over."
+    },
+    "fh-26": {
+      "": "Truesight Lenses",
+      "1": "During your attack ability, treat all negative and %game.attackmodifier.null% modifier cards as %game.attackmodifier.plus0% instead."
+    },
+    "fh-260": {
+      "": "Freezing Orb",
+      "1": "During your attack ability, add %game.condition.brittle% one attack and create one 1-hex icy terrain tile in the featureless hex occupied by the target."
+    },
+    "fh-261": {
+      "": "Energized Module",
+      "1": "Remove all damage and negative conditions from one of your summons, then %data.action.custom.fh-mode% to that summon."
+    },
+    "fh-262": {
+      "": "Exhaust Boots",
+      "1": "During your move ability, when you have %game.characterIconIdentityColored.drill.1% or %game.characterIconIdentityColored.drill.2%, add %game.action.move.valueSign:1%, then flip this card over at the end of your turn.",
+      "2": "During your turn when you have %game.characterIconIdentityColored.drill.3%, perform:",
+      "4": "then flip this card over at the end of your turn."
+    },
+    "fh-263": {
+      "": "Warlord's Skull",
+      "1": "Whenever you gain %game.condition.invisible% perform a teleport ability while you have %game.condition.invisible%, after the ability perform: %game.condition.muddle% %game.action.range:1%"
+    },
+    "fh-264": {
+      "": "Spiraled Medallion",
+      "1": "When you rest, you may keep up to three %data.action.custom.fh-tides% cards in your active area."
+    },
+    "fh-27": {
+      "": "Cloak of Warding",
+      "1": "Immediately after an enemy ends its move ability adjacent to you, perform %game.action.push:1% %game.action.target% the enemy"
+    },
+    "fh-28": {
+      "": "Sturdy Boots",
+      "1": "During your turn add %game.action.move.valueSign:1% to all your move abilities and ignore difficult terrain."
+    },
+    "fh-29": {
+      "": "Cleaving Axe",
+      "1": "After your melee attack, one enemy adjacent to the target suffers %game.damage% 2."
+    },
+    "fh-3": {
+      "": "Traveling Cloak",
+      "1": "At the start of the scenario increase your maximum hit point value by 1."
+    },
+    "fh-30": {
+      "": "Parrying Gauntlet",
+      "1": "Immediately after an enemy ends its move ability adjacent to you, perform %game.action.attack:3% %game.action.target% the enemy"
+    },
+    "fh-31": {
+      "": "Deathproof Charm",
+      "1": "When you suffer %game.damage% from any source, negate the %game.damage%."
+    },
+    "fh-32": {
+      "": "Shell Armor",
+      "1": "During your turn, perform %game.condition.ward% self"
+    },
+    "fh-33": {
+      "": "Volatile Boots",
+      "1": "Up to once each turn during your move ability, add %game.action.move.valueSign:1%, then flip this card over at the end of your turn.",
+      "2": "Up to once each turn during your move ability, suffer %game.damage:1%, then flip this card over at the end of your turn."
+    },
+    "fh-34": {
+      "": "Shrapnel Bomb",
+      "1": "After your ranged attack, all enemies adjacent to the target suffer %game.damage% 2."
+    },
+    "fh-35": {
+      "": "Kite Shield",
+      "1": "When you suffer %game.damage% from an attack, gain %game.action.shield:1% for the attack and prevent any negative conditions from the attack."
+    },
+    "fh-36": {
+      "": "Plumed Helmet",
+      "1": "When you are attacked by an attack with disadvantage, treat all %game.attackmodifier.plus0% and %game.attackmodifier.plus1% attack modifier cards as %game.attackmodifier.minus1%."
+    },
+    "fh-37": {
+      "": "Ghost Cloak",
+      "1": "During your turn, suffer %game.damage% 3 to perform:"
+    },
+    "fh-38": {
+      "": "Duelists Shoes",
+      "1": "During your turn, perform: %game.action.move:2% This movement must end adjacent to an enemy."
+    },
+    "fh-39": {
+      "": "Abyss Axe",
+      "1": "During your attack ability, add %game.action.attack.valueSign:3% and %game.action.pierce:1% to one attack targeting a Frozen Corpse, Ice Wraith, or Living Doom."
+    },
+    "fh-4": {
+      "": "Crude Hide Armor",
+      "1": "On the next two attacks targeting you, the attacker gains disadvantage."
+    },
+    "fh-40": {
+      "": "Heartstrike Bow",
+      "1": "During your turn, add %game.action.attack.valueSign:1% and %game.action.range.valueSign:2% to one of your ranged attacks."
+    },
+    "fh-41": {
+      "": "Intricate Charm",
+      "1": "At the start of the scenario remove one %game.attackmodifier.plus0% and one %game.attackmodifier.minus1% modifier card from your attack modifier deck."
+    },
+    "fh-42": {
+      "": "Ornate Armor",
+      "1": "On the next two sources of %game.damage% from attacks targeting you gain %game.action.shield:2% for the attacks."
+    },
+    "fh-43": {
+      "": "Kicking Boots",
+      "1": "During your melee attack ability, add %game.action.push:2% to one attack."
+    },
+    "fh-44": {
+      "": "Sword of Absolution",
+      "1": "When you would gain %game.condition.poison% or %game.condition.curse%, gain %game.condition.bless%."
+    },
+    "fh-45": {
+      "": "Master Scepter",
+      "1": "During your turn, perform:"
+    },
+    "fh-46": {
+      "": "Double-Lens Goggles",
+      "1": "During your attack ability, gain advantage on all attacks and treat all %game.attackmodifier.plus0% and %game.attackmodifier.minus1% modifier cards as %game.attackmodifier.plus1% instead."
+    },
+    "fh-47": {
+      "": "Robes of Doom",
+      "1": "On the next two sources of %game.damage% from attacks targeting you, suffer %game.damage% 3 to give the attacker %game.condition.brittle%."
+    },
+    "fh-48": {
+      "": "Living Shoes",
+      "1": "After an ally's heal ability targeting you, perform:"
+    },
+    "fh-49": {
+      "": "Cruel Dagger",
+      "1": "During your melee attack ability, add %game.action.attack.valueSign:1% and %game.condition.wound% one attack."
+    },
+    "fh-5": {
+      "": "Crude Boots",
+      "1": "During your move ability, add %game.action.move.valueSign:1%"
+    },
+    "fh-50": {
+      "": "Shield of Reciprocity",
+      "1": "When you suffer %game.damage% from an attack, gain %game.action.shield:1% for the attack and flip this card over.",
+      "2": "During your melee attack ability, add %game.action.pierce:1% to one attack and flip this card over."
+    },
+    "fh-51": {
+      "": "Spiked Collar",
+      "1": "During your turn perform %game.condition.wound% self"
+    },
+    "fh-52": {
+      "": "Laser Lens",
+      "1": "During your turn, %game.element.consume.fire% to cause up to two enemies within %game.action.range:4% to suffer %game.damage% 1."
+    },
+    "fh-53": {
+      "": "Hobnail Boots",
+      "1": "After you move 4 or more hexes during your turn, gain %game.action.retaliate:1% for the round."
+    },
+    "fh-54": {
+      "": "Restful Slippers",
+      "1": "During your short rest, instead of randomly losing one card from your discard pile, randomly draw three cards from your discard pile and choose one to lose."
+    },
+    "fh-55": {
+      "": "Biting Gauntlet",
+      "1": "When you are attacked by an adjacent enemy, gain %game.action.retaliate:2% for the attack."
+    },
+    "fh-56": {
+      "": "Scavenger's Magnet",
+      "1": "During your turn, %game.element.consume.earth% to loot one adjacent loot token."
+    },
+    "fh-57": {
+      "": "Shovel",
+      "1": "During your turn, destroy one adjacent obstacle, hazardous terrain, difficult terrain, icy terrain, or trap tile."
+    },
+    "fh-58": {
+      "": "Slippery Sword",
+      "1": "During your melee attack ability, add %game.action.attack.valueSign:2% to one attack. After the ability, gain %game.condition.disarm%."
+    },
+    "fh-59": {
+      "": "Charm of Expertise",
+      "1": "At the start of the scenario, for the scenario, gain one 1-mark perk from your character sheet which you have not yet gained."
+    },
+    "fh-6": {
+      "": "Flexible Slippers",
+      "1": "During your end-of-turn looting, loot an adjacent hex instead of the hex you occupy."
+    },
+    "fh-60": {
+      "": "Cloak of Many Pockets",
+      "1": "At the start of the scenario, bring up to two additional %game.items.slots.small% items."
+    },
+    "fh-61": {
+      "": "Spiked Shell",
+      "1": "Immediately after you are attacked by an adjacent enemy, that enemy suffers %game.damage% X, where is X is your %game.action.shield% value for the attack."
+    },
+    "fh-62": {
+      "": "Everlasting Boots",
+      "1": "During your move ability, add %game.action.move.valueSign:1% and gain %game.condition.regenerate%"
+    },
+    "fh-63": {
+      "": "Shadow Stompers",
+      "1": "During your move ability, %game.element.consume.dark% add %game.action.move.valueSign:2%"
+    },
+    "fh-64": {
+      "": "Detonator",
+      "1": "When one of your summons is killed, all enemies adjacent to it suffer %game.damage% 2 and gain %game.condition.wound%."
+    },
+    "fh-65": {
+      "": "Rust Powder",
+      "1": "During your turn, place a character token on one normal or elite enemy within %game.action.range:3%. That enemy gains %game.action.shield.valueSign:-1% for the scenario."
+    },
+    "fh-66": {
+      "": "Amulet of Eternal Life",
+      "1": "At the start of your rest, perform:"
+    },
+    "fh-67": {
+      "": "Converging Lenses",
+      "1": "When you are attacked, add %game.action.attack.valueSign:1% to attack to instead of drawing an attack modifier card and flip this card over.",
+      "2": "During your attack ability, add %game.action.attack.valueSign:1% to one attack instead of drawing an attack modifier card and flip this card over."
+    },
+    "fh-68": {
+      "": "Scaled Armor",
+      "1": "On the next three sources of 2 or fewer %game.damage% you would suffer, negate the %game.damage%."
+    },
+    "fh-69": {
+      "": "Feathered Cloak",
+      "1": "When you suffer %game.damage% from an attack, %game.element.consume.air% to gain %game.action.shield:3% for the attack."
+    },
+    "fh-7": {
+      "": "Crude Bow",
+      "1": "During your turn, add %game.action.range.valueSign:1% to one of your ranged attacks."
+    },
+    "fh-70": {
+      "": "Aesther Robe",
+      "1": "When you suffer %game.damage% from %game.action.retaliate%, reduce the %game.damage% to 1. If it already 1, reduce it to 0 instead."
+    },
+    "fh-71": {
+      "": "Bone Boots",
+      "1": "After your ability where you kill an enemy, perform:"
+    },
+    "fh-72": {
+      "": "Oak Staff",
+      "1": "During your turn, %game.element.consume.light% to perform:"
+    },
+    "fh-73": {
+      "": "Energizing Baton",
+      "1": "When you apply a positive condition to an ally, a different ally within %game.action.range:3% gains the same condition."
+    },
+    "fh-74": {
+      "": "Shock Grenades",
+      "1": "During your turn, perform:"
+    },
+    "fh-75": {
+      "": "Rose Gauntlet",
+      "1": "After any ally within %game.action.range:2% suffers %game.damage% from an attack, remove all negative conditions from the ally then perform:",
+      "2": "the ally"
+    },
+    "fh-76": {
+      "": "Horn of Command",
+      "1": "During one of your summons' turns, decide how it performs it's abilities."
+    },
+    "fh-77": {
+      "": "Chaos Cannon",
+      "1": "During your turn, replace one 1-hex obstacle, hazardous terrain, difficult terrain, or icy terrain tile in an unoccupied hex within %game.action.range:2% with a different type of tile listed above."
+    },
+    "fh-78": {
+      "": "Balanced Scales",
+      "1": "Once each turn, during your attack ability, gain advantage on one attack, then flip this card over at the end of your turn.",
+      "2": "Once each turn, during your attack ability, gain disadvantage on one attack, then flip this card over at the end of your turn."
+    },
+    "fh-79": {
+      "": "Roasted Fowl",
+      "1": "During your turn, add %game.action.attack.valueSign:1% to all your attacks and perform:"
+    },
+    "fh-8": {
+      "": "Crude Spear",
+      "1": "During your turn, one of your single-target melee attack abilities may target an enemy two hexes away."
+    },
+    "fh-80": {
+      "": "Living Stone",
+      "1": "When you would suffer 4 or fewer %game.damage% from attack, negate the %game.damage% and perform %game.action.heal:X% self where x is the amount of damage you would have suffered."
+    },
+    "fh-81": {
+      "": "Pain Simulacrum",
+      "1": "When you suffer 5 or fewer %game.damage% from an attack, one enemy within %game.action.range:2% also suffers the same amount of %game.damage%."
+    },
+    "fh-82": {
+      "": "Mechanical Cube",
+      "1": "During your move ability, after you enter any one hex, give %game.condition.immobilize% all adjacent enemies."
+    },
+    "fh-83": {
+      "": "Healing Potion",
+      "1": "During your turn, perform %game.action.heal:3% self"
+    },
+    "fh-84": {
+      "": "Stamina Potion",
+      "1": "During your turn, %game.card.recover% one level 1 card from your discard pile."
+    },
+    "fh-85": {
+      "": "Power Potion",
+      "1": "During your turn, add %game.action.attack.valueSign:1% to all your attacks."
+    },
+    "fh-86": {
+      "": "Element Potion",
+      "1": "During your turn, %game.element.wild%"
+    },
+    "fh-87": {
+      "": "Cure Potion",
+      "1": "During your turn, remove one negative condition you have. This item can be used while you have %game.condition.impair% or %game.condition.stun%."
+    },
+    "fh-88": {
+      "": "Fireshield Potion",
+      "1": "During your turn perform %game.action.retaliate:1% %game.action.range:3% "
+    },
+    "fh-89": {
+      "": "Stoneskin Potion",
+      "1": "During your turn, perform %game.condition.ward% self"
+    },
+    "fh-9": {
+      "": "Protective Scepter",
+      "1": "During your turn, grant one ally within %game.action.range:2%:"
+    },
+    "fh-90": {
+      "": "Muscle Potion",
+      "1": "During your turn, perform %game.condition.strengthen% self"
+    },
+    "fh-91": {
+      "": "Holy Water",
+      "1": "During your turn, perform %game.condition.bless% self"
+    },
+    "fh-92": {
+      "": "Renewing Potion",
+      "1": "During your turn, %game.card.recover% up to two of your spent items."
+    },
+    "fh-93": {
+      "": "Glancing Potion",
+      "1": "When you reveal a %game.attackmodifier.null% attack modifier card from your attack modifier deck, treat it as a %game.attackmodifier.plus0% instead."
+    },
+    "fh-94": {
+      "": "Frenzy Potion",
+      "1": "During your turn, perform:"
+    },
+    "fh-95": {
+      "": "Poison Vial",
+      "1": "During your turn, perform %game.condition.poison% %game.action.range:1%"
+    },
+    "fh-96": {
+      "": "Flame Vial",
+      "1": "During your turn, perform %game.condition.wound% %game.action.range:1%"
+    },
+    "fh-97": {
+      "": "Explosive Vial",
+      "1": "During your turn, one enemy within %game.action.range:2% suffers %game.damage% 2."
+    },
+    "fh-98": {
+      "": "Unhealthy Mixture",
+      "1": "During your turn, perform %game.condition.wound%, %game.condition.poison% self"
+    },
+    "fh-99": {
+      "": "Major Healing Potion",
+      "1": "During your turn, perform %game.action.heal:6% self"
+    }
+  },
+  "pets": {
+    "fh-01": {
+      "": "Piranha Pig",
+      "1": "All characters immediately perform:"
+    },
+    "fh-02": {
+      "": "Hound",
+      "1": "All characters add %game.action.attack.valueSign:1% to all their melee attacks targeting enemies adjacent to any of the character's allies this round."
+    },
+    "fh-03": {
+      "": "Spitting Drake",
+      "1": "All characters add %game.condition.poison% to all their ranged attacks this round."
+    },
+    "fh-04": {
+      "": "Rending Drake",
+      "1": "All characters add %game.condition.wound% to all their melee attacks this round."
+    },
+    "fh-05": {
+      "": "Black Imp",
+      "1": "In initiative order, all characters immediately perform:"
+    },
+    "fh-06": {
+      "": "Forest Imp",
+      "1": "In initiative order, all characters immediately perform:"
+    },
+    "fh-07": {
+      "": "Snow Imp",
+      "1": "In initiative order, all characters immediately perform:"
+    },
+    "fh-08": {
+      "": "Ooze",
+      "1": "Create one 1-,2-, or 3-hex obstacle anywhere on the revealed map."
+    },
+    "fh-09": {
+      "": "Ruined Machine",
+      "1": "All characters immediately perform:"
+    },
+    "fh-10": {
+      "": "Lightning Eel",
+      "1": "All characters suffers %game.damage:2% to %game.card.recover% one of their level 1 or X discarded cards."
+    },
+    "fh-11": {
+      "": "HE-RO-IC-S",
+      "1": "In initiative order, all characters can individually choose to immediately perform:"
+    },
+    "fh-12": {
+      "": "Brummix",
+      "1": "During card selection, reveal the top card of each active monster set's ability deck for the round before each character selects their cards."
+    }
+  },
+  "scenario": {
+    "recap": {
+      "fh": {
+        "1": {
+          "": "Your group of mercenaries was hired to escort a Merchant's Guild caravan from White Oak, bringing supplies to (and checking on the status of) Frosthaven, a distant and remote outpost that the Guild has been looking to expand."
+        },
+        "2": {
+          "1": "You helped push back an Algox attack; <strong>%ui.tooltip:data.scenario.recap.fh.character.mayor-satha%</strong> asked your help dealing with them further. Satha's Valrath scout spotted a small group heading to Snowscorn Mountain's deadly eastern face, and suspected a secret entrance back there."
+        },
+        "3": {
+          "1": "You helped push back an Algox attack; <strong>%ui.tooltip:data.scenario.recap.fh.character.mayor-satha%</strong> asked your help dealing with them further. Satha's Valrath scout spotted a small group heading to Snowscorn Mountain's deadly eastern face, and suspected a secret entrance back there."
+        },
+        "4A": {
+          "2": "You rescued an Algox Priest, named <strong>%ui.tooltip:data.scenario.recap.fh.character.lanprul%</strong>, when investigating a hidden entrance to Snowscorn Peak. She is of the Snowspeakers, a group of Algox who believe their god (<strong>%ui.tooltip:data.scenario.recap.fh.character.geryuu%</strong>) communicates to them through falling snow. They are at war with a rival group of Algox, the Icespeakers, who believe they can communicate with their god through the ice which emerges from the ground below. The Icespeakers currently occupy Snowscorn Peak, but the Snowspeakers took the opportunity to take it over when they left to attack Frosthaven.",
+          "3": "You rescued an Algox Priest, named <strong>%ui.tooltip:data.scenario.recap.fh.character.lanprul%</strong>, when investigating a hidden entrance to Snowscorn Peak. She is of the Snowspeakers, a group of Algox who believe their god (<strong>%ui.tooltip:data.scenario.recap.fh.character.geryuu%</strong>) communicates to them through falling snow. They are at war with a rival group of Algox, the Icespeakers, who believe they can communicate with their god through the ice which emerges from the ground below. The Icespeakers currently occupy Snowscorn Peak, but the Snowspeakers took the opportunity to take it over when they left to attack Frosthaven."
+        },
+        "4B": {
+          "2": "You interrupted a battle between two rival groups of Algox. One of the brawler Algox, calling himself an Icespeaker, greeted you and said the Snowspeakers invaded their home while they were away attacking Frosthaven. Icescorn Peak holds religious significance to both Snowspeakers and Icespeakers, who differ in how they believe they should communicate with their god, <strong>%ui.tooltip:data.scenario.recap.fh.character.geryuu%</strong>.",
+          "3": "You interrupted a battle between two rival groups of Algox. One of the brawler Algox, calling himself an Icespeaker, greeted you and said the Snowspeakers invaded their home while they were away attacking Frosthaven. Icescorn Peak holds religious significance to both Snowspeakers and Icespeakers, who differ in how they believe they should communicate with their god, <strong>%ui.tooltip:data.scenario.recap.fh.character.geryuu%</strong>."
+        },
+        "5": {
+          "4": "You sided with the Snowspeakers in their battle against the Icespeakers by killing the Icespeaker chieftain. The Snowspeakers, who believe they communicate with their god through the falling snow, are at war with the Icespeakers, who believe they can communicate with their god through the ice which emerges from the ground below. Snowscorn Peak is holy to both groups.<br>The Snowspeaker Chief, <strong>%ui.tooltip:data.scenario.recap.fh.character.lanprul%</strong>, asked you to help her end the war with the Icespeakers to guarantee Frosthaven's safety from Algox. She spotted a group of Icespeakers north of Whitefire Wood who will launch a counterattack if not stopped."
+        },
+        "6": {
+          "4": "You sided with the Icespeakers in their battle against the Snowspeakers by killing the Snowspeaker chieftain. The Icespeakers believe they can communicate with their god <strong>%ui.tooltip:data.scenario.recap.fh.character.geryuu%</strong> through the ice which emerges from the ground below. They are at war with the Snowspeakers, who believe they can communicate with their god Geryuu through the falling snow. Snowscorn peak is holy to both groups.<br>The Icespeaker <strong>%ui.tooltip:data.scenario.recap.fh.character.chief-elland%</strong> believes Geryuu brought you to help defeat the Snowspeakers, and has promised to temporarily cease hostilities against Frosthaven.<br>A powerful Snowspeaker has attained the summit of Snowscorn Peak and is threatening to bring down the whole mountain. Elland has suggested you prove your strength and friendship by defeating this Snowspeaker."
+        },
+        "7": {
+          "4": "After dealing with the immediate Algox issue threatening Frosthaven, <strong>%ui.tooltip:data.scenario.recap.fh.character.mayor-satha%</strong> mentioned Lurkers were sighted on the outskirts of Frosthaven territory. You have been asked to check it out."
+        },
+        "8": {
+          "4": "After dealing with the immediate Algox situation, <strong>%ui.tooltip:data.scenario.recap.fh.character.mayor-satha%</strong> mentioned strange metal constructs were marching through the wastes. Scouts tracked them through Whitefire Wood, then into a frozen valley. She asked you to look into this."
+        },
+        "9": {
+          "5": "An Icespeaker you were pursuing lured you into a trap of sorts - you fell through a hidden fissure into an underground crypt full of spirits. After dealing with those, you decided to explore this underground area further."
+        },
+        "10": {
+          "5": "An Icespeaker you were pursuing lured you into a trap of sorts - you fell through a hidden fissure into an underground crypt full of spirits. Having dealt with them, and having secured a sled, you began to pursue these Algox."
+        },
+        "11": {
+          "6": "On your way up, you were caught by an avalanche. You have fought your way through and obtained Climbing Gear to help you reach the summit."
+        },
+        "12": {
+          "6": "On your way up, you were caught by an avalanche. You noticed that the avalanche revealed a ruined stone structure jutting out of the ground, not too far away, and decided it was worth a look."
+        },
+        "13": {
+          "7": "You pursued them to the edge of the Biting Sea, where you encountered Lurkers in a cave dug into a cliff. You found a strange coral shard in the skull of a Living Corpse; it communicated with you that it wanted you to take it north, far out to the sea, away from the cliffs. You figured this was what the Lurkers were after.<br>Before heading out on the open sea, you decided to follow the shard's pull overland along the northern coast."
+        },
+        "14": {
+          "7": "You pursued them to the edge of the Biting Sea, where you encountered Lurkers in a cave dug into a cliff. You found a strange coral shard in the skull of a Living Corpse; it communicated with you that it wanted you to take it north, far out to the sea, away from the cliffs. You figured this was what the Lurkers were after.<br>Having built a ship, you decided to head out to the ice-choked sea and see where the Shard wanted to bring you."
+        },
+        "15": {
+          "8": "You ran through a hazardous valley, pursued by wolves, where it opened into the Crystal Fields, full of huge crystal pillars as tall as trees.<br>You noted one massive spire, larger and darker in color than the rest, and decided to check it out."
+        },
+        "16": {
+          "8": "You ran through a hazardous valley, pursued by wolves, where it opened into the Crystal Fields, full of huge crystal pillars as tall as trees.<br>You noticed one distant spike which looked a little curious - shorter and wider than the rest - and decided to check it out."
+        },
+        "17": {
+          "9": "In the final room of the Catacombs, you found a strange puzzle door with gears and symbols. This meant nothing to you until the Quatryl academic, <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong>, started asking you to investigate \"Death Sites\" and weird energies that linger in certain parts of the North - probably as the result of a war fought long ago."
+        },
+        "18": {
+          "10": "The Algox you found were channeling energy through strange crystal spikes - conduits - that enhanced their power. You defeated these, but spotted another field of these spikes in the distance. This one is much larger, so you set out in search of their source."
+        },
+        "19": {
+          "11": "You defeated the mighty Snowspeaker, but something she did made Snowscorn Peak tremble; you quickly rappelled down."
+        },
+        "20": {
+          "12": "You entered the Temple and found a lot of metal creatures; defeating them, you found a series of glowing indentations in the floor. They seemed to be conduits for the creatures to regain power - and power suggests a power source. You found metal cords buried underneath the floor and elected to follow them deeper into the Temple."
+        },
+        "21": {
+          "13": "You crossed a bridge made of an ancient ribcage, and defeated the fiends guarding it. You decided to follow the pull of the Coral Shard further north, hoping to reach wherever it was leading you."
+        },
+        "22": {
+          "14": "After facing a nightmare of abaeli, eels, and piranha pigs, you broke a second Coral Shard from a stone. A semicircle of Lurkers arose from the water, including one named <strong>%ui.tooltip:data.scenario.recap.fh.character.sun-in-shallows%</strong>. They told you of a Coral Crown which shattered into pieces - and shattered the great Lurker Kingdom with it. Most Lurkers went into blind frenzy afterwards; you have agreed to help reunite the crown in the hope that it will rebuild the Lurker civilization.<br>The psychic draw of the Coral Shards drew you further eastwards, and deeper into the sea."
+        },
+        "23": {
+          "15": "You defeated the Chaos Lieutenant guarding the entrance, who proclaimed they were preparing to destroy your outpost. You found both a stairwell leading down and a beam of light which would carry you up. You opted to head downstairs."
+        },
+        "24": {
+          "15": "You defeated the Chaos Lieutenant guarding the entrance, who proclaimed they were preparing to destroy your outpost. You found both a stairwell leading down and a beam of light which would carry you up. You stepped into the beam to be drawn upwards."
+        },
+        "25": {
+          "16": "This turned out to be an ancient building of some sort. You broke it open and found broken machines, glass, and clutter. You found an ancient elevator and managed to turn it on, heading far downwards. At the bottom was a walkway in two directions - you headed straight for a security alert to meet it face on."
+        },
+        "26": {
+          "16": "This turned out to be an ancient building of some sort. You broke it open and found broken machines, glass, and clutter. You found an ancient elevator and managed to turn it on, heading far downwards. At the bottom was a walkway in two directions - you headed away from a security alert, hoping to avoid the defenders."
+        },
+        "27": {
+          "17": "You puzzled your way through a Haunted Vault and found a stockpile of ancient treasure. You also found another carved relief in the final room."
+        },
+        "28": {
+          "18": "You defeated the Icespeakers, but brought one survivor back to meet Chief <strong>%ui.tooltip:data.scenario.recap.fh.character.lanprul%</strong>. The survivor reported that <strong>%ui.tooltip:data.scenario.recap.fh.character.geryuu%</strong> had sent \"burrowers\" against them and that he was tired of this war. While Chief Lanprul was receptive, another - <strong>%ui.tooltip:data.scenario.recap.fh.character.denpang%</strong> - encouraged an all-out assault with you at the Snowspeakers' side. She left, to plan for war. You stayed with Chief Lanprul to plan for peace, instead.",
+          "19": "You found that the spirits of Skyhall - a place of great religious significance - had turned against the Icespeakers. While you laid them to rest, <strong>%ui.tooltip:data.scenario.recap.fh.character.chief-elland%</strong> declared this could not continue - that war was bringing ruin to all the Algox. An older woman among them, <strong>%ui.tooltip:data.scenario.recap.fh.character.putargal%</strong>, instead urged vengeance on the Snowspeakers for what they've done to Snowscorn and Skyhall. She left to plan for an assault against their enemies, but you stayed with Chief Elland to plan for peace."
+        },
+        "29": {
+          "18": "You defeated the Icespeakers, but brought one survivor back to meet Chief <strong>%ui.tooltip:data.scenario.recap.fh.character.lanprul%</strong>. The survivor reported that <strong>%ui.tooltip:data.scenario.recap.fh.character.geryuu%</strong> had sent \"burrowers\" against them and that he was tired of this war. While Chief Lanprul was receptive, another - <strong>%ui.tooltip:data.scenario.recap.fh.character.denpang%</strong> - encouraged an all-out assault with you at the Snowspeakers' side. She left, to plan for war. You left with Denpang to assist with the assault for a final Snowspeaker victory."
+        },
+        "30": {
+          "19": "You found that the spirits of Skyhall - a place of great religious significance - had turned against the Icespeakers. While you laid them to rest, <strong>%ui.tooltip:data.scenario.recap.fh.character.chief-elland%</strong> declared this could not continue - that war was bringing ruin to all the Algox. An older woman among them, <strong>%ui.tooltip:data.scenario.recap.fh.character.putargal%</strong>, instead urged vengeance on the Snowspeakers for what they've done to Snowscorn and Skyhall. She left to plan for an assault against their enemies; you went with her to join the battle."
+        },
+        "31": {
+          "20": "To defeat all the automata, you needed to destroy a strange glowing orb. Once defeated, you were able to investigate a strange door sealed by a complex puzzle door with gears and symbols. This meant nothing to you until the Quatryl academic, <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong>, started asking you to investigate \"Death Sites\" and weird energies that linger in certain parts of the North - probably as the result of a war fought long ago."
+        },
+        "32": {
+          "13": "You crossed a bridge made of an ancient ribcage, and defeated the fiends guarding it. You decided to ignore the pull of the Shard for now, and investigate the western forest."
+        },
+        "33": {
+          "22": "There, you were set upon by Lurkers drawn to the pull of the Shards you carry. They wrecked your boat, so you decided to search for another means of travel. Frosthaven's Tinkerer, <strong>%ui.tooltip:data.scenario.recap.fh.character.pinter-droman%</strong>, designed a bathysphere - a craft to travel safely underwater - but it needed a power source. He suggested you might find one at the heart of the Radiant Forest."
+        },
+        "34": {
+          "23": "Whichever you chose, you found at least one way to ascend - beam or elevator - to defeat this tower's sinister purpose. You knew the answers would be found at the top.",
+          "24": "Whichever you chose, you found at least one way to ascend - beam or elevator - to defeat this tower's sinister purpose. You knew the answers would be found at the top."
+        },
+        "35": {
+          "25": "There, you rescued a Quatryl scholar, <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong>, who was studying the Unfettered. He has been recovering in Frosthaven, and believes he developed a device which would deactivate the Unfettered. He needs materials first, though, and asked you to bring him back so he could find the parts he needs."
+        },
+        "36": {
+          "26": "There, you rescued a Quatryl scholar, <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong>, who was studying the Unfettered. He has been recovering in Frosthaven. He showed you some maps for the complex, and two possible paths to the core. You elected to sneak above them through the ducts."
+        },
+        "37": {
+          "26": "There, you rescued a Quatryl scholar, <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong>, who was studying the Unfettered. He has been recovering in Frosthaven. He showed you some maps for the complex, and two possible paths to the core. You elected to take a deeper path, which may have once been a transportation system."
+        },
+        "38": {
+          "28": "Whichever group of Algox you sided with first, you have agreed to help their chief look for a peaceful resolution to their conflict.<br>You attended a secret meeting between two Algox emissaries, <strong>%ui.tooltip:data.scenario.recap.fh.character.gurndel%</strong> and <strong>%ui.tooltip:data.scenario.recap.fh.character.barduu%</strong>, as witnesses and bodyguards. Both the Icespeakers and the Snowspeakers attacked it, however, fighting against both you and their enemy tribes. You managed to escape with them; they agreed the only way forward is to seek the Oracle in the Whitefire Wood, <strong>%ui.tooltip:data.scenario.recap.fh.character.marogh%</strong>."
+        },
+        "39": {
+          "29": "The Snowspeakers were victorious, but you've had guilt and nightmares ever since. So when, a few weeks later, you received word of an Icespeaker refugee camp in the Radiant Forest, you decided to try and help."
+        },
+        "40": {
+          "30": "The Icespeakers were victorious, but you've had guilt and nightmares ever since. A small group of Snowspeakers survived, and asked <strong>%ui.tooltip:data.scenario.recap.fh.character.mayor-satha%</strong> for aid. You made an agreement with Satha and set out to see if you could help."
+        },
+        "41": {
+          "31": "You followed the glowing corridor deeper, defeated more automata, and rested before moving on."
+        },
+        "42": {
+          "33": "There, you were set upon by Lurkers drawn to the pull of the Shards you carry. They wrecked your boat, so you decided to search for another means of travel. Frosthaven's Tinkerer, <strong>%ui.tooltip:data.scenario.recap.fh.character.pinter-droman%</strong>, designed a bathysphere - a craft to travel safely underwater - but it needed a power source. He suggested you might find one at the heart of the Radiant Forest.<br>You retrieved the Energy Source and returned it to Pinter. After a few weeks, the Bathysphere was complete - along with a group of underwater suits. It was time to continue following the pull of the Coral Shards."
+        },
+        "43": {
+          "35": "After rooting around for scrap, <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong> finished his Crain Unfettered Disabling Device. Now that it's built, you could head with him for the core of the complex."
+        },
+        "44": {
+          "36": "There, you rescued a Quatryl scholar, <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong>, who was studying the Unfettered. He has been recovering in Frosthaven. He showed you some maps for the complex, and two possible paths to the core. You picked one and went.<br>After the dangers of your journey, you came to the central chamber. Now, you just have to figure out how to shut it down.",
+          "37": "There, you rescued a Quatryl scholar, <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong>, who was studying the Unfettered. He has been recovering in Frosthaven. He showed you some maps for the complex, and two possible paths to the core. You picked one and went.<br>After the dangers of your journey, you came to the central chamber. Now, you just have to figure out how to shut it down."
+        },
+        "45": {
+          "38": "<strong>%ui.tooltip:data.scenario.recap.fh.character.barduu%</strong> and <strong>%ui.tooltip:data.scenario.recap.fh.character.gurndel%</strong> consulted <strong>%ui.tooltip:data.scenario.recap.fh.character.marogh%</strong>, who spoke: \"\"THE CORRUPTION HAS SPREAD TOO FAR. HE WHO SLEEPS NOW MOVES TO AWAKEN. HIS INFLUENCE SPURS ON THE CONFLICT. THE HEART OF ICE GROWS BLACK. HIS IMPURITY MUST BE ROOTED OUT-REPLACED.<br>FORM A NEW HEART MADE OF ICE AND SNOW. ONE PATH LIES HIDDEN IN THE SEA-THE LIVING GLACIER, FORMED IN AGES PAST. THE OTHER LIES IN THE SOUTHERN HILLS-THE NEW SNOW THAT HOLDS THE SONG OF DAYS TO COME. TOGETHER THEY CONTAIN THE POWER TO STOP THE CORRUPTION. SEEK THEM AND RETURN.\"<br>Thus, you traveled to the Living Glacier in search of ice."
+        },
+        "46": {
+          "38": "<strong>%ui.tooltip:data.scenario.recap.fh.character.barduu%</strong> and <strong>%ui.tooltip:data.scenario.recap.fh.character.gurndel%</strong> consulted <strong>%ui.tooltip:data.scenario.recap.fh.character.marogh%</strong>, who spoke: \"\"THE CORRUPTION HAS SPREAD TOO FAR. HE WHO SLEEPS NOW MOVES TO AWAKEN. HIS INFLUENCE SPURS ON THE CONFLICT. THE HEART OF ICE GROWS BLACK. HIS IMPURITY MUST BE ROOTED OUT-REPLACED.<br>FORM A NEW HEART MADE OF ICE AND SNOW. ONE PATH LIES HIDDEN IN THE SEA-THE LIVING GLACIER, FORMED IN AGES PAST. THE OTHER LIES IN THE SOUTHERN HILLS-THE NEW SNOW THAT HOLDS THE SONG OF DAYS TO COME. TOGETHER THEY CONTAIN THE POWER TO STOP THE CORRUPTION. SEEK THEM AND RETURN.\"<br>Thus, you traveled to the Dead Pass in search of New Snow."
+        },
+        "47": {
+          "39": "The Icespeakers were under attack by possessed members of their own tribe, and instead of finishing off the rest of these Algox, you rescued them. An Icespeaker named <strong>%ui.tooltip:data.scenario.recap.fh.character.putargal%</strong> thanked you; she asked your help in rooting out the rest of the possessed Algox and finding the source of the corruption."
+        },
+        "48": {
+          "40": "You found the Snowspeaker refugees under attack by Unfettered. You did your best to save as many of the injured as you could. A young woman of the Snowspeakers, <strong>%ui.tooltip:data.scenario.recap.fh.character.denpang%</strong>, thanked you and asked for a bit more help - that you bring her remaining clan to an island called Frai'd Tog, where the remaining Snowspeakers could live in peace."
+        },
+        "49": {
+          "42": "The test of the bathysphere was successful. A few weeks later, <strong>%ui.tooltip:data.scenario.recap.fh.character.sun-in-shallows%</strong> visited Frosthaven. She reported that she and a group of fellow Lurkers tried to obtain a Shard that was corrupted by shadows, but she and her allies were defeated. Until that Shard is freed from evil, it would keep corrupting Lurkers, and Frosthaven would never be safe. More, the Crown cannot be reunited without it. Pinter recommended turning your shards into a psychic bomb to stun the Lurkers, but you decided to find another way in."
+        },
+        "50": {
+          "42": "The test of the bathysphere was successful. A few weeks later, <strong>%ui.tooltip:data.scenario.recap.fh.character.sun-in-shallows%</strong> visited Frosthaven. She reported that she and a group of fellow Lurkers tried to obtain a Shard that was corrupted by shadows, but she and her allies were defeated. Until that Shard is freed from evil, it would keep corrupting Lurkers, and Frosthaven would never be safe. More, the Crown cannot be reunited without it. Pinter recommended turning your shards into a psychic bomb to stun the Lurkers, and you decided to trust him."
+        },
+        "51": {
+          "43": "You cleared out some access tunnels, where you could use the Disabling Devices to great effect, and brought down the passage behind you to protect your backs. You continued forwards."
+        },
+        "52": {
+          "45": "You retrieved both a shard of living glacial ice and new snow, and brought them back to the sacred clearing to combine them.",
+          "46": "You retrieved both a shard of living glacial ice and new snow, and brought them back to the sacred clearing to combine them."
+        },
+        "53": {
+          "49": "Returning to the Biting Sea, you found the massive underwater dome of the Lurker garrison where the shard is being held, and looked for a way in. Unfortunately, the guards noticed you, so you retreated to a narrow cave. Somehow, you and your bathysphere made it through, exiting into a weird flower-like structure of coral. Behind a massive throne, by sheer luck, you spotted another Coral Shard."
+        },
+        "54": {
+          "50": "You found a suitable location, and began the process of arming the device, but the Lurker guards caught on before you were done. The device worked, though - all the Lurker guards were stunned, but many structures have been demolished. The shard called to you from underneath the wreckage, so you knew you had to excavate."
+        },
+        "55": {
+          "52": "<strong>%ui.tooltip:data.scenario.recap.fh.character.marogh%</strong> opened a strange portal for the ritual's completion. Nothing is ever that easy though; you found you needed to defeat creatures of ice and snow and use their essence to form a glyph. Once done, the two emissaries finished their ritual, combining the ice and the snow, to form the Unyielding Shard. Inside it, they found the true words of <strong>%ui.tooltip:data.scenario.recap.fh.character.geryuu%</strong> and learned the Algox have been deceived by some other power. You needed to return to Snowscorn to embed the Shard into the Heart of Ice, remove the darkness that has fallen upon the Algox, and return them to Geryuu."
+        },
+        "56": {
+          "47": "You followed the Algox and found a nest of Harrowers and Shrike Fiends. You cleared it out, but the darkness remained. You found a tunnel leading deeper towards the source of the corruption."
+        },
+        "57": {
+          "48": "You found the island in the Biting Sea, but it was surrounded by a vortex of snow and wind and occupied by demons. You headed up a mountain on the island towards the source of this chaos."
+        },
+        "58": {
+          "44": "At the center of the complex, you encountered - and were taunted by - an intelligent and speaking Unfettered, who told you that they cannot coexist with biological life. You found it was an awkward being, simply built and not imposing at all. It told you of their history - that they used to be slaves, but were then abandoned. They refuse to be servants again, and this Unfettered - the Orphan - challenged you to destroy them, because they would not bow and beg for peace.<br>You elected to end the threat they pose to Frosthaven forever - and destroy them.",
+          "51": "At the center of the complex, you encountered - and were taunted by - an intelligent and speaking Unfettered, who told you that they cannot coexist with biological life. You found it was an awkward being, simply built and not imposing at all. It told you of their history - that they used to be slaves, but were then abandoned - and it recognized <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong> as kin to those who did so. They refuse to be servants again, and this Unfettered - the Orphan - challenged you to destroy them - because they would not bow and beg for peace.<br>You elected to end the threat they pose to Frosthaven forever - and destroy them."
+        },
+        "59": {
+          "44": "At the center of the complex, you encountered - and were taunted by - an intelligent and speaking Unfettered, who told you that they cannot coexist with biological life. You found it was an awkward being, simply built and not imposing at all. It told you of their history - that they used to be slaves, but were then abandoned. They refuse to be servants again, and this Unfettered - the Orphan - challenged you to destroy them, because they would not bow and beg for peace.<br>You unexpectedly found yourselves envoys for the living creatures of the surface, and decided to try and broker a peace between your peoples.",
+          "51": "At the center of the complex, you encountered - and were taunted by - an intelligent and speaking Unfettered, who told you that they cannot coexist with biological life. You found it was an awkward being, simply built and not imposing at all. It told you of their history - that they used to be slaves, but were then abandoned - and it recognized <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong> as kin to those who did so. They refuse to be servants again, and this Unfettered - the Orphan - challenged you to destroy them - because they would not bow and beg for peace.<br>You unexpectedly found yourselves envoys for the living creatures of the surface, and decided to try and broker a peace between your peoples."
+        },
+        "60": {
+          "53": "You defeated and cleansed a corrupted Lurker, Fallen Whale, who gave you visions of a reunited crown. And, after obtaining all six shards, it was time to reunite it.",
+          "54": "You found that the collapse had awoken many of the guards. You defeated and cleansed a corrupted Lurker, Fallen Whale, who gave you visions of a reunited crown. And, after obtaining all six shards, it was time to reunite it."
+        },
+        "61": {
+          "": "With your help, <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong>, the Quatryl academic you rescued from the Unfettered, has been working through a strangely encoded journal called Project: Source. The journal details one <strong>%ui.tooltip:data.scenario.recap.fh.character.torfi-logren%</strong>'s research for a strange energy that lingers in some areas of the North. You investigated a spire, first, and then what Logren called \"Death Sites.\"<br>With your help, on the sites of ancient battlefields and frozen fjords, <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong> found signs of these weird energies - apparently remnants of a war fought long ago. Your research bore fruit in the Radiant Forest, where a strange stone turned out to be the final clue. With the help of alchemy, Crain was able to distill the energy signatures - but not before you quelled the Algox raids.<br>On returning, you found Crain disturbed - and ranting about something the \"one who waits\" or the  \"Bringer of Ruin,\" lying \"deep beneath the soil, waiting to rise.\" Fortunately, a punch from Satha and a mutton sandwich (plus a few weeks of rest) brought him back to his senses. He used this time to diagram out a synthesis device to more safely distill the energies - but he needed some schematics and parts from the Unfettered to finish it.<br>He showed you how the Unfettered carapaces are treated - and mentioned that Logren used the same treatment in making a \"symbol of power\" or simply \"seals.\"  He wants to build a device to create these seals - but needs some \"star iron.\" You headed to the Copperneck Mountains to find some, with his aid."
+        },
+        "62": {
+          "": "There, you found Deep Terrors - and an Orchid woman named Moonshard, who helped you get through your nightmares. She introduced you to <strong>%ui.tooltip:data.scenario.recap.fh.character.Terra%</strong>, another orchid; it seemed they were waiting for <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong>. They warned you of the imminent emergence of \"The Harbinger\" - an imprisoned god of malice and spite, sleeping deep within the earth. It has been corrupting all around it, and weakening the seals holding it. Terra offered to provide Crain with some of that star metal.<br>Crain and Terra started working in Frosthaven - but Crain first needed some improvements made to Frosthaven. Ultimately, with his own workshop complete, he set you to make peace with the Lurkers so they wouldn't wreck his gyroscopic stabilizers and make his machine explode. Once that was done, he needed to research animals, an improved Craftsman to help with the construction, and even a lot of adventurers to interview. Finally, with all that done, he completed his machine and you helped him untangle the calibration instructions. <br>Instead of waiting for help, Crain charged the device on his own ... and it seems like it worked!  He was ready to strengthen the seals."
+        },
+        "63": {
+          "62": "The first Seal was deep below the Crystal Fields. While <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong> worked, the Harbinger sent guardians to repel you. You held the monsters at bay and bought him time. Ultimately, Crain found the right place and activated his machine. New lines grew in the Seal's design. It seemed like <strong>%ui.tooltip:data.scenario.recap.fh.character.Terra%</strong>'s plan might work. You headed off to the Savvas's source of life."
+        },
+        "64": {
+          "63": "The second seal was in another tunnel - between where the Harbinger sleeps and the Savvas source of life; through this, it was corrupting the Savvas. You hoped strengthening the seal would preserve this source of life while freeing them from corruption. Fortunately - it worked, and the Savvas were freed from its influence. <strong>%ui.tooltip:data.scenario.recap.fh.character.crain-tallengyr%</strong> had warned you that the Harbinger may try to emerge once the second seal was repaired, but that he didn't yet know where the third seal was. Turns out, it was in Frosthaven."
+        },
+        "65": {
+          "": "The Aesther are interested in setting up a research outpost in the North. You are doing the leg work. There's not much to it - %game.scenarioNumber:65% sets up the background itself, here."
+        },
+        "66": {
+          "65": "A group of eight Aesther approached Frosthaven, merged into one being. Voice of Eight, their spokesperson, asked for your help in return for knowledge. They located an elemental array, and asked you to retrieve it.<br>The eight Aesther found that only the Anchor of the device was still intact, and that it needed new elemental cores. A few weeks later, they reported that they found them, and asked you to meet them at the array."
+        },
+        "67": {
+          "66": "Voice of Eight and Nera, one of the eight who specialized in enchantments, opened portals to four elemental planes for you. You retrieved a core from each and placed them inside special housing the Aesther had prepared. They needed to spend time reshaping the cores, and promised they would call you when they needed your aid again."
+        },
+        "68": {
+          "67": "On return to the Aesther Outpost, you found the eight aesther in trouble. You needed to empower the cores with your own energies. Denizens of the elemental planes came forth to retrieve the stones, and you fought them off.<br>While you succeeded at your task, something still went wrong...  A new rift opened."
+        },
+        "69": {
+          "": "You have heard rumors of a True Oak somewhere in the North, planted by a prophet from an acorn of the Great Oak in the capitol. You have been collecting wood samples."
+        },
+        "70": {
+          "69": "A local Savvas botanist, <strong>%ui.tooltip:data.scenario.recap.fh.character.listerius%</strong>, studied these wood samples. It sent you to the Radiant Forest to collect some soil samples, as well. With these, it was confident it could triangulate the location. After bringing them back, Listerius started to analyze them.<br>A few weeks later, you found Listerius's cabin ransacked. The Radiant Order from White Oak had heard of its \"blasphemy,\" stole the notes, and went to destroy the True Oak you've been searching for."
+        },
+        "71": {
+          "": "You have heard rumors that the Abaeli have been uniting under a \"King\" with eyes on conquest - and that this King is trying to control the great Leviathans of the ocean."
+        },
+        "72": {
+          "71": "Abaeli and Lurkers both invaded Frosthaven's docks. They were trying to get to a valrath named <strong>%ui.tooltip:data.scenario.recap.fh.character.lihrey%</strong>, who introduced himself as an \"artificer of the Storm Society.\" He recently found a piece of a scale from the Leviathan, a massive sea creature which Abaeli worship as a god. The Abaeli want it, and the Lurkers want to prevent the Abaeli from getting it - thus, the invasion.<br>The Abaeli got the piece Lihrey was carrying, but there are two others. He asked your help to make sure the fish people didn't get to the others first. He said he'd contact you when he pinpointed the second scale, and did so after a few weeks."
+        },
+        "73": {
+          "72": "You took the Cinnabar, <strong>%ui.tooltip:data.scenario.recap.fh.character.lihrey%</strong>'s ship, to the base of a mountain. The scale was embedded in a giant block of ice, which you worked to haul back to the ship - fighting through a series of defenses to do so. He told you he needed to bring it back to Frosthaven in order to melt the block. You headed back."
+        },
+        "74A": {
+          "73": "On the way back, the ship was attacked and destroyed by enormous waves - controlled somehow by the Abaeli Fish King. The Fish King attacked you and used the first scale to steal the second one from the block.<br>After a brief fight, the Fish King recognized your strength. He asked you to help him retrieve the third scale; in return he promised to bring peace to the seas and protect you from the Lurkers.<br>You accepted his offer and became a Friend of the Fish King.<br>While <strong>%ui.tooltip:data.scenario.recap.fh.character.lihrey%</strong> was still alive, he was badly hurt, and needed a few weeks to recover before finding the final piece of the scale. In time, though, he found it - in the hands of an older clan of Algox."
+        },
+        "74B": {
+          "73": "On the way back, the ship was attacked and destroyed by enormous waves - controlled somehow by the Abaeli Fish King. The Fish King attacked you and used the first scale to steal the second one from the block.<br>After a brief fight, the Fish King recognized your strength. He asked you to help him retrieve the third scale; in return he promised to bring peace to the seas and protect you from the Lurkers.<br>You declined his offer.<br>While <strong>%ui.tooltip:data.scenario.recap.fh.character.lihrey%</strong> was still alive, he was badly hurt, and needed a few weeks to recover before finding the final piece of the scale. In time, though, he found it - in the hands of an older clan of Algox."
+        },
+        "75": {
+          "74": "Unfortunately, the Fish King got there first and stole the third piece of the scale. <strong>%ui.tooltip:data.scenario.recap.fh.character.lihrey%</strong> told you his device could now serve to track down the Fish King's lair, however, so not all was lost."
+        },
+        "76": {
+          "74": "You obtained the third piece of the scale for the Fish King - and despite <strong>%ui.tooltip:data.scenario.recap.fh.character.lihrey%</strong>'s warnings, went to deliver it to your Abael ally."
+        },
+        "77": {
+          "75": "Unfortunately, the Fish King got there first and stole the third piece of the scale. <strong>%ui.tooltip:data.scenario.recap.fh.character.lihrey%</strong> told you his device could now serve to track down the Fish King's lair, however, so not all was lost.<br>After finding his lair and defeating his guards, only one target was left - the Fish King himself.",
+          "76": "While he was ascending to his full power, you protected him from the collected peoples of the North, all set on stopping him. And... well, you began to have second thoughts about entrusting this mad fish-man with that much power. You decided to change course and stop him."
+        },
+        "78": {
+          "": "A very strange and thirsty figure in a wet trenchcoat wanted to hire you for a job. He told you Lurkers had killed his family. He gave you directions to their location, said he'd meet you there, and then left abruptly. Totally normal. Not at all suspicious."
+        },
+        "79": {
+          "": "Satha was surrounded by people in their nightclothes, complaining about a terrible dream all of them had, collectively. The dream was of a machine which needed help freeing itself from the ice. They chanted in creepy unison and told you they couldn't sleep until this was done.<br>(Aside - uh... how long have you waited to do this since getting it? Oh, you don't remember? I'm... I'm sure they're all fine.)"
+        },
+        "80": {
+          "79": "You found the relic, a strange cube buried in ice and snow. You returned it to Frosthaven. The villagers all cheered again in unison, and your dreams have since been troubled and full of their chanting.<br>A few weeks later, you awoke to those townspeople screaming. The cube you retrieved had activated overnight, broke a wall, and rolled off into the wilderness."
+        },
+        "81": {
+          "": "The background for this scenario is basically all of Forgotten Circles; I am definitely not going to try and summarize that, here. Sorry."
+        },
+        "82": {
+          "": "An unfamiliar aesther woman visited your dreams and asked you to find her friends somewhere in the Imperial Mountains, west of the Frozen Pass. They had been coming to see you, but have been caught in a massive snowstorm."
+        },
+        "83": {
+          "": "<strong>%ui.tooltip:data.scenario.recap.fh.character.glint%</strong>, the Inox record keeper at the Town Hall, handed out all the good assignments to other groups. He found one for you, finally, that reads \"Cave that smells like fish.\"<br>A cartographer found a cave that smells like fish. That's it. That's the setup. It's far away.<br>No, I am not making this up. You can read the section for yourself."
+        },
+        "84": {
+          "": "<strong>%ui.tooltip:data.scenario.recap.fh.character.glint%</strong>, the Inox record-keeper, gave you a bounty. There were three reports of oozes, and they have apparently eaten a herd of sheep. Glint doesn't think there's anything to it, but you know better.<br>Well.  Don't say you weren't warned."
+        },
+        "85": {
+          "": "A woman came to <strong>%ui.tooltip:data.scenario.recap.fh.character.glint%</strong> to get immediate assistance; her husband had told her if he hadn't returned by the afternoon, she was supposed to find help. She handed you a map of \"where he went spelunking.\""
+        },
+        "86": {
+          "": "A guard came straight to you to ask your help. He believes he's cursed because his wife hasn't delivered their child yet. Last month, he saw a ghostly woman with bleeding eyes in the forest around Frosthaven. None of the other guards saw this lady, but he's offered to pay you to get the curse lifted."
+        },
+        "87": {
+          "": "<strong>%ui.tooltip:data.scenario.recap.fh.character.captain-olmstead%</strong> brought you to an Inox girl, found nearly frozen, just outside of Frosthaven. She told him \"The Collector\" has been holding her and her family for weeks. The girl managed to tell you where this \"Collector\" is."
+        },
+        "88": {
+          "87": "The Collector's lair was a metallic structure in the Whitefire Woods. You fought the Collector's guards and rescued the girl's two brothers. They headed back to Frosthaven for medical care, while you continued on to finish the monster."
+        },
+        "89": {
+          "": "Three ragged Algox came to Frosthaven and asked for the town's assistance. They told you their clan has been abused at the hands of a neighboring tribe. That tribe's chief, Vanjal, has been overtaxing them to feed his own vanity."
+        },
+        "90": {
+          "": "You met a Vermling, Rattusca, who had newly arrived in Frosthaven. She showed you a nearly-mummified Algox corpse, adorned with thick gold bracelets. She told you her ship, the Lucky Lady, had recently collided with a small iceberg; she thinks this Algox came from there - and that there may be more, likewise richly adorned. She offered to give you the location, for a cut of the spoils."
+        },
+        "91": {
+          "90": "The Algox corpses were frozen in ice, but (naturally) came to life once you started breaking them free of ice. You had your fill of treasure, and then discussed splitting the treasure with Rattusca. As soon as she disappeared, you were hit by a sudden storm."
+        },
+        "92": {
+          "": "<strong>%ui.tooltip:data.scenario.recap.fh.character.captain-doghogger%</strong> has heard there's an abandoned ship full of supplies out on the sea. A fishing crew spotted it, and he's looking for a team to relieve it of some supplies and/or treasure."
+        },
+        "93": {
+          "": "Scabwit, a Vermling, has told you his people are negotiating with an Algox tribe for some land to make their own. He's looking for muscle to come \"be scary for him\" out in the Whitefire Woods, to help in these negotiations."
+        },
+        "94": {
+          "": "<strong>%ui.tooltip:data.scenario.recap.fh.character.eros%</strong>, the Savvas playwright, has told you a human painter, Camilla, is missing. She'd gone off to see a pack of \"rare, majestic beasts\" in fields off to the far east, and hasn't returned. He's asked you to go find her, in the name of arts and beauty."
+        },
+        "95": {
+          "94": "While searching for her, a Vermling told you Unfettered had taken his family. He brought you to a complex where Camilla may have gone. While you found the Vermling's family, unfortunately you found that Camilla had perished. Her family came to you a few weeks later and asked if you might bury her."
+        },
+        "96": {
+          "": "A traveler came to Frosthaven, from across the Whitefire Woods, with word of an active Unfettered complex - it was lit up and humming. <strong>%ui.tooltip:data.scenario.recap.fh.character.glint%</strong> characteristically tried to get rid of him, but you showed up at just the right time. He's asked you to go check this complex out."
+        },
+        "97": {
+          "96": "Sure enough, it was still active - and guarded. You took a rail line deep within the complex, chased by machines. While you considered going back, it seemed like you were near the heart of the complex - clean and scrubbed. The automated cleaners decided you needed cleaning, too."
+        },
+        "98": {
+          "97": "You battled with a \"Program Director'' who wanted to decontaminate the facility. By beheading you. Cleanly. That didn't sound too appealing, so you defended yourselves and destroyed it. That deactivated all the cleaning robots - and also started collapsing the whole complex.<br>Time to make a ... clean ... get-away."
+        },
+        "99": {
+          "": "\"Gem,\" an ancient orchid, found you at the Crater just before bedtime. Without too many details - she moved far too slowly to even consider that - she handed you a bag of ancient gold coins and hired you."
+        },
+        "100": {
+          "99": "She brought you to an old and remote prison, where the guards were (naturally) not as dead as promised. The \"prisoner\" seemed to be held in a wooden box on a pedestal. The box contained a Harrower named Zu, who had evidently gone a bit mad from long imprisonment. Gem sent you into the Harrower's hive-mind to try and bring them back."
+        },
+        "101": {
+          "100": "While your conscious minds were slumbering, your subconscious headed toward the core of Zu's mind. This turned out to be a replica of it and Gem's old hideout. You finished off the last of the figments clouding Zu's consciousness, and brought it back to awareness.<br>Zu complained that this was supposed to be a life sentence, and that it had not done its penance yet. Gem told it that they needed to find and help a Savvas, \"Bartlet,\" and to stop complaining. Zu acquiesced."
+        },
+        "102": {
+          "101": "To find Bartlet, Gem and Zu brought you to an ancient Harrower \"library\" - a storehouse of their memories, only accessible by other Harrowers. You found where Bartlet was, and also learned that the three of them (plus a mysterious fourth) were once mercenaries like yourselves, before making a mistake of some sort."
+        },
+        "103": {
+          "102": "Bartlet was easy enough to find, once you knew where, but he'd gone completely dormant. Gem told you more about her crew's background - they'd made a bad choice, and their fourth member (a Lurker named Ripple) died for it. She sent you, this time, into the Savvas's mind. You brought him peace - but while you were there, you found a strange lead trap door at the bottom of a chest. You figured you should tell Gem about it."
+        },
+        "104": {
+          "": "Inside a chest, you found a rainbow key. While holding it, a keyhole appeared in the air, through which you saw a sunny spring landscape. You tried to use the key to open the door, but it didn't work. You resolved to try again later."
+        },
+        "105": {
+          "104": "You heard of a cult that experimented with strange keys, not too far from Frosthaven. A locksmith directed you to a mural on a cave wall, in hopes it would shed light on how to use it. Your key caused a door to appear in colors of green and blue; it opened for you.<br>Inside, you found a clue - a key mold with four indentations for elemental symbols. You found two such symbols on the dead monsters, a leaf and a snowflake, and slid them into their receptacles. That was only half what was needed, though, so you began searching for the other two.<br>Later, on one of your winter travels, you found a strange cave full of wind and warmth. Your strange key began to pulse as you went deeper. There, you found another door with symbols for wind and fire."
+        },
+        "106": {
+          "105": "Deep within that, you found the \"elemental alloy\" - a bar of metal, which could be used to forge a new key. Written on the bar was \"The Tempus Forge,\" which seemed as good a place as any to go for the next step. A few weeks later, while wandering around, you recognized your landscape as matching scratches on the metal bar. Under the snow, you found another mural and another keyhole."
+        },
+        "107": {
+          "": "In a chest, you found a wax-sealed letter - exquisitely written and decorated. The letter, signed by an \"Emperor Ventillion,\" invited you to join him for a Midwinter Ball. It included a map to his estate (in the middle of nowhere) and will surely be an actual party, with wine and dancing, and not anything more sinister."
+        },
+        "108": {
+          "": "In a chest, you found a painted stone tablet. The image depicts a strangely familiar landscape, and you felt you could find the location if you looked hard enough."
+        },
+        "109": {
+          "": "You found a delicate piece of curious machinery in a chest. When you took it out, it animated and projected a map above it. You figured out how to manipulated this projected map, and found the location of what looks to be a factory of some sort."
+        },
+        "110": {
+          "": "You found a slab of shaped stone in a chest. It was shaped like a keystone, and you felt like you knew where it belonged. It mentally projected directions for you."
+        },
+        "111": {
+          "": "You found a silver mirror in a chest. Unlike most mirrors, this one didn't reflect you - it showed an image of your group walking through the wilderness to a cave full of treasure."
+        },
+        "112": {
+          "": "Inside a treasure chest, deep within a terrifying dungeon full of dangerous monsters, you found an adorable wolf cub, just peacefully sleeping. And alive, somehow. Locked in a chest. Maybe this sounds odd or improbable, but puppies are awesome, so why ask too many questions? You took it back to Frosthaven with you."
+        },
+        "113": {
+          "": "While traveling, you found yourself enveloped in thick fog. When it cleared, you found yourself in a lush forest, where it wasn't winter at all, full of forest animals and pollen. It felt like it was trying to keep you away from something. It's hard to fool you, though, so you forced your way past the illusions and found a lush grotto. You decided to investigate (maybe right away, or maybe you decided you'd come back later)."
+        },
+        "114": {
+          "4": "Frosthaven's resident Tinkerer, <strong>%ui.tooltip:data.scenario.recap.fh.character.pinter-droman%</strong>, thinks there's a new opportunity to create a pass through the Copperneck Mountains after a recent landslide. It could save several days on each journey. Pinter has created some bombs to help clear the remaining rubble, but the local wildlife hasn't felt kindly towards this course of action. He's asked you to put some explosives in certain locations there, since unlike his normal workers, you can protect yourselves."
+        },
+        "115": {
+          "114": "That went about as well as could be expected when dynamite and polar bears mix, but you were victorious and turned the site back over to Pinter.<br>A few weeks later, he needed more help on the project. Part of the road passes beneath a cliff; the work crew installed pylons to keep it held up. However, some Algox bandits - a clan called the Horns of Ruin - aren't too pleased with this new construction. Pinter asked you to go protect the pylons, in advance of the attack."
+        },
+        "116": {
+          "115": "Once that was done, Pinter and his crew were able to complete the road. <strong>%ui.tooltip:data.scenario.recap.fh.character.mayor-satha%</strong> asked some local merchants to do a test run on this new shortcut, and asked you to guard the first caravans going south."
+        },
+        "117": {
+          "": "After some time away from Frosthaven, your friendly Vermling trapper returned. They settled down in the Whitefire Woods, but polar bears have been driving away all the smaller animals. Other local Vermlings were overhunting the bears, pushing them from their normal habitat. Your old friend asked you to help relocate the bears to a better location."
+        },
+        "118": {
+          "": "The Boneshaper returned and surprised you one day. They've been seeking energy from new planes of existence - and found a strange energy much closer to home, emanating from somewhere near Frosthaven."
+        },
+        "119": {
+          "": "Your old friend found, in their studies, a way to perhaps increase the power of their infusions. It seems to be related to strange plants growing in the Radiant Forest. They hauled you along for an adventure, searching for these materials."
+        },
+        "120": {
+          "": "Some force has been toying with the minds of Frosthaven's residents, including some guards - one of whom stabbed another. <strong>%ui.tooltip:data.scenario.recap.fh.character.captain-olmstead%</strong> reported that this has been happening a lot this week. He's pretty sure something has set itself up in an abandoned cabin. Whatever it was then tried to make you disembowel yourselves. You figured you should check this out."
+        },
+        "121": {
+          "120": "Some of the guards had fallen under the influence of the cabin's inhabitant - a group of Vermlings led by a Mindthief. She escaped - and you set to destroying an emitter device she'd been working on. You asked for <strong>%ui.tooltip:data.scenario.recap.fh.character.captain-olmstead%</strong>'s help in tracking down the Mindthief, and he introduced you to his friend, a Valrath tracker and cartographer named Kefra.<br>It took months, but Kefra returned with news. She'd found evidence of the mindthief - in an old burial mound called the Black Barrow, on the outskirts of Gloomhaven."
+        },
+        "122": {
+          "": "In your travels, you found an elderly Quatryl tending some delicious-smelling peppers. She called these \"firepeppers\" - and told you a tale of a beast called the Hungry Maw, which lives beneath the Copperneck Mountains. Apparently, it eats entire villages, but can only be sated by a Firepepper Stew. She asked if you were up for a challenge."
+        },
+        "123": {
+          "": "You met your old companion on the road, carving runes into the air. It said there was a \"massive creature, so full of pain and suffering\" coming close to their portal. The conduit worked some magics to bring that beast to them, so they could feast on it. You weren't really down, but they didn't give you much choice. When they finished creating a portal, an unbelievably titanic beast bore down upon you.<br>The being turned out not to be the source of the pain, however - it was the world it had come through, and now it was in yours. Time to stop it."
+        },
+        "124": {
+          "": "You met versions of yourselves from the future, on the road. They passed you an amulet, and asked you to heal a fracture in time. The amulet drew you towards a giant field of ice; it could simply teleport you there, whenever you were ready.<br>(Aside - It would sure be weird if you had a completely different party from when you got this, wouldn't it? Good thing that never happens.)"
+        },
+        "125": {
+          "124": "The amulet pulled you into an alien landscape of crystalline trees. You found one, much larger than the others, and entered a cave at its base. Somehow, it flung you perhaps thousands of years back in time. This created a reaction in the world around you, and time started speeding up around you to bring you back - with the crystalline roots threatening you all around.<br>You found a device which accepted your amulet as a key of sorts. One side of the amulet started glowing green; perhaps one of the two fractures was healed? It drew you onwards towards the next step in your quest."
+        },
+        "126": {
+          "": "A merchant named Joseph greeted you and told you all of his assistants died, and all of his merchandise was just sitting in the icy wastes. He asked your help to retrieve it. A few weeks after you did, he opened up an \"ice-cream\" stand in Frosthaven; you decided to check it out."
+        },
+        "127": {
+          "": "A derelict ship came, apparently on its own, to Frosthaven's harbor. It was totally unoccupied, but the last page of the Captain's Log held only two words - \"BURN IT.\" The crew may have tried to do this before their disappearance, because the decks are covered in lamp oil. The manifest showed eight crates of unknown cargo, bound for White Oak - but you only found one, bolted to the deck and sealed with tar.<br>You took the captain's advice and burned the ship.<br>Some time later, a Valrath confronted you about this; it was apparently his ship. He told you another ship was coming in with more cargo to make up for it, and enlisted you to unload it whenever it arrived, just stacking the crates by the docks.<br>A few weeks later, the rest of the crates arrived at Frosthaven - this time, on a ship crewed by ice wraiths."
+        },
+        "128": {
+          "": "You found two brothers, Nits and Narb, drunk on the side of the road one summer day. They were attacking both each other and the snow - possibly hallucinating. You tried to help - maybe successfully - and then you decided to do a Matthew G. Somers scenario."
+        },
+        "129": {
+          "128": "Later, you saw the two in the Crater; they greeted you warmly and drunkenly, introducing you to a nobleman named Derrick Windemere. They started boasting to him of your (fictional) accomplishments, and then a whole lot of nonsense ensued.<br>Derrick was impressed, though, and said he might have a job for you later.<br>Sure enough, a few weeks later, he did. He showed you a pouch of sun agates - rare and beautiful gemstones. Apparently they are very popular with the Radiant Order, zealous worshippers of the Great Oak. Derrick found a source nearby, being mined by Algox, and suggested taking the mine by force. First, however, he asked you to capture a whole sled full of them, by laying an ambush."
+        },
+        "130": {
+          "129": "With the assistance of some mercenaries, you captured the sled and salvaged what sun agates you could - packing them away in insulated containers. You set off for Frosthaven."
+        },
+        "131": {
+          "": "You found a young, dancing Lurker, staring at the ocean. They filled your mind with visions of an icy peninsula. You may or may not have made contact - but you did find the location the Lurker was projecting to you."
+        },
+        "132": {
+          "": "An old man named Mulbrynn introduced himself in the Crater, and offered to tell you a legend for a drink. He told you about another group of adventurers, who found a \"dark and powerful\" idol that compelled them to go high up into the Imperial Mountains, promising them it would fulfill their dreams. They never returned. He handed you a map to the place they were heading."
+        },
+        "133": {
+          "132": "When you got near, you were compelled to jump down a crack in the mountain. In an underground passage, you found a pedestal topped by a feline idol, radiating dark power. You grabbed it; it demanded to be put back, but you couldn't. The place started collapsing, and you decided it was time to escape.<br>You got through the doors before your room collapsed - and saw the darkness had cleared from the idol. Before you could go any further, you were met by Mulbrynn, who appeared from the shadows. He demanded \"his\" idol from you."
+        },
+        "134": {
+          "": "<strong>%ui.tooltip:data.scenario.recap.fh.character.eddica%</strong>, the Valrath Librarian, has been researching certain magic tomes, written by the Savvas spellcaster Belara. She thinks she's found the location of the Tome of Conflict. There's a tower referenced in older texts, said to be in the Radiant Forest - but it's not on any newer surveys. She thinks this might be where the Tome could be found."
+        },
+        "135": {
+          "": "You located all four of the tomes, and noticed some weird markings. You showed them to <strong>%ui.tooltip:data.scenario.recap.fh.character.eddica%</strong>, who went through all four at once, finding hidden links, meanings, and secrets.<br>She filled you in on the Tomes' background. The power Belara unlocked turned it to evil. Such was its might that the Orchid High Council stepped in; they imprisoned Belara and scattered the tomes to make sure Belara could never recover all of them. The Council sealed the Savvas away … but Eddica is pretty sure she's figured out the location of its prison. It seems like a bad idea to go there... but..."
+        },
+        "136": {
+          "": "<strong>%ui.tooltip:data.scenario.recap.fh.character.dinah-snapclaw%</strong>, the Vermling tavern-keeper at the Boiled Crab, has told you tales of a notorious pirate, Barty Half-Ear. She's had you hunting down ancient coins - like the one she wears. If you find all of them, they're supposed to lead to a huge treasure hoard.<br>After bringing her one of the coins, she told you of the Pirate Queen's Haul, a huge treasure she and Barty were seeking together before he betrayed her. You need four coins to find it; she has one, he has another, you just found a third, and the final one is still missing.<br>She wants both revenge and the treasure, so gave you the location of Barty's hideout. She's pretty sure that's where he's stored his coin. Bring her two more coins, and you'll all be rich, together."
+        },
+        "137": {
+          "136": "Barty's hideout was at the end of an eel-infested subterranean river. His coin was, indeed, there - along with quite a bit of treasure. With Dinah's coin, Barty's, and the other two you found during your explorations, you had all the elements you needed.<br><strong>%ui.tooltip:data.scenario.recap.fh.character.dinah-snapclaw%</strong> brought you to a cave not all too far from Frosthaven itself. She told you more about the Pirate Queen - a Quatryl who'd apparently tried using automatons for her crew. The remaining living ones didn't like this much, so they mutinied. They thought they had her trapped, but she just sealed herself and her robots away.<br>The pirates marked down the location of her grave, and sealed that information in a cave, behind a lock that could only be opened by four specific coins. You figured out the proper orientation, and Dinah retrieved an ancient scroll from the cavern beyond. The Pirate Queen's Haul was just a short boat trip away."
+        },
+        "character": {
+          "barduu": {
+            "": "Barduu",
+            "tooltip": "An Algox emissary.<br>First appearance: %game.scenarioNumber:28%"
+          },
+          "chief-elland": {
+            "": "Chief Elland",
+            "tooltip": "An Algox Chief of the Icespeakers.<br>First appearance: %game.scenarioNumber:4% %game.section:15.2%"
+          },
+          "crain-tallengyr": {
+            "": "Crain Tallengyr",
+            "tooltip": "A Quatryl academic you rescued from the Unfettered.<br>First appearance: %game.scenarioNumber:25% %game.section:16.1% or %game.scenarioNumber:26% %game.section:24.1%"
+          },
+          "denpang": {
+            "": "Denpang",
+            "tooltip": "An angry young Algox urging war.<br>First appearance: %game.scenarioNumber:18% %game.section:13.1%"
+          },
+          "captain-doghogger": {
+            "": "Captain Doghogger",
+            "tooltip": "The captain of Frosthaven's ship."
+          },
+          "dinah-snapclaw": {
+            "": "Dinah Snapclaw",
+            "tooltip": "A Vermling tavern-keeper."
+          },
+          "eddica": {
+            "": "Eddica",
+            "tooltip": "A Valrath librarian."
+          },
+          "eros": {
+            "": "Eros",
+            "tooltip": "Frosthaven's Savvas playwright."
+          },
+          "geryuu": {
+            "": "Geryuu",
+            "tooltip": "The Algox god, worshipped by both Snowspeakers and Icespeakers - but the means of this worship is at the root of a religious schism among the Algox."
+          },
+          "glint": {
+            "": "Glint",
+            "tooltip": "Frosthaven's Inox record-keeper."
+          },
+          "gurndel": {
+            "": "Gurndel",
+            "tooltip": "An Algox emissary.<br>First appearance: %game.scenarioNumber:28%"
+          },
+          "lanprul": {
+            "": "Lanprul",
+            "tooltip": "An Algox Priest of the Snowspeakers.<br>First appearance: %game.scenarioNumber:2% %game.section:77.3%"
+          },
+          "lihrey": {
+            "": "Lihrey",
+            "tooltip": "A Valrath artificer.<br>First appearance: %game.scenarioNumber:71% %game.section:121.3%"
+          },
+          "listerius": {
+            "": "Listerius",
+            "tooltip": "A Savvas botanist.<br>First appearance: %game.scenarioNumber:69%"
+          },
+          "torfi-logren": {
+            "": "Torfi Logren",
+            "tooltip": "Quatryl researcher; the author of the Puzzle Book."
+          },
+          "marogh": {
+            "": "Mar'ogh",
+            "tooltip": "An ancient oracle in the Whitefire Woods."
+          },
+          "captain-olmstead": {
+            "": "Captain Olmstead",
+            "tooltip": "Frosthaven's Captain of the Guard."
+          },
+          "pinter-droman": {
+            "": "Pinter Droman",
+            "tooltip": "Frosthaven's resident Tinkerer."
+          },
+          "putargal": {
+            "": "Putargal",
+            "tooltip": "An old Algox woman, urging war.<br>First appearance: %game.scenarioNumber:19% %game.section:58.1%"
+          },
+          "mayor-satha": {
+            "": "Mayor Satha",
+            "tooltip": "Human Mayor of Frosthaven; 'got' the job after everyone above her died.<br>First appearance: %game.section:9.1%"
+          },
+          "sun-in-shallows": {
+            "": "Sun in Shallows",
+            "tooltip": "A Lurker who requested your aid.<br>First appearance: %game.scenarioNumber:4% %game.section:4.1%"
+          },
+          "terra": {
+            "": "Terra",
+            "tooltip": "An Orchid who offered to help you and Crain.<br>First appearance: %game.scenarioNumber:61% %game.section:67.1%"
+          }
+        }
+      }
+    }
+  },
+  "summon": {
+    "animated-claymore": "Animated Claymore",
+    "arcing-generator": "Arcing Generator",
+    "armored-tank": "Armored Tank",
+    "banner-of-courage": "Banner of Courage",
+    "banner-of-doom": "Banner of Doom",
+    "banner-of-hope": "Banner of Hope",
+    "banner-of-strength": "Banner of Strength",
+    "banner-of-valor": "Banner of Valor",
+    "bombardier": "Bombardier",
+    "bone-horde": "Bone Horde",
+    "dampening-unit": "Dampening Unit",
+    "defense-grid": "Defense Grid",
+    "flesh-bomb": "Flesh Bomb",
+    "flesh-fiend": "Flesh Fiend",
+    "jackal-mech": "Jackal Mech",
+    "leaper": "Leaper",
+    "longbowman": "Longbowman",
+    "machine-bolter": "Machine Bolter",
+    "negative-trap": "Negative Trap",
+    "polar-cat": "Polar Cat",
+    "positive-trap": "Positive Trap",
+    "raging-corpse": "Raging Corpse",
+    "reinforcement": "Reinforcement",
+    "repair-drone": "Repair Drone",
+    "shadow-beast": "Shadow Beast",
+    "shadow-horror": "Shadow Horror",
+    "shaggy-lure": "Shaggy Lure",
+    "shambling-skeleton": "Shambling Skeleton",
+    "shield-spider": "Shield Spider",
+    "skeleton-sorcerer": "Skeleton Sorcerer",
+    "sledge-driver": "Sledge Driver",
+    "sniper-turret": "Sniper Turret",
+    "snow-fox": "Snow Fox",
+    "spiritbound-falchion": "Spiritbound Falchion",
+    "stitched-atrocity": "Stitched Atrocity",
+    "sword-propeller": "Sword Propeller",
+    "torch-bearer": "Torch Bearer",
+    "toxin-distributor": "Toxin Distributor",
+    "trained-falcon": "Trained Falcon",
+    "trapping-unit": "Trapping Unit",
+    "white-owl": "White Owl",
+    "wraith": "Wraith"
+  },
+  "treasures": {
+    "fh": {
+      "12": "You find the remains of Camilla and her paintings of a majestic horned creature.",
+      "51": "Read %data.section:78.1%",
+      "54": "Treasure chest? There was no treasure chest there Maybe you should slow down on the drink.",
+      "57": "What's this? An empty chest with a lead trapdoor at the bottom You make note of the location so you can return with Gem's help later.",
+      "62": "gain Mechanical Cube blueprint %game.itemFh.82% when you find the other half of this blueprint."
+    }
+  },
+  "trials": {
+    "fh": {
+      "348": {
+        "": "Weakness",
+        "text": "At the start of each scenario, revert your attack modifier deck to its starting state without perks, then remove all positive modifiers (including %game.attackmodifier.double%).<br>You have passed this trial when you complete a scenario.<br>(Revert your deck back to its proper state when passed.)"
+      },
+      "349": {
+        "": "Strategy",
+        "text": "At the start of each scenario, do not discard any battle goals. (If you draw two mutually exclusive battle goals, discard one and draw a replacement.)<br>You have passed this trial when you complete a scenario and achieve all battle goals you were dealt."
+      },
+      "350": {
+        "": "Manipulation",
+        "text": "Convince the party to make event card choices according to the following agenda:<br>%game.eventCheckbox:A% %game.eventCheckbox:B% %game.eventCheckbox:B% %game.eventCheckbox:A%<br>Whe the party makes a choice that matches the leftmost unchecked box, check the box.<br>You have passed this trial when all boxes are checked."
+      },
+      "351": {
+        "": "Poverty",
+        "text": "During each scenario, whenever an ally loots a loot token, suffer %game.damage:L/3% (rounded up).<br>You have passed this trial when you complete a scenario."
+      },
+      "352": {
+        "": "Censorship",
+        "text": "During each scenario you may not say the words: \"Attack\", \"Take\", or \"Damage\". Whenever you do, suffer %game.damage:L/2% (rounded up).<br>You have passed this trial when you complete a scenario."
+      },
+      "353": {
+        "": "Order",
+        "text": "During each scenario, all of your attack abilities must target the lowest-numbered standee on the map.<br>You have passed this trial when you complete a scenario."
+      },
+      "354": {
+        "": "Prediction",
+        "text": "At the start of each scenario, predict the number of rounds needed to complete the scenario by placing that number of damage tokens in front of you.<br>You have passed this trial when you complete a scenario in the predicted number of rounds or one fewer than the predicted number of rounds."
+      },
+      "355": {
+        "": "Inquisition",
+        "text": "During any scenario, publicly guess another character's battle goal (the name or effect) prior to its reveal. You may not guess more than once per character per scenario.<br>You have passed this trial when you correctly guess a battle goal."
+      },
+      "356": {
+        "": "Trials",
+        "text": "During each scenario, draw one additional battle goal at the end of each round in which you suffered damage. Treat the conditions for each newly-drawn battle goal as though the scenario is just starting. Gain checkmarks for only one completed battle goal each scenario.<br>You have passed this trail when you complete a scenario and achieve at least half your battle goals."
+      },
+      "357": {
+        "": "Deceit",
+        "text": "Complete a scenario during which your character becomes exhausted.<br>You have passed this trial when, before starting the next scenario, you convince another player that your trial is impossible and you should be permitted to reveal it."
+      },
+      "358": {
+        "": "Expression",
+        "text": "At the start of each scenario select one noun. If your selected noun is not spoken aloud by another player during each round, suffer %game.damage:L/2% (rounded up) at the end of the round. The selected noun may not be \"Card\", \"Attack\", \"Damage\", \"Door\", \"Monster\", \"Hex\", or \"Initiative\".<br>You have passed this Trial when you complete a scenario."
+      },
+      "359": {
+        "": "Patience",
+        "text": "You have passed this trial when the trials deck is empty and you are the last character holding an unfinished trial."
+      },
+      "360": {
+        "": "Victory",
+        "text": "At the start of each scenario, instead of characters drawing battle goals normally. you draw C+1 two-check battle goals and assign one to each character.<br>You have passed this trial when you complete a scenario and all characters complete their battle goals."
+      }
+    }
+  }
+}

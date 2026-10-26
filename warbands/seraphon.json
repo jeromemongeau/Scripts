@@ -1,0 +1,190 @@
+{
+  "warband": "Seraphon",
+  "slug": "seraphon",
+  "cards": [
+    {
+      "name": "Nimble Retreat",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if they are within 1\" of an enemy fighter. This fighter makes a bonus disengage action.",
+      "icons": [
+        "table_2_icon_0.png",
+        "table_2_icon_1.png"
+      ]
+    },
+    {
+      "name": "Voracious Appetite",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 1\" of this fighter and roll a number of dice equal to the value of this ability. For each roll of 4+, allocate 1 damage point to that fighter.",
+      "icons": [
+        "table_2_icon_2.png",
+        "table_2_icon_3.png"
+      ]
+    },
+    {
+      "name": "Hunting Pack",
+      "type": "[Double]",
+      "body": "Pick a visible friendly fighter with the Beast (Beast ) runemark within 2\" of this fighter. That fighter makes a bonus attack action.",
+      "icons": [
+        "table_2_icon_4.png",
+        "table_2_icon_5.png"
+      ]
+    },
+    {
+      "name": "Brutal Blows",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if they are within 1\" of 2 or more enemy fighters. Add half the value of this ability (rounding up) to the Attacks characteristic of the next melee attack action made by this fighter.",
+      "icons": [
+        "table_2_icon_6.png",
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Spawn of Sotek",
+      "type": "[Double]",
+      "body": "Add 2 to the Attacks characteristic of melee attack actions made by this fighter this activation while 1 or more endangered friendly fighters are within 6\" of them. A friendly fighter is endangered if it has the Minion (Minion) runemark and is: within 1\" of 1 or more enemy fighters and/or has 1 or more damage points allocated to them.",
+      "icons": [
+        "table_2_icon_8.png",
+        "table_2_icon_9.png"
+      ]
+    },
+    {
+      "name": "Raptadon Tactics",
+      "type": "[Double]",
+      "body": "If this fighter has a weapon with the Ranged Weapon (Ranged) runemark on their fighter profile, this fighter makes a bonus move action of a number of inches equal to the value of this ability. Otherwise, add 2 to the Attacks characteristic of this fighter's melee attack actions until the end of their activation.",
+      "icons": [
+        "table_2_icon_10.png",
+        "table_2_icon_11.png",
+        "table_2_icon_12.png"
+      ]
+    },
+    {
+      "name": "Meteoric Barrage",
+      "type": "[Triple]",
+      "body": "Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points to that fighter equal to the value of this ability.",
+      "icons": [
+        "table_2_icon_13.png",
+        "table_2_icon_14.png"
+      ]
+    },
+    {
+      "name": "Tearing Bite",
+      "type": "[Triple]",
+      "body": "Add the value of this ability to the damage points allocated by each hit and critical hit from the next melee attack action made by this fighter in this activation.",
+      "icons": [
+        "table_2_icon_15.png",
+        "table_2_icon_16.png"
+      ]
+    },
+    {
+      "name": "Predatory Leap",
+      "type": "[Triple]",
+      "body": "This fighter makes a bonus move action up to 3\" and can fly as part of that move action. After this fighter finishes that move, you can pick a visible enemy fighter within 1\" of this fighter. If you do so, allocate a number of damage points equal to half the value of this ability (rounding up) to that fighter.",
+      "icons": [
+        "table_2_icon_17.png",
+        "table_2_icon_18.png",
+        "table_2_icon_19.png"
+      ]
+    },
+    {
+      "name": "Wrath of the Old Ones",
+      "type": "[Quad]",
+      "body": "Until the end of the battle round, add half the value of this ability (rounding up) to the Attacks and Strength characteristics of melee attack actions made by this fighter.",
+      "icons": [
+        "table_2_icon_20.png"
+      ]
+    },
+    {
+      "name": "Tide of Serpents",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 8\" of this fighter and roll a number of dice equal to the value of this ability. For each roll of 4-5, allocate 1 damage point to that fighter. For each roll of 6, allocate 3 damage points to that fighter.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Cold-blooded Commander",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. This fighter makes a bonus move action or a bonus attack action.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png"
+      ]
+    },
+    {
+      "name": "Lead from On High",
+      "type": "[Double]",
+      "body": "Add 3 to this fighter's Move characteristic for their next move action in this activation.",
+      "icons": [
+        "table_3_icon_5.png",
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Lords of Space and Time",
+      "type": "[Triple]",
+      "body": "Pick another friendly fighter with the Seraphon (Seraphon) faction runemark that is within 12\" of this fighter. Remove that fighter from the battlefield, then set that fighter up on a platform or the battlefield floor, wholly within a number of inches of this fighter equal to the value of this ability.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Revivifying Energies",
+      "type": "[Quad]",
+      "body": "Remove a number of damage points up to the value of this ability allocated to each friendly fighter within 6\" of this fighter.",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Chameleon Ambush",
+      "type": "[Double]",
+      "body": "This fighter can use this abilit only if there are no visible enemy fighters within 12\" of this fighter. This fighter can make a bonus move action.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png"
+      ]
+    },
+    {
+      "name": "Imbue With Azyrite Energy",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, add 1 to the Move and Toughness characteristics of friendly fighters while they are within 9\" of this fighter.",
+      "icons": [
+        "table_4_icon_2.png",
+        "table_4_icon_3.png"
+      ]
+    },
+    {
+      "name": "Sotek’s Venomites",
+      "type": "[Double]",
+      "body": "If no enemy fighter has a Sotek’s Venomites token, pick a visible enemy fighter within 6\" of this fighter and give them a Sotek’s Venomites token for the rest of the battle. While that enemy fighter has that token, if a melee attack action that targets that enemy fighter scores any critical hits, allocate D3 damage points to that enemy fighter. If a fighter with a Sotek’s Venomites token is removed from the battlefield, remove that Sotek’s Venomites from the battlefield.",
+      "icons": [
+        "table_5_icon_0.png"
+      ]
+    },
+    {
+      "name": "Dedicated Guardian",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, friendly fighters with the Hero (Hero) runemark and the Jaws of Itzl (Jaw's of Itzl) runemark cannot be targeted while they are within 1\" of this fighter.",
+      "icons": [
+        "table_5_icon_1.png",
+        "table_5_icon_2.png"
+      ]
+    },
+    {
+      "name": "Sunblooded Quickening",
+      "type": "[Quad]",
+      "body": "Until the start of this fighter’s next activation, add 3 to the Move characteristic of visible friendly fighters with the Seraphon (Seraphon) runemark that do not have the Mount (Mount) or Fly (Fly) runemarks and that start their activation within 6\" of this fighter.",
+      "icons": [
+        "table_5_icon_3.png",
+        "table_5_icon_4.png"
+      ]
+    }
+  ]
+}

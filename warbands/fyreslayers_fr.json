@@ -1,0 +1,134 @@
+{
+  "warband": "Fyreslayers",
+  "slug": "fyreslayers",
+  "cards": [
+    {
+      "name": "Hache de lancer en acier de feu",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi visible à 6\" ou moins de ce combattant et lancez 2 dés. Pour chaque résultat de 4-5, infligez 1 point de dégâts à ce combattant. Pour chaque résultat de 6, infligez un nombre de points de dégâts à ce combattant égal à la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Enfermer dans la roche en fusion",
+      "type": "[Double]",
+      "body": "La prochaine fois que ce combattant effectue une action d'attaque lors de cette activation, soustrayez la moitié de la valeur de cette habileté (arrondie au supérieur) à la caractéristique de Mouvement du combattant ciblé (jusqu'à un minimum de 1) jusqu'à la fin du round de bataille.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Zèle implacable",
+      "type": "[Double]",
+      "body": "Ajoutez 3 à la caractéristique de Mouvement de la prochaine action de déplacement effectuée par ce combattant lors de cette activation.",
+      "icons": [
+        "table_2_icon_3.png"
+      ]
+    },
+    {
+      "name": "Devoir jusqu'à la mort",
+      "type": "[Triple]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il a 5 ou plus points de dégâts qui lui sont infligés. Ce combattant effectue une action de déplacement supplémentaire. Ensuite, il peut effectuer une action d'attaque supplémentaire.",
+      "icons": [
+        "table_2_icon_4.png",
+        "table_2_icon_5.png"
+      ]
+    },
+    {
+      "name": "Charge au bouclier-fronde",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, la prochaine fois que ce combattant termine une action de déplacement à 1\" ou moins d'un combattant ennemi, choisissez un combattant ennemi visible à 1\" ou moins de ce combattant. Infligez un nombre de points de dégâts à ce combattant égal à la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_6.png",
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Déchaîner la furie runique",
+      "type": "[Quad]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, ajoutez la valeur de cette habileté à la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par ce combattant.",
+      "icons": [
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Appel du volcan",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi visible sur le sol du champ de bataille à 12\" ou moins de ce combattant et lancez un nombre de dés égal à la valeur de cette habileté. Pour chaque résultat de 4-5, infligez 1 point de dégâts à ce combattant. Pour chaque résultat de 6, infligez 2 points de dégâts à ce combattant.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Renforcement runique",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié visible à 3\" ou moins de ce combattant. Jusqu'à la fin du round de bataille, ajoutez la valeur de cette habileté à la caractéristique de Force de la prochaine action d'attaque de mêlée effectuée par ce combattant.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Chef de loge",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique de Force des actions d'attaque de mêlée effectuées par les combattants alliés visibles tant qu'ils sont à 6\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png",
+        "table_3_icon_8.png"
+      ]
+    },
+    {
+      "name": "Honorons nos serments",
+      "type": "[Triple]",
+      "body": "Un combattant ne peut utiliser cette habileté que si un combattant ennemi a été mis hors de combat par une action d'attaque qu'il a effectuée lors de cette activation. Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par les combattants alliés visibles tant qu'ils sont à 6\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Icône de Grimnir",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez la moitié de la valeur de cette habileté (arrondie au supérieur) à la caractéristique de Robustesse des combattants alliés tant qu'ils sont à 3\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Brasier de la loge",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant ennemi visible à 3\" ou moins de ce combattant et lancez 6 dés. Pour chaque résultat de 4+, infligez 1 point de dégâts à ce combattant. Si ce combattant a une caractéristique de Blessures de 25 ou plus, pour chaque résultat de 3+, infligez un nombre de points de dégâts à ce combattant égal à la moitié de la valeur de cette habileté (arrondie au supérieur) à la place.",
+      "icons": [
+        "table_3_icon_14.png",
+        "table_3_icon_15.png"
+      ]
+    },
+    {
+      "name": "Furie guerrière",
+      "type": "[Quad]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez la valeur de cette habileté à la caractéristique de Mouvement de ce combattant. De plus, ce combattant effectue une action de déplacement supplémentaire. Ensuite, il peut effectuer une action d'attaque supplémentaire.",
+      "icons": [
+        "table_3_icon_16.png",
+        "table_3_icon_17.png",
+        "table_3_icon_18.png"
+      ]
+    },
+    {
+      "name": "Les élus de la parenté",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il est à 6\" ou moins d'un Fjul-Grimnir allié visible. Jusqu'à la fin de l'activation de ce combattant, ajoutez 2 à la caractéristique d'Attaques des actions d'attaque effectuées par ce combattant qui ont la runemarque Hache (Axe).",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png"
+      ]
+    }
+  ]
+}

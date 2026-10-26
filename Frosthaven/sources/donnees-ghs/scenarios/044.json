@@ -1,0 +1,90 @@
+{
+  "index": "44",
+  "name": "Nerve Center",
+  "flowChartGroup": "unfettered",
+  "coordinates": {
+    "x": 2027.25,
+    "y": 1335,
+    "width": 107,
+    "height": 76,
+    "gridLocation": "B10"
+  },
+  "edition": "fh",
+  "complexity": 2,
+  "eventType": "road",
+  "recaps": [
+    {
+      "type": "scenario",
+      "value": "36"
+    },
+    {
+      "type": "scenario",
+      "value": "37"
+    }
+  ],
+  "unlocks": [
+    "58",
+    "59"
+  ],
+  "forcedLinks": [
+    "58",
+    "59"
+  ],
+  "rewards": {
+    "gold": 5,
+    "chooseLocation": [
+      "58",
+      "59"
+    ],
+    "itemBlueprints": [
+      "73"
+    ]
+  },
+  "monsters": [
+    "flaming-bladespinner"
+  ],
+  "objectives": [
+    {
+      "name": "Metal Cabinet",
+      "health": "[Math.ceil(Cx(L+3)/2)]",
+      "actions": [
+        {
+          "type": "custom",
+          "value": "%data.scenario.rules.fh.44%"
+        }
+      ]
+    }
+  ],
+  "lootDeckConfig": {
+    "money": 8,
+    "lumber": 2,
+    "metal": 4,
+    "rockroot": 1,
+    "arrowvine": 2,
+    "random_item": 1
+  },
+  "rooms": [
+    {
+      "roomNumber": 1,
+      "initial": true,
+      "monster": [
+        {
+          "name": "flaming-bladespinner",
+          "type": "normal"
+        },
+        {
+          "name": "flaming-bladespinner",
+          "type": "normal"
+        },
+        {
+          "name": "flaming-bladespinner",
+          "player3": "normal",
+          "player4": "elite"
+        }
+      ],
+      "objectives": [
+        1
+      ]
+    }
+  ]
+}

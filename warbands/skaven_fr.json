@@ -1,0 +1,263 @@
+{
+  "warband": "Skaven",
+  "slug": "skaven",
+  "cards": [
+    {
+      "name": "Fuite Précipitée",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il est à 3\" ou moins d'un combattant ennemi. Lancez un dé. Sur un résultat de 2+, ce combattant effectue une action de désengagement supplémentaire.",
+      "icons": [
+        "table_2_icon_0.png",
+        "table_2_icon_1.png"
+      ]
+    },
+    {
+      "name": "Coup de Fouet",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié visible avec la runemarque Beast (Beast) à 4\" ou moins de ce combattant. Ce combattant effectue une action d'attaque de mêlée supplémentaire.",
+      "icons": [
+        "table_2_icon_2.png",
+        "table_2_icon_3.png"
+      ]
+    },
+    {
+      "name": "Garde du Corps",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, les combattants alliés avec la runemarque Hero (Hero) ne peuvent pas être ciblés tant qu'ils sont à 1\" ou moins de ce combattant.",
+      "icons": [
+        "table_2_icon_4.png",
+        "table_2_icon_5.png"
+      ]
+    },
+    {
+      "name": "Furie Malepierre Déchaînée",
+      "type": "[Double]",
+      "body": "Ce combattant effectue une action d'attaque supplémentaire. À la fin de l'activation de ce combattant, infligez un nombre de points de dégâts à ce combattant égal au nombre de points de dégâts infligés à ce combattant.",
+      "icons": [
+        "table_2_icon_6.png",
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Charge Écrasante",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, la prochaine fois que ce combattant termine une action de déplacement à 1\" ou moins d'un combattant ennemi, choisissez un combattant ennemi visible à 1\" ou moins de ce combattant. Infligez un nombre de points de dégâts à ce combattant égal à la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Fumées Empoisonnées",
+      "type": "[Triple]",
+      "body": "Lancez un dé pour chaque combattant ennemi visible à 3\" ou moins de ce combattant. Sur un résultat de 3+, infligez un nombre de points de dégâts égal à la moitié de la valeur de cette habileté (arrondi au supérieur) à ce combattant.",
+      "icons": [
+        "table_2_icon_11.png",
+        "table_2_icon_12.png"
+      ]
+    },
+    {
+      "name": "Décharger la Cartouche d'Étincelles de Malepierre",
+      "type": "[Quad]",
+      "body": "Ce combattant effectue une action d'attaque supplémentaire. De plus, ajoutez la moitié de la valeur de cette habileté (arrondi au supérieur) aux points de dégâts infligés aux combattants ennemis par chaque touche et coup critique de cette action d'attaque.",
+      "icons": [
+        "table_2_icon_13.png",
+        "table_2_icon_14.png"
+      ]
+    },
+    {
+      "name": "Consommer un Jeton de Malepierre",
+      "type": "[Double]",
+      "body": "Lancez un nombre de dés égal à la valeur de cette habileté. Pour chaque résultat de 1, infligez 1 point de dégâts à ce combattant. Pour chaque résultat de 4+, ajoutez 1 aux points de dégâts infligés aux combattants ennemis par chaque touche ou coup critique de la prochaine action d'attaque à distance effectuée par ce combattant lors de cette activation.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Éclair Malepierre",
+      "type": "[Double]",
+      "body": "Choisissez un nombre de combattants ennemis jusqu'à la valeur de cette habileté. Le premier combattant choisi doit être à 6\" ou moins de ce combattant et visible par celui-ci, et chaque combattant suivant choisi doit être à 3\" ou moins d'un combattant déjà choisi et visible par celui-ci. Le même combattant ne peut pas être choisi plus d'une fois. Infligez 1 point de dégâts à chaque combattant choisi.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Rapiéçage de Chair",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié visible avec la runemarque Beast (Beast) à 4\" ou moins de ce combattant. Retirez un nombre de points de dégâts infligés à ce combattant jusqu'à la moitié de la valeur de cette habileté (arrondi au supérieur).",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png",
+        "table_3_icon_8.png"
+      ]
+    },
+    {
+      "name": "Mort en Mouvement",
+      "type": "[Triple]",
+      "body": "Ce combattant effectue une action de déplacement supplémentaire ou une action de désengagement supplémentaire. De plus, jusqu'à la fin de l'activation de ce combattant, ajoutez 1 aux points de dégâts infligés aux combattants ennemis par chaque coup critique des actions d'attaque effectuées par ce combattant.",
+      "icons": [
+        "table_3_icon_9.png",
+        "table_3_icon_10.png",
+        "table_3_icon_11.png"
+      ]
+    },
+    {
+      "name": "Diriger depuis l'Arrière",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par les combattants alliés visibles tant qu'ils sont à 6\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Réciter le Livre des Malheurs",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, les combattants ennemis ne peuvent pas utiliser d'habiletés tant qu'ils sont à 3\" ou moins de ce combattant.",
+      "icons": [
+        "table_3_icon_14.png",
+        "table_3_icon_15.png",
+        "table_3_icon_16.png"
+      ]
+    },
+    {
+      "name": "En Avant, Sbires !",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant allié visible avec la runemarque Skaven (Skaven) et qui n'a pas la runemarque Hero (Hero) ni Monster (Monster) entièrement à 6\" ou moins de ce combattant. Ce combattant peut effectuer une action d'attaque supplémentaire et une action de déplacement supplémentaire d'un nombre de pouces égal à la valeur de cette habileté. Si un combattant ennemi n'est pas mis hors de combat par les points de dégâts infligés par cette action d'attaque, ou si cette action de déplacement ne se termine pas à 1\" ou moins d'un combattant ennemi, infligez D6 points de dégâts à ce combattant allié. Note du concepteur : Ils sont punis pour leur incompétence !",
+      "icons": [
+        "table_3_icon_17.png",
+        "table_3_icon_18.png",
+        "table_3_icon_19.png"
+      ]
+    },
+    {
+      "name": "Viseur à Malepierre",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant ennemi visible à 18\" ou moins de ce combattant. Pour le reste de l'activation de ce combattant, soustrayez la valeur de cette habileté de la caractéristique de Robustesse de ce combattant ennemi (jusqu'à un minimum de 1). Si ce combattant ne s'est pas déplacé lors de cette activation et que la valeur de cette habileté est égale ou supérieure à la caractéristique de Robustesse non modifiée de ce combattant ennemi, comptez chaque touche obtenue lors de la prochaine action d'attaque à distance effectuée par ce combattant comme un coup critique à la place. Avant l'étape des Dégâts Totaux de chacune des actions d'attaque à distance de ce combattant lors de cette activation, ce combattant effectue une action de déplacement supplémentaire d'un nombre de pouces égal à la moitié de la valeur de cette habileté, directement en s'éloignant de la cible de cette attaque à distance et comme s'il sautait.",
+      "icons": [
+        "table_3_icon_20.png",
+        "table_3_icon_21.png",
+        "table_3_icon_22.png"
+      ]
+    },
+    {
+      "name": "Il y en a Toujours Plus",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant allié avec la runemarque Spiteclaw's Swarm (Spiteclaw's Swarm) et la runemarque Minion (Minion) qui a été mis hors de combat. Replacez ce combattant sur le champ de bataille entièrement à 3\" ou moins de ce combattant. Le combattant replacé sur le champ de bataille ne compte plus comme mis hors de combat. Retirez un nombre de points de dégâts infligés à ce combattant jusqu'à la valeur de cette habileté.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png",
+        "table_4_icon_2.png"
+      ]
+    },
+    {
+      "name": "Voie du Rat Furtif",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il est à 3\" ou moins d'un combattant ennemi. Lancez un dé. Sur un résultat de 2+, ce combattant peut effectuer une action de désengagement supplémentaire.",
+      "icons": [
+        "table_5_icon_0.png"
+      ]
+    },
+    {
+      "name": "Technique du Cobra Cracheur",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant ennemi à 6\" ou moins de ce combattant et lancez un nombre de dés égal à la valeur de cette habileté. Pour chaque résultat égal ou supérieur à la caractéristique de Robustesse de ce combattant ennemi, infligez 3 points de dégâts à ce combattant ennemi.",
+      "icons": [
+        "table_5_icon_1.png",
+        "table_5_icon_2.png"
+      ]
+    },
+    {
+      "name": "Voie de la Patte Cachée",
+      "type": "[Quad]",
+      "body": "Ce combattant peut effectuer une action de déplacement supplémentaire. Puis ce combattant peut effectuer une action d'attaque supplémentaire. Ajoutez X à la caractéristique d'Attaques de cette action d'attaque supplémentaire, où X est le nombre de combattants alliés avec la runemarque Skittershank's Clawpack () à 1\" ou moins de la cible.",
+      "icons": [
+        "table_5_icon_3.png",
+        "table_5_icon_4.png"
+      ]
+    },
+    {
+      "name": "Souiller la Terre",
+      "type": "[Double]",
+      "body": "Choisissez un objectif à 3\" ou moins de ce combattant ou un jeton de trésor à 3\" ou moins de ce combattant. Ce jeton de trésor peut être un jeton porté par un combattant si ce combattant est visible par ce combattant. Lancez un dé à la fin du round de bataille pour chaque combattant ennemi à 3\" ou moins de cet objectif ou jeton de trésor. Sur un résultat de 3+, infligez D3 points de dégâts au combattant pour lequel le dé est lancé. Le même objectif ou jeton de trésor ne peut pas être choisi plus d'une fois par round de bataille.",
+      "icons": [
+        "table_6_icon_0.png",
+        "table_6_icon_1.png"
+      ]
+    },
+    {
+      "name": "Apparence Répugnante",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, soustrayez 1 de la caractéristique d'Attaques (jusqu'à un minimum de 1) des actions d'attaque de mêlée effectuées par les combattants ennemis qui ciblent ce combattant.",
+      "icons": [
+        "table_6_icon_2.png"
+      ]
+    },
+    {
+      "name": "Citations Onctueuses",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant allié avec la runemarque Skabbik's Plaguepack (Skabbik's Plaguepack) qui est à 7\" ou moins de ce combattant. Ce combattant peut effectuer une action de déplacement supplémentaire ou une action d'attaque supplémentaire, puis le combattant que vous avez choisi peut effectuer la même action supplémentaire.",
+      "icons": [
+        "table_6_icon_3.png",
+        "table_6_icon_4.png"
+      ]
+    },
+    {
+      "name": "Manifestation d'une Grande Peste",
+      "type": "[Quad]",
+      "body": "Choisissez ce combattant, ou choisissez un nombre d'objectifs visibles par ce combattant égal à la moitié de la valeur de cette habileté (arrondi au supérieur). Infligez un nombre de points de dégâts égal à la valeur de cette habileté à tous les combattants ennemis à 3\" ou moins de ce combattant ou de ces objectifs.",
+      "icons": [
+        "table_6_icon_5.png",
+        "table_6_icon_6.png"
+      ]
+    },
+    {
+      "name": "Galerie-éclair",
+      "type": "[Double]",
+      "body": "Choisissez un point sur le sol du champ de bataille ou une plateforme à 9\" ou moins de ce combattant. Puis, retirez ce combattant du champ de bataille et placez-le à 1\" ou moins de ce point et à plus de 5\" de tous les combattants ennemis.",
+      "icons": [
+        "table_7_icon_0.png"
+      ]
+    },
+    {
+      "name": "Tic Tic Tic…",
+      "type": "[Double]",
+      "body": "Si votre Tik Tik est mis hors de combat et est inscrit sur votre liste de bande, placez un Tik Tik allié à 1\" ou moins de ce combattant. Ce Tik Tik ne peut pas se déplacer ce tour.",
+      "icons": [
+        "table_7_icon_1.png"
+      ]
+    },
+    {
+      "name": "Kaboum !",
+      "type": "[Double]",
+      "body": "Infligez D3 points de dégâts à chaque combattant ennemi à 3\" ou moins de ce combattant et gagnez 1 dé libre. Puis, retirez ce combattant du champ de bataille (ce combattant est mis hors de combat).",
+      "icons": [
+        "table_7_icon_2.png",
+        "table_7_icon_3.png"
+      ]
+    },
+    {
+      "name": "Vrrrrrrmmmmmm !",
+      "type": "[Triple]",
+      "body": "Si ce combattant est à 3\" ou moins du bord du champ de bataille, retirez ce combattant du champ de bataille, puis lancez un dé. Puis, placez-le sur le sol du champ de bataille, à 3\" ou moins du bord du champ de bataille et à plus de X\" de tous les combattants ennemis, où X est égal au résultat du dé.",
+      "icons": [
+        "table_7_icon_4.png",
+        "table_7_icon_5.png"
+      ]
+    },
+    {
+      "name": "Fore-fore le Sot-ennemi !",
+      "type": "[Quad]",
+      "body": "Choisissez un combattant ennemi visible à 1\" ou moins de ce combattant et lancez 6 dés. Pour chaque résultat égal ou inférieur à la valeur de cette habileté, infligez 1 point de dégâts à ce combattant ennemi, soustrayez 1 de la valeur de cette habileté et relancez ces dés. Continuez à lancer de cette manière jusqu'à ce que la valeur de cette habileté soit 0 ou qu'aucun des dés lancés ne soit égal ou inférieur à la valeur de cette habileté.",
+      "icons": [
+        "table_7_icon_6.png",
+        "table_7_icon_7.png"
+      ]
+    }
+  ]
+}

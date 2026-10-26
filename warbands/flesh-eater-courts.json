@@ -1,0 +1,150 @@
+{
+  "warband": "Flesh Eater Courts",
+  "slug": "flesh-eater-courts",
+  "cards": [
+    {
+      "name": "Scrabbling Hordes",
+      "type": "[Double]",
+      "body": "Pick a visible friendly fighter within 6\" of this fighter that has the Flesh-eater Courts (Flesh-eater Courts) runemark and the Minion (Minion) runemark that has not activated yet this battle round. You can activate that fighter immediately after this fighter's activation ends.",
+      "icons": [
+        "table_2_icon_0.png",
+        "table_2_icon_1.png"
+      ]
+    },
+    {
+      "name": "Hungry Talons",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, each time an enemy fighter within 6\" of this fighter makes a disengage action but before that fighter moves away, allocate D6 damage points to that fighter.",
+      "icons": [
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Death Scream",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, enemy fighters within 6\" of this fighter cannot make reactions.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Predator's Pounce",
+      "type": "[Triple]",
+      "body": "This fighter can make a bonus disengage action. Then this fighter can make a bonus move action.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "The Royal Hunt",
+      "type": "[Quad]",
+      "body": "Add 1 to the Attacks and Damage characteristics of this fighter's melee weapons for each visible friendly fighter within 3\" of them until the end of their activation.",
+      "icons": [
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Winds of Shyish",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if they are not within 3\" of any enemy fighters. Pick a visible friendly fighter that has a Wounds characteristic of 12 or less within 3\" of this fighter. Remove that fighter and this fighter from the battlefield and immediately set them up on the battlefield more than 5\" from all enemy fighters and wholly within 3\" of each other.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Noble Winged Beast",
+      "type": "[Double]",
+      "body": "Until the end of this fighter's activation, do not count the vertical distance when measuring the range for attack actions made by this fighter.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Speak in Tongues",
+      "type": "[Double]",
+      "body": "Pick an enemy fighter within 3\" of this fighter and roll a dice. On a 3+, that fighter makes 1 less action in their next activation (to a minimum of 1).",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png",
+        "table_3_icon_8.png"
+      ]
+    },
+    {
+      "name": "King's Entreaty",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter within 3\" of this fighter. That enemy fighter's player must accept or reject an infected bone. If they accept it, until the end of the battle, after that fighter's activation, roll a dice. On a 5+, that fighter is taken down. If they reject it, until the end of the battle, that fighter cannot use abilities.",
+      "icons": [
+        "table_3_icon_9.png",
+        "table_3_icon_10.png",
+        "table_3_icon_11.png"
+      ]
+    },
+    {
+      "name": "Victory Feast",
+      "type": "[Triple]",
+      "body": ": A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. Remove a number of damage points allocated to each friendly fighter within 6\" of this fighter, up to half the value of this ability (rounding up). If this fighter has the Frenzied (Frenzied) runemark, add 4 to the value of this ability, to a maximum of 7.",
+      "icons": [
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Eye Shred",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter that was allocated any damage points this activation by any of this fighter’s missile attack actions to be the target. Give that target a Grype token. That target cannot score critical hits while they have that token (hit rolls that would be critical hits score hits instead). If any damage points allocated to a fighter with a Grype token would be removed, remove that Grype token instead. There cannot be more than one enemy fighter with a friendly Grype token on the battlefield.",
+      "icons": [
+        "table_3_icon_14.png",
+        "table_3_icon_15.png",
+        "table_3_icon_16.png"
+      ]
+    },
+    {
+      "name": "Decree of Chivalry",
+      "type": "[Quad]",
+      "body": "Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by visible friendly fighters while they are within 9\" of this fighter. If this fighter has the Berserker (Berserker) runemark, increase the range of this ability by a number of inches equal to the value of this ability.",
+      "icons": [
+        "table_3_icon_17.png",
+        "table_3_icon_18.png"
+      ]
+    },
+    {
+      "name": "Get Out of My Larder!",
+      "type": "[Double]",
+      "body": "Pick a visible friendly fighter with the Skinnerkin (image2vector-1) runemark that is within 6\" of this fighter and has not activated this battle round. This fighter and that fighter can each make a bonus move action up to the value of this ability. You can activate that fighter immediately after this fighter's activation ends.",
+      "icons": [
+        "table_5_icon_0.png"
+      ]
+    },
+    {
+      "name": "Plated Banquet",
+      "type": "[Triple]",
+      "body": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. Place a banquet token at the centre of the space occupied by that fighter before removing that fighter from the battlefield. At the end of the battle round, after determining control of objectives, you can remove up to 3 damage points allocated to each friendly fighter within 6\" of the centre of any banquet tokens.",
+      "icons": [
+        "table_5_icon_1.png"
+      ]
+    },
+    {
+      "name": "Precise Filleting",
+      "type": "[Quad]",
+      "body": "The next melee attack action made by this fighter scores critical hits on a 3+ regardless of the Toughness characteristic of the target.",
+      "icons": [
+        "table_5_icon_2.png"
+      ]
+    },
+    {
+      "name": "Royal Decree",
+      "type": "[Double]",
+      "body": "Pick a visible friendly fighter with both The Grymwatch runemark (The Grymwatch) and the Minion runemark (Minion) within 3\" of this fighter. That fighter can make a bonus attack action.",
+      "icons": [
+        "table_6_icon_0.png",
+        "table_6_icon_1.png"
+      ]
+    }
+  ]
+}

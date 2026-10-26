@@ -1,0 +1,159 @@
+{
+  "warband": "Helsmiths Of Hashut",
+  "slug": "helsmiths-of-hashut",
+  "cards": [
+    {
+      "name": "Conquérant au Cœur Noir",
+      "type": "[Double]",
+      "body": "Choisissez jusqu'à 3 combattants alliés visibles avec la runemarque Helsmiths of Hashut (Helsmiths of Hashut). Ces combattants peuvent chacun immédiatement effectuer une action de déplacement supplémentaire de 3\" maximum.",
+      "icons": [
+        "table_2_icon_0.png",
+        "table_2_icon_1.png"
+      ]
+    },
+    {
+      "name": "Forge Démoniaque",
+      "type": "[Double]",
+      "body": "Choisissez un combattant visible (allié ou ennemi) à 8\" ou moins de ce combattant. Si vous avez choisi un combattant ennemi, soustrayez 2 de sa caractéristique de Robustesse pour le reste du round de bataille. Si vous avez choisi un combattant allié qui n'a pas la runemarque Terrifying (Terrifying), ajoutez 2 à sa caractéristique de Robustesse pour le reste du round de bataille. Si vous avez choisi un combattant allié qui a la runemarque Terrifying (Terrifying), retirez 3 points de dégâts qui lui ont été infligés.",
+      "icons": [
+        "table_2_icon_2.png",
+        "table_2_icon_3.png"
+      ]
+    },
+    {
+      "name": "Réduire la Terre en Ruines",
+      "type": "[Double]",
+      "body": "Choisissez chaque obstacle à 3\" ou moins de ce combattant qui touche le sol du champ de bataille et qui ne possède pas de jeton de désolation. Donnez à chacun de ces obstacles un jeton de désolation.",
+      "icons": [
+        "table_2_icon_4.png",
+        "table_2_icon_5.png"
+      ]
+    },
+    {
+      "name": "Restes Calcinés",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi qui s'est vu infliger des points de dégâts par les actions d'attaque à distance de ce combattant lors de cette activation. Ce combattant ennemi ne peut pas utiliser d'habiletés pour le reste du round de bataille.",
+      "icons": [
+        "table_2_icon_6.png",
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Marche Disciplinée",
+      "type": "[Double]",
+      "body": "Pour le reste de l'activation de ce combattant, ajoutez 2 à sa caractéristique de Mouvement et il peut effectuer des actions de déplacement même s'il est à 1\" ou moins d'un combattant ennemi.",
+      "icons": [
+        "table_2_icon_8.png",
+        "table_2_icon_9.png"
+      ]
+    },
+    {
+      "name": "Gong Sacré",
+      "type": "[Double]",
+      "body": "Retirez tous les jetons de porteur de gong alliés du champ de bataille, puis donnez à ce combattant un jeton de porteur de gong. Pour le reste du round de bataille, ajoutez 1 à la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par les combattants alliés avec les runemarques Helsmiths of Hashut (Helsmiths of Hashut) et Warrior (Warrior) tant qu'ils sont à 12\" ou moins d'un combattant allié avec un jeton de porteur de gong.",
+      "icons": [
+        "table_2_icon_10.png",
+        "table_2_icon_11.png"
+      ]
+    },
+    {
+      "name": "Chaleur de la Fournaise Démoniaque",
+      "type": "[Double]",
+      "body": "Pour le reste du round de bataille, soustrayez 1 de la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par les combattants ennemis visibles tant qu'ils sont à 3\" ou moins de ce combattant.",
+      "icons": [
+        "table_2_icon_12.png",
+        "table_2_icon_13.png"
+      ]
+    },
+    {
+      "name": "Bénédiction de la Fournaise",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant allié visible. Pour le reste du round de bataille, ajoutez 1 aux caractéristiques d'Attaques et de Force des actions d'attaque effectuées par ce combattant.",
+      "icons": [
+        "table_2_icon_14.png",
+        "table_2_icon_15.png"
+      ]
+    },
+    {
+      "name": "Grêle Haineuse",
+      "type": "[Triple]",
+      "body": "Vous pouvez compter 1 touche de la prochaine action d'attaque à distance effectuée par ce combattant comme un coup critique à la place.",
+      "icons": [
+        "table_2_icon_16.png",
+        "table_2_icon_17.png"
+      ]
+    },
+    {
+      "name": "Écraser les Indignes",
+      "type": "[Triple]",
+      "body": "Ce combattant ne peut utiliser cette habileté que durant son activation après avoir effectué une action de déplacement qui se termine à 1\" ou moins de combattants ennemis. Ce combattant peut effectuer une action de déplacement supplémentaire de 8\" maximum. Ce déplacement peut traverser des figurines ennemies et doit se terminer à 1\" ou moins d'un combattant ennemi. De plus, ajoutez 1 à la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par ce combattant lors de cette activation.",
+      "icons": [
+        "table_2_icon_18.png",
+        "table_2_icon_19.png"
+      ]
+    },
+    {
+      "name": "Contre-attaque Zélée",
+      "type": "[Triple]",
+      "body": "Pour le reste de l'activation de ce combattant, s'il a effectué une action de déplacement lors de cette activation, ajoutez 1 à chaque jet de touche (jusqu'à un maximum de 6) des actions d'attaque de mêlée effectuées par ce combattant si la cible est à 1\" ou moins d'un autre combattant allié avec les runemarques Helsmiths of Hashut (Helsmiths of Hashut) et Warrior (Warrior).",
+      "icons": [
+        "table_2_icon_20.png",
+        "table_2_icon_21.png"
+      ]
+    },
+    {
+      "name": "Renforcement Démoniaque",
+      "type": "[Quad]",
+      "body": "Ce combattant est considéré comme ayant reçu 3 points de puissance démoniaque pour le reste de l'activation.",
+      "icons": [
+        "table_2_icon_22.png",
+        "table_2_icon_23.png"
+      ]
+    },
+    {
+      "name": "Déclarations Tyranniques",
+      "type": "[Double]",
+      "body": "Pour le reste du round de bataille, tant qu'ils sont à 3\" ou moins d'un combattant allié avec les runemarques Hero (Hero) et Blood of the Bull (Blood of the Bull), les combattants alliés avec la runemarque Blood of the Bull (Blood of the Bull) comptent comme 1 combattant allié supplémentaire lors de la détermination du contrôle des objectifs. De plus, si la valeur de cette habileté est 6, ajoutez 1 à la caractéristique de Robustesse de ces combattants pour le reste du round de bataille.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png"
+      ]
+    },
+    {
+      "name": "Vigueur Démoniaque",
+      "type": "[Double]",
+      "body": "Ajoutez 1 aux points de dégâts infligés par chaque coup critique de la prochaine action d'attaque de mêlée effectuée par ce combattant lors de cette activation. Si la valeur de cette habileté est 6, ajoutez 1 à la caractéristique de Force de cette action d'attaque et ajoutez 1 à la caractéristique d'Attaques de cette action d'attaque.",
+      "icons": [
+        "table_3_icon_2.png",
+        "table_3_icon_3.png"
+      ]
+    },
+    {
+      "name": "Brasier Démoniaque",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi qui s'est vu infliger des points de dégâts par ce combattant lors de cette activation. Ce combattant ne peut pas utiliser de réactions pour le reste du round de bataille. De plus, si la valeur de cette habileté est 6, ce combattant ne peut pas utiliser d'habiletés pour le reste du round de bataille.",
+      "icons": [
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Tenace et Lâche",
+      "type": "[Double]",
+      "body": "La prochaine fois ce round de bataille que ce combattant est mis hors de combat, tous les points de dégâts restants qui lui seraient infligés sont ignorés, puis retirez 1 point de dégâts infligé à ce combattant. Si la valeur de cette habileté est 6, retirez D3 points de dégâts infligés à ce combattant à la place.",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Le Plus Cruel des Despotes",
+      "type": "[Quad]",
+      "body": "Choisissez jusqu'à 3 autres combattants alliés visibles à 6\" ou moins de ce combattant qui ont la runemarque Helsmiths of Hashut (Helsmiths of Hashut). Lors de leur prochaine activation, chacun de ces combattants peut utiliser une habileté [double] sans avoir besoin ni utiliser de dés d'habileté. Si ces combattants ont la runemarque Blood of the Bull (Blood of the Bull), ces habiletés ont une valeur de 6.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "warband": "Gloomspite Gitz",
+  "slug": "gloomspite-gitz",
+  "cards": [
+    {
+      "name": "Backstabbing Mob",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if there is a visible friendly fighter within 1\" of them. Until the end of this fighter's activation, add 1 to the Attacks and Strength characteristics of melee attack actions made by this fighter.",
+      "icons": [
+        "table_3_icon_0.png"
+      ]
+    },
+    {
+      "name": "Barbed Net",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 3\" of this fighter and roll a dice. On a roll of 3+, until the end of the battle round, that fighter cannot make move actions or disengage actions.",
+      "icons": [
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Cant Catch Us!",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if they have made one or more ranged attack actions this activation. This fighter makes a bonus move action of a number of inches equal to the value of this ability.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png"
+      ]
+    },
+    {
+      "name": "Slavering Jaws",
+      "type": "[Double]",
+      "body": "A fighter can use this ability only if an enemy fighter has been taken down by an attack action made by them this activation. This fighter can make a bonus move action. If that move action ends within 1\" of an enemy fighter, add 1 to this fighter’s Toughness characteristic for the rest of the battle round.",
+      "icons": [
+        "table_3_icon_5.png",
+        "table_3_icon_6.png"
+      ]
+    },
+    {
+      "name": "Madcap Destruction",
+      "type": "[Triple]",
+      "body": "Roll a dice. This fighter can make a bonus move action up to double the value of the result. If this fighter finishes that move action within 1\" of one or more visible enemy fighters, pick one of those enemy fighters. Allocate a number of damage points to that enemy fighter equal to the value of the result.",
+      "icons": [
+        "table_3_icon_7.png",
+        "table_3_icon_8.png"
+      ]
+    },
+    {
+      "name": "Spider Bite",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter within 1\" of this fighter and roll a number of dice equal to the value of this ability. For each roll of 4+, allocate 3 damage points to that fighter.",
+      "icons": [
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Go Dat Way!",
+      "type": "[Triple]",
+      "body": "Pick a friendly fighter with the Beast (Beast) runemark within 4\" of this fighter. That fighter makes a bonus move action.",
+      "icons": [
+        "table_3_icon_11.png",
+        "table_3_icon_12.png"
+      ]
+    },
+    {
+      "name": "Sneaky Stab",
+      "type": "[Quad]",
+      "body": "This fighter makes a bonus move action. Then, they can make a bonus melee attack action. In addition, add the value of this ability to the damage points allocated to enemy fighters by each critical hit from that attack action.",
+      "icons": [
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Speed of the Spider God",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, add 1 to the Move characteristic of friendly fighters with the Destroyer (Destroyer) runemark that start their activation within 6\" of this fighter.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png",
+        "table_4_icon_2.png"
+      ]
+    },
+    {
+      "name": "Over Here, Ya Lug!",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter with the Monster (Monster) runemark that is within 6\" of this fighter. Until the end of the battle round, that enemy fighter cannot end move actions further from this fighter.",
+      "icons": [
+        "table_4_icon_3.png",
+        "table_4_icon_4.png"
+      ]
+    },
+    {
+      "name": "Mycophile's Pouch",
+      "type": "[Double]",
+      "body": "Until the end of the battle round, add 1 to the Attacks characteristic of friendly fighters with the Gloomspite Gitz (Gloomspite Gitz) faction runemark and either the Fly (Fly) runemark or the Beast (Beast) runemark while they are within 6\" of this fighter.",
+      "icons": [
+        "table_4_icon_5.png",
+        "table_4_icon_6.png"
+      ]
+    },
+    {
+      "name": "Stab 'Em Good",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, add 1 to the Attacks characteristic of melee attack actions made by visible friendly fighters while they are within 6\" of this fighter.",
+      "icons": [
+        "table_4_icon_7.png",
+        "table_4_icon_8.png"
+      ]
+    },
+    {
+      "name": "Magic Spore Maws",
+      "type": "[Triple]",
+      "body": "Roll a dice for each visible enemy fighter within 3\" of this fighter. On a roll of 3-4, allocate 1 damage point to the fighter being rolled for. On a roll of 5+, allocate a number of damage points to the fighter being rolled for equal to the value of this ability.",
+      "icons": [
+        "table_4_icon_9.png",
+        "table_4_icon_10.png",
+        "table_4_icon_11.png"
+      ]
+    },
+    {
+      "name": "I'm Da Boss; Now Stab 'Em Good!",
+      "type": "[Quad]",
+      "body": "Until the end of the battle round, add the value of this ability to the Attacks characteristic of melee attack actions made by friendly fighters with the Gloomspite Gitz (Gloomspite Gitz) faction runemark while they are within 6\" of this fighter.",
+      "icons": [
+        "table_4_icon_12.png",
+        "table_4_icon_13.png",
+        "table_4_icon_14.png"
+      ]
+    },
+    {
+      "name": "Enthusiastic Dubbin'",
+      "type": "[Double]",
+      "body": "Pick a visible friendly fighter with the Grinkrak's Looncourt runemark (Grinkrak's Looncourt) within 3\" of this fighter that has not yet activated yet this battle round. That fighter suffers impact damage. You can activate that fighter immediately after this fighter's activation ends.",
+      "icons": [
+        "table_5_icon_0.png",
+        "table_5_icon_1.png"
+      ]
+    },
+    {
+      "name": "Questin' Knight",
+      "type": "[Double]",
+      "body": "Until the end of this fighter's activation, after an enemy fighter is taken down by a melee attack action made by this fighter, this fighter can make a bonus move action or a bonus attack action.",
+      "icons": [
+        "table_5_icon_2.png",
+        "table_5_icon_3.png",
+        "table_5_icon_4.png"
+      ]
+    },
+    {
+      "name": "Sound da Charge!",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, add half the value of this ability (rounding up) to the Move characteristic of friendly fighters while they make a move action that starts within 6\" of this fighter.",
+      "icons": [
+        "table_5_icon_5.png",
+        "table_5_icon_6.png",
+        "table_5_icon_7.png"
+      ]
+    },
+    {
+      "name": "Face of Da Bad Moon",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 9\" of this fighter that is within 1\" of a friendly fighter. That enemy fighter must make a bonus disengage action. If they cannot do so, allocate D6 damage points to that enemy fighter instead.",
+      "icons": [
+        "table_6_icon_0.png",
+        "table_6_icon_1.png"
+      ]
+    },
+    {
+      "name": "Whirling Death",
+      "type": "[Quad]",
+      "body": "Allocate a number of damage points equal to the value of this ability to all visible enemy fighters within 3\" of this fighter",
+      "icons": [
+        "table_6_icon_2.png",
+        "table_6_icon_3.png"
+      ]
+    },
+    {
+      "name": "Hurl Jabbertoad",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 6\" of this fighter and roll 2 dice. For each 4-5, allocate 1 damage point to that fighter. For each 6, allocate a number of damage points equal to the value of this ability to that fighter",
+      "icons": [
+        "table_7_icon_0.png",
+        "table_7_icon_1.png"
+      ]
+    },
+    {
+      "name": "Summon Stalagsquig",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability once per battle. Pick a point on a platform or the battlefield floor within 3\" of this fighter that is more than 1\" from all enemy fighters and set up the Stalagsquig marker. Allocate 2D6 damage points to the first enemy fighter to move within 1\" of the marker, then remove the marker.",
+      "icons": [
+        "table_7_icon_2.png",
+        "table_7_icon_3.png"
+      ]
+    },
+    {
+      "name": "Summon Spiteshroom",
+      "type": "[Triple]",
+      "body": "A fighter can only use this ability once per battle. Pick a point on a platform or the battlefield floor within 3\" of this fighter that is more than 1\" from all enemy fighters and set up the Spiteshroom marker. Subtract 1 from the Attacks characteristic (to a minimum of 1) of attack actions made by enemy fighters while they are within 6\" of the Spiteshroom marker. Fighters cannot end a move on the Spiteshroom marker.",
+      "icons": [
+        "table_7_icon_4.png",
+        "table_7_icon_5.png"
+      ]
+    },
+    {
+      "name": "Snarlfang's Jaws",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 1\" of this fighter and roll 2 dice. For each 4-5, allocate 1 damager point to that fighter. For each 6, allocate a number of damage points equal to the value of this ability to that fighter.",
+      "icons": [
+        "table_8_icon_0.png"
+      ]
+    },
+    {
+      "name": "Ferocious Pounce",
+      "type": "[Quad]",
+      "body": "Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points equal to the value of this ability to that fighter.",
+      "icons": [
+        "table_8_icon_1.png"
+      ]
+    },
+    {
+      "name": "Shank Dat Git",
+      "type": "[Double]",
+      "body": "If there are no enemy trofees, pick a visible enemy fighter to be the trofee until they are taken down. In addition, add 2 to the Attacks characteristic of melee attack actions made by friendly fighters with the Borgit’s Beastgrabbaz (Borgit's Beastgrabbaz) runemark that target the trofee.",
+      "icons": [
+        "table_9_icon_0.png",
+        "table_9_icon_1.png"
+      ]
+    },
+    {
+      "name": "Da Bait",
+      "type": "[Triple]",
+      "body": "Pick a friendly fighter with the Borgit’s Beastgrabbaz (Borgit's Beastgrabbaz) runemark wholly within 6\" of and visible to a friendly fighter with the Borgit’s Beastgrabbaz (Borgit's Beastgrabbaz) and Hero (Hero) runemarks to be da bait for the rest of the battle round. Enemy fighters visible to and within a number of inches of da bait equal to the highest Range characteristic of any melee weapons they have must target da bait with all melee attack actions they make.",
+      "icons": [
+        "table_9_icon_2.png"
+      ]
+    },
+    {
+      "name": "Gittish Taktikz",
+      "type": "[Quad]",
+      "body": "Pick an enemy fighter that is visible to this fighter. Allocate a number of damage points to that enemy fighter equal to twice the number of friendly fighters with the Borgit’s Beastgrabbaz (Borgit's Beastgrabbaz) runemark within 3\" of them. If the target is the trofee, allocate a number of damage points to that enemy fighter equal to four times the number of friendly fighters with the Borgit’s Beastgrabbaz (Borgit's Beastgrabbaz) runemark within 3\" of them instead.",
+      "icons": [
+        "table_9_icon_3.png"
+      ]
+    }
+  ]
+}

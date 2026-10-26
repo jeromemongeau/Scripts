@@ -1,0 +1,34 @@
+{
+  "index": "166.2",
+  "name": "A Tall Drunken Tale",
+  "edition": "fh",
+  "parent": "128",
+  "parentSections": [
+    [
+      "139.1"
+    ]
+  ],
+  "rules": [
+    {
+      "round": "true",
+      "always": true,
+      "once": true,
+      "note": "%data.section.rules.fh.166-2%"
+    },
+    {
+      "round": "true",
+      "always": true,
+      "once": true,
+      "figures": [
+        {
+          "identifier": {
+            "type": "character",
+            "name": ".*"
+          },
+          "type": "gainCondition",
+          "value": "bless"
+        }
+      ]
+    }
+  ]
+}

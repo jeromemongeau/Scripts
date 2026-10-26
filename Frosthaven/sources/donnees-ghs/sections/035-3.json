@@ -1,0 +1,20 @@
+{
+  "index": "35.3",
+  "name": "Tavern Upgraded",
+  "edition": "fh",
+  "conclusion": true,
+  "unlocks": [
+    "136"
+  ],
+  "rewards": {
+    "hints": {
+      "lootDeckCards": [
+        "%data.section.rewards.fh.035-3%"
+      ]
+    },
+    "morale": 1,
+    "lootDeckCards": [
+      1419
+    ]
+  }
+}

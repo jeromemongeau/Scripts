@@ -1,0 +1,150 @@
+{
+  "warband": "Flesh Eater Courts",
+  "slug": "flesh-eater-courts",
+  "cards": [
+    {
+      "name": "Hordes Grouillantes",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié visible à 6\" ou moins de ce combattant qui possède la runemarque Flesh-eater Courts (Flesh-eater Courts) et la runemarque Minion (Minion) et qui n'a pas encore été activé ce round de bataille. Vous pouvez activer ce combattant immédiatement après la fin de l'activation de ce combattant.",
+      "icons": [
+        "table_2_icon_0.png",
+        "table_2_icon_1.png"
+      ]
+    },
+    {
+      "name": "Serres Voraces",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin du round de bataille, chaque fois qu'un combattant ennemi à 6\" ou moins de ce combattant effectue une action de désengagement, mais avant que ce combattant ne s'éloigne, infligez D6 points de dégâts à ce combattant.",
+      "icons": [
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Cri de Mort",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, les combattants ennemis à 6\" ou moins de ce combattant ne peuvent pas effectuer de réactions.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Bond du Prédateur",
+      "type": "[Triple]",
+      "body": "Ce combattant peut effectuer une action de désengagement supplémentaire. Puis ce combattant peut effectuer une action de déplacement supplémentaire.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "La Chasse Royale",
+      "type": "[Quad]",
+      "body": "Ajoutez 1 aux caractéristiques d'Attaques et de Dégâts des armes de mêlée de ce combattant pour chaque combattant allié visible à 3\" ou moins de lui jusqu'à la fin de son activation.",
+      "icons": [
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Vents de Shyish",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que s'il n'est pas à 3\" ou moins d'un combattant ennemi. Choisissez un combattant allié visible ayant une caractéristique de Blessures de 12 ou moins à 3\" ou moins de ce combattant. Retirez ce combattant et ce combattant du champ de bataille et placez-les immédiatement sur le champ de bataille à plus de 5\" de tous les combattants ennemis et entièrement à 3\" ou moins l'un de l'autre.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png",
+        "table_3_icon_2.png"
+      ]
+    },
+    {
+      "name": "Noble Bête Ailée",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, ne comptez pas la distance verticale lors de la mesure de la portée des actions d'attaque effectuées par ce combattant.",
+      "icons": [
+        "table_3_icon_3.png",
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Parler en Langues",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi à 3\" ou moins de ce combattant et lancez un dé. Sur un 3+, ce combattant effectue 1 action de moins lors de sa prochaine activation (minimum 1).",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png",
+        "table_3_icon_8.png"
+      ]
+    },
+    {
+      "name": "Requête du Roi",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant ennemi visible à 3\" ou moins de ce combattant. Le joueur de ce combattant ennemi doit accepter ou refuser un os infecté. S'il l'accepte, jusqu'à la fin de la bataille, après l'activation de ce combattant, lancez un dé. Sur un 5+, ce combattant est mis hors de combat. S'il le refuse, jusqu'à la fin de la bataille, ce combattant ne peut pas utiliser d'habiletés.",
+      "icons": [
+        "table_3_icon_9.png",
+        "table_3_icon_10.png",
+        "table_3_icon_11.png"
+      ]
+    },
+    {
+      "name": "Festin de Victoire",
+      "type": "[Triple]",
+      "body": "Un combattant ne peut utiliser cette habileté que si un combattant ennemi a été mis hors de combat par une action d'attaque effectuée par lui cette activation. Retirez un nombre de points de dégâts infligés à chaque combattant allié à 6\" ou moins de ce combattant, jusqu'à la moitié de la valeur de cette habileté (arrondi au supérieur). Si ce combattant possède la runemarque Frenzied (Frenzied), ajoutez 4 à la valeur de cette habileté, jusqu'à un maximum de 7.",
+      "icons": [
+        "table_3_icon_12.png",
+        "table_3_icon_13.png"
+      ]
+    },
+    {
+      "name": "Lacération des Yeux",
+      "type": "[Triple]",
+      "body": "Choisissez un combattant ennemi visible qui a subi des points de dégâts cette activation par l'une des actions d'attaque à distance de ce combattant comme cible. Donnez à cette cible un jeton Grype. Cette cible ne peut pas obtenir de coups critiques tant qu'elle possède ce jeton (les jets de touche qui seraient des coups critiques comptent comme des touches à la place). Si des points de dégâts infligés à un combattant possédant un jeton Grype devaient être retirés, retirez ce jeton Grype à la place. Il ne peut pas y avoir plus d'un combattant ennemi avec un jeton Grype allié sur le champ de bataille.",
+      "icons": [
+        "table_3_icon_14.png",
+        "table_3_icon_15.png",
+        "table_3_icon_16.png"
+      ]
+    },
+    {
+      "name": "Décret de Chevalerie",
+      "type": "[Quad]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique d'Attaques des actions d'attaque de mêlée effectuées par les combattants alliés visibles tant qu'ils sont à 9\" ou moins de ce combattant. Si ce combattant possède la runemarque Berserker (Berserker), augmentez la portée de cette habileté d'un nombre de pouces égal à la valeur de cette habileté.",
+      "icons": [
+        "table_3_icon_17.png",
+        "table_3_icon_18.png"
+      ]
+    },
+    {
+      "name": "Hors de Mon Garde-Manger !",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié visible avec la runemarque Skinnerkin (image2vector-1) qui est à 6\" ou moins de ce combattant et qui n'a pas été activé ce round de bataille. Ce combattant et ce combattant peuvent chacun effectuer une action de déplacement supplémentaire jusqu'à la valeur de cette habileté. Vous pouvez activer ce combattant immédiatement après la fin de l'activation de ce combattant.",
+      "icons": [
+        "table_5_icon_0.png"
+      ]
+    },
+    {
+      "name": "Banquet Servi",
+      "type": "[Triple]",
+      "body": "Un combattant ne peut utiliser cette habileté que si un combattant ennemi a été mis hors de combat par une action d'attaque effectuée par lui cette activation. Placez un jeton de banquet au centre de l'espace occupé par ce combattant avant de le retirer du champ de bataille. À la fin du round de bataille, après avoir déterminé le contrôle des objectifs, vous pouvez retirer jusqu'à 3 points de dégâts infligés à chaque combattant allié à 6\" ou moins du centre de tout jeton de banquet.",
+      "icons": [
+        "table_5_icon_1.png"
+      ]
+    },
+    {
+      "name": "Découpe Précise",
+      "type": "[Quad]",
+      "body": "La prochaine action d'attaque de mêlée effectuée par ce combattant obtient des coups critiques sur un 3+ quelle que soit la caractéristique de Robustesse de la cible.",
+      "icons": [
+        "table_5_icon_2.png"
+      ]
+    },
+    {
+      "name": "Décret Royal",
+      "type": "[Double]",
+      "body": "Choisissez un combattant allié visible possédant à la fois la runemarque The Grymwatch (The Grymwatch) et la runemarque Minion (Minion) à 3\" ou moins de ce combattant. Ce combattant peut effectuer une action d'attaque supplémentaire.",
+      "icons": [
+        "table_6_icon_0.png",
+        "table_6_icon_1.png"
+      ]
+    }
+  ]
+}

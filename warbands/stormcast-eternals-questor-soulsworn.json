@@ -1,0 +1,58 @@
+{
+  "warband": "Stormcast Eternals Questor Soulsworn",
+  "slug": "stormcast-eternals-questor-soulsworn",
+  "cards": [
+    {
+      "name": "Thundering Strides",
+      "type": "[Double]",
+      "body": "Pick another friendly fighter within 6\" of this fighter. That fighter makes a bonus move action.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "With the Force of a Thunderbolt",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability after they finish a move action within 1\" of 2 or more enemy fighters. This fighter makes a bonus attack action.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "You Won't Even Slow Me Down",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. This fighter makes a bonus move action or a bonus attack action.",
+      "icons": [
+        "table_2_icon_3.png"
+      ]
+    },
+    {
+      "name": "Searing Light",
+      "type": "[Triple]",
+      "body": "Allocate 3 damage points to all visible enemy fighters within 3\" of this fighter.",
+      "icons": [
+        "table_2_icon_4.png",
+        "table_2_icon_5.png"
+      ]
+    },
+    {
+      "name": "Face Me, Cowards!",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, enemy fighters that begin their activation within 3\" of this fighter cannot make disengage actions or end move actions further from this fighter.",
+      "icons": [
+        "table_2_icon_6.png",
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Translocation",
+      "type": "[Quad]",
+      "body": "Choose a friendly fighter with a Stormcast Eternals runemark (Stormcast Eternals: Thunderstrike StormcastsStormcast Eternals: Vanguard Auxiliary ChamberStormcast Eternals: Sacrosanct ChamberStormcast Eternals: Warrior ChamberStormcast Eternals: Questor Soulsworn) within 3\" of this fighter. Remove that fighter from the battlefield and then immediately set them up anywhere on the battlefield more than 4\" from all enemy fighters.",
+      "icons": [
+        "table_2_icon_8.png",
+        "table_2_icon_9.png"
+      ]
+    }
+  ]
+}

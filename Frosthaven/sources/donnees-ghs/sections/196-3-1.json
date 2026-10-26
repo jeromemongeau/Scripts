@@ -1,0 +1,15 @@
+{
+  "index": "196-3-1",
+  "name": "7 or less embellishments",
+  "edition": "fh",
+  "parent": "128",
+  "conclusion": true,
+  "named": true,
+  "hideIndex": true,
+  "rewards": {
+    "calendarSection": [
+      "100.3-3"
+    ],
+    "morale": 1
+  }
+}

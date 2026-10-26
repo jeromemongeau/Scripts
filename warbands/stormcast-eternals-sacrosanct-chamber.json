@@ -1,0 +1,108 @@
+{
+  "warband": "Stormcast Eternals Sacrosanct Chamber",
+  "slug": "stormcast-eternals-sacrosanct-chamber",
+  "cards": [
+    {
+      "name": "Channelled Empowerment",
+      "type": "[Double]",
+      "body": "Add the value of this ability to the Strength characteristic of the next melee attack action made by this fighter in this activation. Fighters with the Beast (Beast) runemark cannot use this ability.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Summon Celestial Lightning",
+      "type": "[Double]",
+      "body": "Pick a visible enemy fighter within 1\" of this fighter and roll a number of dice equal to the value of this ability. For each roll of 4+, allocate 1 damage point to that enemy fighter.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Burst of Celestial Lightning",
+      "type": "[Triple]",
+      "body": "Add half the value of this ability (rounding up) to the damage points allocated to enemy fighters by each hit and critical hit from the next missile attack action made by this fighter this activation.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Darting Attack",
+      "type": "[Triple]",
+      "body": "This fighter makes a bonus attack action. Then, they can make a bonus disengage action.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Soul-shield Channelling",
+      "type": "[Triple]",
+      "body": "Until the end of the battle round, count each critical hit from attack actions that target this fighter as a hit instead.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Thunderous Pounce",
+      "type": "[Quad]",
+      "body": "Until the end of this fighter's activation, the next time this fighter finishes a move action within 1\" of an enemy fighter, pick a visible enemy fighter within 1\" of this fighter. Allocate a number of damage points to that fighter equal to double the value of this ability",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Cleanse the Realms of Taint",
+      "type": "[Double]",
+      "body": "A fighter can only use this ability if an enemy fighter has been taken down by an attack action made by them this activation. This fighter makes a bonus move action or a bonus attack action.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png"
+      ]
+    },
+    {
+      "name": "Meteoric Slam",
+      "type": "[Double]",
+      "body": "Until the end of this fighter's activation, add 1 to the Attacks and Strength characteristics of melee attack actions made by this fighter.",
+      "icons": [
+        "table_3_icon_2.png",
+        "table_3_icon_3.png",
+        "table_3_icon_4.png"
+      ]
+    },
+    {
+      "name": "Shatter Spirit Flask",
+      "type": "[Triple]",
+      "body": "Allocate a number of damage points equal to the value of this ability to this fighter and to all visible fighters within 3\" of this fighter.",
+      "icons": [
+        "table_3_icon_5.png",
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Open Redemption Cache",
+      "type": "[Quad]",
+      "body": "Allocate a number of damage points equal to the value of this ability to all visible enemy fighters within 3\" of this fighter.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png",
+        "table_3_icon_10.png"
+      ]
+    },
+    {
+      "name": "Storm of Eldritch Lightning",
+      "type": "[Triple]",
+      "body": "Pick a visible enemy fighter within 9\" of this fighter and roll a number of dice equal to the value of this ability. For each 3+, allocate 3 damage points to that fighter.",
+      "icons": [
+        "table_4_icon_0.png",
+        "table_4_icon_1.png",
+        "table_4_icon_2.png"
+      ]
+    }
+  ]
+}

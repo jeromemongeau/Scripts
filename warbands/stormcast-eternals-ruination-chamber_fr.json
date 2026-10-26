@@ -1,0 +1,68 @@
+{
+  "warband": "Stormcast Eternals Ruination Chamber",
+  "slug": "stormcast-eternals-ruination-chamber",
+  "cards": [
+    {
+      "name": "Âme Purifiée par la Foudre",
+      "type": "[Double]",
+      "body": "Ce combattant gagne un nombre de dés de ruination égal à la valeur de cette habileté pour le reste du round de bataille. Chaque fois que ce combattant se voit infliger un point de dégâts, vous pouvez lancer 1 de ses dés de ruination. Sur un résultat de 3+, ce point de dégâts n'est pas infligé à ce combattant.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "À Travers les Cieux Obscurs",
+      "type": "[Double]",
+      "body": "Retirez ce combattant du champ de bataille, puis placez-le sur une plateforme ou le sol du champ de bataille, à plus de 5\" de tous les combattants ennemis.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Souvenirs de Gloires Passées",
+      "type": "[Double]",
+      "body": "Vous pouvez donner 1 jeton Memorian à ce combattant, jusqu'à un maximum de 1. Jusqu'à la fin de son activation, ajoutez 1 à la caractéristique de Mouvement de ce combattant et ajoutez la moitié de la valeur de cette habileté (arrondie au supérieur) aux caractéristiques de Force des actions d'attaque de mêlée effectuées par ce combattant.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Détecter la Sorcellerie Impie",
+      "type": "[Triple]",
+      "body": "Pour le reste du round de bataille, la valeur des habiletés utilisées par les combattants ennemis à un nombre de pouces de ce combattant égal à la valeur de cette habileté est de 1. S'il y a un Gryph-crow allié à 6\" ou moins de ce combattant, la portée de cette habileté s'étend à l'ensemble du champ de bataille.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Mériter une Mort Honorable",
+      "type": "[Triple]",
+      "body": "Vous pouvez donner 1 jeton Memorian à ce combattant, jusqu'à un maximum de 1. Choisissez un ou plusieurs combattants alliés possédant la runemarque Ruination Chamber (factions-order-stormcast-eternals-ruination) ayant chacun 5 points de dégâts ou plus qui leur sont infligés et qui sont visibles par ce combattant. Ces combattants alliés peuvent chacun effectuer une action d'attaque supplémentaire.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Lanterne Flamboyante",
+      "type": "[Triple]",
+      "body": "Pour le reste du round de bataille, les coups critiques des attaques effectuées par les combattants ennemis visibles par ce combattant et à un nombre de pouces de ce combattant égal à la valeur de cette habileté deviennent des touches à la place.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Rendre le Jugement",
+      "type": "[Quad]",
+      "body": "Choisissez un combattant allié visible possédant la runemarque Ruination Chamber (factions-order-stormcast-eternals-ruination) qui a été activé lors de ce round de bataille et qui est à 6\" ou moins de ce combattant. Vous ne pouvez pas choisir un combattant possédant la runemarque Hero (Hero). Ce combattant peut être activé une fois de plus ultérieurement lors de cette phase de combat.",
+      "icons": [
+        "table_2_icon_11.png",
+        "table_2_icon_12.png"
+      ]
+    }
+  ]
+}

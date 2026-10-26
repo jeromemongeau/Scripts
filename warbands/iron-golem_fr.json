@@ -1,0 +1,59 @@
+{
+  "warband": "Iron Golem",
+  "slug": "iron-golem",
+  "cards": [
+    {
+      "name": "Lancer de Bolas",
+      "type": "[Double]",
+      "body": "Choisissez un combattant ennemi visible à 6\" ou moins de ce combattant et lancez 2 dés. Pour chaque résultat de 4-5, infligez 1 point de dégâts à ce combattant. Pour chaque résultat de 6, infligez un nombre de points de dégâts à ce combattant égal à la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Coup Brise-Échine",
+      "type": "[Double]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, ajoutez la valeur de cette habileté à la caractéristique de Force des actions d'attaque de mêlée effectuées par ce combattant.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Mener par la Force",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que si un combattant ennemi a été mis hors de combat par une action d'attaque effectuée par lui lors de cette activation. Ce combattant effectue une action de déplacement supplémentaire ou une action d'attaque supplémentaire.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Bélier Vivant",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin de l'activation de ce combattant, la prochaine fois que ce combattant termine une action de déplacement à 1\" ou moins d'un combattant ennemi, choisissez un combattant ennemi visible à 1\" ou moins de ce combattant. Infligez un nombre de points de dégâts à ce combattant égal à la valeur de cette habileté.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Tenir Bon",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, ajoutez 1 à la caractéristique de Robustesse des combattants alliés visibles tant qu'ils sont à 6\" ou moins de ce combattant.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Tourbillon de Mort",
+      "type": "[Quad]",
+      "body": "Infligez un nombre de points de dégâts égal à la valeur de cette habileté à tous les combattants ennemis visibles à 3\" ou moins de ce combattant.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    }
+  ]
+}

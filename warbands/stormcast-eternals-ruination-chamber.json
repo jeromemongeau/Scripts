@@ -1,0 +1,68 @@
+{
+  "warband": "Stormcast Eternals Ruination Chamber",
+  "slug": "stormcast-eternals-ruination-chamber",
+  "cards": [
+    {
+      "name": "Lightning-scoured Soul",
+      "type": "[Double]",
+      "body": "This fighter gains a number of ruination dice equal to the value of this ability for the rest of the battle round. Each time this fighter is allocated a damage point, you can roll 1 of their ruination dice. On a 3+, that damage point is not allocated to this fighter.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Through Darkened Skies",
+      "type": "[Double]",
+      "body": "Remove this fighter from the battlefield, then set them up on a platform or the battlefield floor, more than 5\" from all enemy fighters.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Memories of Past Glories",
+      "type": "[Double]",
+      "body": "You can give this fighter 1 Memorian token, to a maximum of 1. Until the end of their activation, add 1 to the Move characteristic of this fighter and add half the value of this ability (rounding up) to the Strength characteristics of melee attack actions made by this fighter.",
+      "icons": [
+        "table_2_icon_3.png",
+        "table_2_icon_4.png"
+      ]
+    },
+    {
+      "name": "Sense Unholy Sorcery",
+      "type": "[Triple]",
+      "body": "For the rest of the battle round, the value of abilities used by enemy f ighters within a number of inches of this fighter equal to the value of this ability is 1. If there is a friendly Gryph-crow within 6\" of this fighter, the range of this ability is battlefield-wide.",
+      "icons": [
+        "table_2_icon_5.png",
+        "table_2_icon_6.png"
+      ]
+    },
+    {
+      "name": "Earn an Honourable Death",
+      "type": "[Triple]",
+      "body": "You can give this fighter 1 Memorian token, to a maximum of 1. Pick one or more friendly fighters with the Ruination Chamber (factions-order-stormcast-eternals-ruination) runemark that each have 5 or more damage points allocated to them and are visible to this fighter. Those friendly fighters can each make a bonus attack action.",
+      "icons": [
+        "table_2_icon_7.png",
+        "table_2_icon_8.png"
+      ]
+    },
+    {
+      "name": "Blazing Lantern",
+      "type": "[Triple]",
+      "body": "For the rest of the battle round, critical hits for attacks made by enemy f ighters visible to this fighter and within a number of inches of this fighter equal to the value of this ability become hits instead.",
+      "icons": [
+        "table_2_icon_9.png",
+        "table_2_icon_10.png"
+      ]
+    },
+    {
+      "name": "Deliver Judgement",
+      "type": "[Quad]",
+      "body": "Pick a visible friendly fighter with the Ruination Chamber (factions-order-stormcast-eternals-ruination) runemark that has activated this battle round and that is within 6\" of this fighter. You cannot pick a fighter with the Hero (Hero) runemark. That fighter can be activated once more later in this combat phase.",
+      "icons": [
+        "table_2_icon_11.png",
+        "table_2_icon_12.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "warband": "Helsmiths Of Hashut",
+  "slug": "helsmiths-of-hashut",
+  "cards": [
+    {
+      "name": "Black-hearted Conqueror",
+      "type": "[Double]",
+      "body": "Pick up to 3 visible friendly fighters with the Helsmiths of Hashut (Helsmiths of Hashut) runemark. Those fighters can each immediately make a bonus move action of up to 3\".",
+      "icons": [
+        "table_2_icon_0.png",
+        "table_2_icon_1.png"
+      ]
+    },
+    {
+      "name": "Daemonsmithing",
+      "type": "[Double]",
+      "body": "Pick a visible fighter (friendly or enemy) within 8\" of this fighter. If you picked an enemy fighter, subtract 2 from their Toughness characteristic for the rest of the battle round. If you picked a friendly fighter that does not have the Terrifying (Terrifying) runemark, add 2 to their Toughness characteristic for the rest of the battle round. If you picked a friendly fighter that has the Terrifying (Terrifying) runemark, remove 3 damage points allocated to them.",
+      "icons": [
+        "table_2_icon_2.png",
+        "table_2_icon_3.png"
+      ]
+    },
+    {
+      "name": "Leave the Land in Ruin",
+      "type": "[Double]",
+      "body": "Pick each obstacle within 3” of this fighter that is touching the battlefield floor and that does not have a desolation token. Give each of those obstacles a desolation token.",
+      "icons": [
+        "table_2_icon_4.png",
+        "table_2_icon_5.png"
+      ]
+    },
+    {
+      "name": "Scorched Remains",
+      "type": "[Double]",
+      "body": "Pick an enemy fighter that was allocated any damage points by this fighter’s missile attack actions this activation. That enemy fighter cannot use abilities for the rest of the battle round.",
+      "icons": [
+        "table_2_icon_6.png",
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Disciplined March",
+      "type": "[Double]",
+      "body": "For the rest of this fighter’s activation, add 2 to their Move characteristic and they can make move actions even if they are within 1” of an enemy fighter.",
+      "icons": [
+        "table_2_icon_8.png",
+        "table_2_icon_9.png"
+      ]
+    },
+    {
+      "name": "Sacred Gong",
+      "type": "[Double]",
+      "body": "Remove all friendly gong carrier tokens from the battlefield, then give this fighter a gong carrier token. For the rest of the battle round, add 1 to the Attacks characteristic of melee attack actions made by friendly fighters with the Helsmiths of Hashut (Helsmiths of Hashut) and Warrior (Warrior) runemarks while they are within 12” of a friendly fighter with a gong carrier token.",
+      "icons": [
+        "table_2_icon_10.png",
+        "table_2_icon_11.png"
+      ]
+    },
+    {
+      "name": "Daemonic Furnace Heat",
+      "type": "[Double]",
+      "body": "For the rest of the battle round, subtract 1 from the Attacks characteristic of melee attack actions made by visible enemy fighters while they are within 3” of this fighter.",
+      "icons": [
+        "table_2_icon_12.png",
+        "table_2_icon_13.png"
+      ]
+    },
+    {
+      "name": "Furnace Blessing",
+      "type": "[Triple]",
+      "body": "Pick a visible friendly fighter. For the rest of the battle round, add 1 to the Attacks and Strength characteristics of attack actions made by that fighter.",
+      "icons": [
+        "table_2_icon_14.png",
+        "table_2_icon_15.png"
+      ]
+    },
+    {
+      "name": "Hateful Hail",
+      "type": "[Triple]",
+      "body": "You can count 1 hit from the next missile attack action made by this fighter as a critical hit instead.",
+      "icons": [
+        "table_2_icon_16.png",
+        "table_2_icon_17.png"
+      ]
+    },
+    {
+      "name": "Crush the Unworthy",
+      "type": "[Triple]",
+      "body": "This fighter can only use this ability during their activation after they make a move action that ends within 1\" of any enemy fighters. This fighter can make a bonus move action of up to 8\". This move can pass through enemy models and must end within 1\" of an enemy fighter. In addition, add 1 to the Attacks characteristic of melee attack actions made by this fighter this activation.",
+      "icons": [
+        "table_2_icon_18.png",
+        "table_2_icon_19.png"
+      ]
+    },
+    {
+      "name": "Zealous Counter-attack",
+      "type": "[Triple]",
+      "body": "For the rest of this fighter’s activation, if they made a move action this activation, add 1 to each hit roll (to a maximum of 6) from melee attack actions made by this fighter if the target is within 1\" of another friendly fighter with the Helsmiths of Hashut (Helsmiths of Hashut) and Warrior (Warrior) runemarks.",
+      "icons": [
+        "table_2_icon_20.png",
+        "table_2_icon_21.png"
+      ]
+    },
+    {
+      "name": "Daemonic Empowerment",
+      "type": "[Quad]",
+      "body": "This fighter is treated as having had 3 daemonic power points spent on them for the rest of the activation.",
+      "icons": [
+        "table_2_icon_22.png",
+        "table_2_icon_23.png"
+      ]
+    },
+    {
+      "name": "Tyrannic Declarations",
+      "type": "[Double]",
+      "body": "For the rest of the battle round, while they are within 3\" of a friendly fighter with the Hero (Hero) and Blood of the Bull (Blood of the Bull) runemarks, friendly fighters with the Blood of the Bull (Blood of the Bull) runemark count as 1 additional friendly fighter when determining control of objectives. In addition, if the value of this ability is 6, add 1 to the Toughness characteristic of those fighters for the rest of the battle round.",
+      "icons": [
+        "table_3_icon_0.png",
+        "table_3_icon_1.png"
+      ]
+    },
+    {
+      "name": "Daemonic Vigour",
+      "type": "[Double]",
+      "body": "Add 1 to the damage points allocated by each critical hit from the next melee attack action made by this fighter this activation. If the value of this ability is 6, add 1 to the Strength characteristic of that attack action and add 1 to the Attacks characteristic of that attack action.",
+      "icons": [
+        "table_3_icon_2.png",
+        "table_3_icon_3.png"
+      ]
+    },
+    {
+      "name": "Daemonic Blaze",
+      "type": "[Double]",
+      "body": "Pick an enemy fighter that had any damage points allocated to them by this fighter this activation. That fighter cannot use reactions for the rest of the battle round. In addition, if the value of this ability is 6, that fighter cannot use abilities for the rest of the battle round.",
+      "icons": [
+        "table_3_icon_4.png",
+        "table_3_icon_5.png"
+      ]
+    },
+    {
+      "name": "Tenacious and Cowardly",
+      "type": "[Double]",
+      "body": "The next time this battle round that this fighter is taken down, all remaining damage points that would be allocated to them are ignored, then remove 1 damage point allocated to this fighter. If the value of this ability is 6, remove D3 damage points allocated to this fighter instead.",
+      "icons": [
+        "table_3_icon_6.png",
+        "table_3_icon_7.png"
+      ]
+    },
+    {
+      "name": "Cruellest of Despots",
+      "type": "[Quad]",
+      "body": "Pick up to 3 other visible friendly fighters within 6\" of this fighter that have the Helsmiths of Hashut (Helsmiths of Hashut) runemark. In their next activation, each of those fighters can use a [double] ability without needing or using any ability dice. If those fighters have the Blood of the Bull (Blood of the Bull) runemark, those abilities have a value of 6.",
+      "icons": [
+        "table_3_icon_8.png",
+        "table_3_icon_9.png"
+      ]
+    }
+  ]
+}

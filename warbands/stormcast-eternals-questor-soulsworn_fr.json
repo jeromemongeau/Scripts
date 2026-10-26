@@ -1,0 +1,58 @@
+{
+  "warband": "Stormcast Eternals Questor Soulsworn",
+  "slug": "stormcast-eternals-questor-soulsworn",
+  "cards": [
+    {
+      "name": "Foulées Tonnantes",
+      "type": "[Double]",
+      "body": "Choisissez un autre combattant allié à 6\" ou moins de ce combattant. Ce combattant effectue une action de déplacement supplémentaire.",
+      "icons": [
+        "table_2_icon_0.png"
+      ]
+    },
+    {
+      "name": "Avec la Force de la Foudre",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté qu'après avoir terminé une action de déplacement à 1\" ou moins de 2 combattants ennemis ou plus. Ce combattant effectue une action d'attaque supplémentaire.",
+      "icons": [
+        "table_2_icon_1.png",
+        "table_2_icon_2.png"
+      ]
+    },
+    {
+      "name": "Vous ne me Ralentirez même pas",
+      "type": "[Double]",
+      "body": "Un combattant ne peut utiliser cette habileté que si un combattant ennemi a été mis hors de combat par une action d'attaque effectuée par lui lors de cette activation. Ce combattant effectue une action de déplacement supplémentaire ou une action d'attaque supplémentaire.",
+      "icons": [
+        "table_2_icon_3.png"
+      ]
+    },
+    {
+      "name": "Lumière Ardente",
+      "type": "[Triple]",
+      "body": "Infligez 3 points de dégâts à tous les combattants ennemis visibles à 3\" ou moins de ce combattant.",
+      "icons": [
+        "table_2_icon_4.png",
+        "table_2_icon_5.png"
+      ]
+    },
+    {
+      "name": "Affrontez-moi, Lâches !",
+      "type": "[Triple]",
+      "body": "Jusqu'à la fin du round de bataille, les combattants ennemis qui commencent leur activation à 3\" ou moins de ce combattant ne peuvent pas effectuer d'actions de désengagement ni terminer des actions de déplacement plus loin de ce combattant.",
+      "icons": [
+        "table_2_icon_6.png",
+        "table_2_icon_7.png"
+      ]
+    },
+    {
+      "name": "Translocation",
+      "type": "[Quad]",
+      "body": "Choisissez un combattant allié possédant une runemarque Stormcast Eternals (Stormcast Eternals: Thunderstrike StormcastsStormcast Eternals: Vanguard Auxiliary ChamberStormcast Eternals: Sacrosanct ChamberStormcast Eternals: Warrior ChamberStormcast Eternals: Questor Soulsworn) à 3\" ou moins de ce combattant. Retirez ce combattant du champ de bataille puis placez-le immédiatement n'importe où sur le champ de bataille à plus de 4\" de tous les combattants ennemis.",
+      "icons": [
+        "table_2_icon_8.png",
+        "table_2_icon_9.png"
+      ]
+    }
+  ]
+}

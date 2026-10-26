@@ -1,0 +1,596 @@
+{
+  "source": "55_prompts_specifiques",
+  "model": "gpt-5",
+  "batch_size": 5,
+  "workers": 5,
+  "count": 50,
+  "items": [
+    {
+      "index": 1,
+      "prompt": "Je planifie d'assister au Festival Country de Gatineau en 2025 avec mes parents âgés (70+). Crée un guide complet pour notre visite, incluant les meilleures options de stationnement pour personnes à mobilité réduite, des suggestions d'hôtels calmes à proximité, et un classement des artistes présents du plus traditionnel au plus \"nouvelle country\".",
+      "model": "gpt-5",
+      "queries": [
+        "Festival Country de Gatineau 2025 programmation lineup dates site officiel",
+        "Festival Country de Gatineau accessibilit FR: stationnement mobilit r1bduite",
+        "Festival Country de Gatineau lieu adresse site 2025",
+        "H1btels tranquilles pr1bs du Festival Country de Gatineau Aylmer Gatineau",
+        "Festival Country de Gatineau 2024 programmation artistes",
+        "Gatineau stationnement carte PMR stationnement handicap1b",
+        "Festival Western de St-Tite? Non - Festival Country de Gatineau official Facebook 2025 lineup"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:39:52.466724Z"
+    },
+    {
+      "index": 2,
+      "prompt": "Je suis photographe amateur et je souhaite assister à mon premier Pow Wow au Québec en 2025. Dresse une liste des 3 Pow Wows les plus visuellement impressionnants (costumes, danseurs, lieu), en précisant pour chacun les règles d'étiquette concernant la prise de photos et les moments à ne surtout pas manquer.",
+      "model": "gpt-5",
+      "queries": [
+        "Kahnawake Pow Wow 2025 dates photo policy Echoes of a Proud Nation rules photography",
+        "Wendake International Pow Wow 2025 dates photo rules Wendake Pow Wow",
+        "Mashteuiatsh Pow Wow 2025 dates Mashteuiatsh Pekuakamiulnuatsh pow wow photo rules",
+        "Quebec pow wow calendar 2025 liste des pow wow Quebbec 2025",
+        "Listuguj Pow Wow 2025 dates photography rules",
+        "Gesgapegiag Pow Wow 2025 dates photography rules"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:39:52.466724Z"
+    },
+    {
+      "index": 3,
+      "prompt": "Nous sommes une famille avec des enfants de 8 et 12 ans. Pour l'édition 2025 du festival Nuits d'Afrique, crée un itinéraire familial de 2 jours qui maximise les activités gratuites en plein air, incluant des ateliers pour enfants, des spectacles adaptés et des suggestions de restaurants de cuisine du monde abordables dans le Quartier des Spectacles.",
+      "model": "gpt-5",
+      "queries": [
+        "Nuits d'Afrique 2025 programmation site officiel",
+        "Nuits d'Afrique 2025 gratuit plein air Quartier des Spectacles",
+        "Village des Nuits d'Afrique ateliers enfants 2025",
+        "Nuits d'Afrique 2025 horaires spectacles plein air Place des Festivals"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:39:52.466724Z"
+    },
+    {
+      "index": 4,
+      "prompt": "Compare l'Expo agricole de Saint-Hyacinthe et l'Expo de Trois-Rivières pour une sortie éducative avec une classe de 5e année. Analyse les deux événements sur les critères suivants : potentiel pédagogique (animaux, machinerie), logistique pour un groupe scolaire (coût, stationnement d'autobus), et activités ludiques pour les préadolescents.",
+      "model": "gpt-5",
+      "queries": [
+        "Expo agricole de Saint-Hyacinthe 2025 groupes scolaires tarifs autobus stationnement activités",
+        "Expo agricole de Saint-Hyacinthe programme animaux machinerie 2024 2025",
+        "Expo Trois-Rivières 2025 groupes scolaires tarifs autobus stationnement",
+        "Expo Trois-Rivières programme animaux machinerie 2024 2025",
+        "Expo TR Trois-Rivières foire 2025 scolaires autobus",
+        "Expo agricole Trois-Rivières 2025",
+        "site:expo-agricole.com scolaire tarifs autobus stationnement"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:39:52.466724Z"
+    },
+    {
+      "index": 5,
+      "prompt": "Crée un \"Top 5 des marchés de Noël les plus magiques au Québec\" pour 2024. Pour chaque marché, évalue-le sur des critères d'ambiance (décorations, musique), d'originalité des artisans, de qualité de l'offre gastronomique (vin chaud, etc.), et de convivialité pour les familles. Présente le résultat sous forme de tableau comparatif.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:39:52.466724Z"
+    },
+    {
+      "index": 6,
+      "prompt": "Je suis un amateur de vins nature et de produits du terroir. En prévision du Festival des Vins de Saguenay 2025, identifie les vignerons et producteurs québécois présents qui se spécialisent dans le bio, le nature ou la biodynamie. Propose également un circuit de 3 producteurs agroalimentaires locaux (fromagerie, charcuterie) à visiter dans la région pendant le festival.",
+      "model": "gpt-5",
+      "queries": [
+        "Festival des Vins de Saguenay 2025 exposants",
+        "Festival des Vins de Saguenay 2025 programmation",
+        "Festival des Vins de Saguenay exposants 2024",
+        "vignerons que9be9cois vin nature biodynamie liste",
+        "producteurs bio nature que9be9cois pre9sents Festival des Vins de Saguenay",
+        "fromagerie artisanale Saguenaya0 Lac-Saint-Jean",
+        "charcuterie artisanale Saguenay",
+        "meilleures fromageries Saguenay Lac-Saint-Jean terroir",
+        "vignerons Que9bec nature biodynamie producteurs vins Que9bec certifie9s bio"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:40:10.261758Z"
+    },
+    {
+      "index": 7,
+      "prompt": "Nous sommes un groupe d'amis de 25 ans et nous voulons célébrer la Fête Nationale à Montréal en 2024. Propose-nous un itinéraire pour le 24 juin qui évite le grand spectacle principal mais qui nous plonge dans une ambiance festive et authentique, en combinant des fêtes de quartier, des bars avec de la musique québécoise et une bonne poutine tard le soir.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:40:10.262544Z"
+    },
+    {
+      "index": 8,
+      "prompt": "Ma fille de 6 ans est fascinée par les chars allégoriques. Pour la Parade des Jouets 2024, analyse le trajet (soit à Québec, soit à Montréal) et recommande les 3 meilleurs endroits où se placer pour avoir une vue dégagée, un accès facile aux toilettes et moins de foule.",
+      "model": "gpt-5",
+      "queries": [
+        "Parade des jouets 2024 Qubec parcours Limoilou horaire carte",
+        "Parade des jouets 2024 Charlesbourg parcours horaire",
+        "Parade des jouets Montr9al 2024 parade des jouets",
+        "Parade des jouets 2024 Qubec carte du trajet toilettes"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:40:10.262714Z"
+    },
+    {
+      "index": 9,
+      "prompt": "Je cherche un festival musical \"hors des sentiers battus\" au Québec pour l'été 2025. Mes goûts sont éclectiques, mais j'exclus les gros festivals pop/rock comme Osheaga ou le FEQ. Propose-moi 3 festivals de niche (ex: musique du monde, électro-acoustique, folk alternatif) en justifiant pourquoi chacun offre une expérience unique.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:40:10.262714Z"
+    },
+    {
+      "index": 10,
+      "prompt": "Planifie une journée d'automne parfaite dans la région de Charlevoix qui combine une visite à la Fête des Couleurs du Mont-Sainte-Anne avec un arrêt dans une microbrasserie locale (comme celle de La Malbaie) et se termine par une suggestion de restaurant offrant une vue sur le fleuve.",
+      "model": "gpt-5",
+      "queries": [
+        "Fate des Couleurs Mont-Sainte-Anne dates horaires 2025 informations officielles",
+        "microbrasserie La Malbaie Charlevoix Menaud microbrasserie informations",
+        "restaurant vue sur le fleuve Saint-Laurent La Malbaie Charlevoix meilleur",
+        "Mont-Sainte-Anne Fate des couleurs 2024 horaires activites site officiel"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:40:10.262714Z"
+    },
+    {
+      "index": 11,
+      "prompt": "Compare la plage d'Oka et la plage de la Baie de Beauport pour une journée en famille avec de jeunes enfants. Évalue la qualité du sable, la sécurité de la baignade (pente douce, vagues), les installations (toilettes, tables de pique-nique) et le coût total pour une famille de quatre.",
+      "model": "gpt-5",
+      "queries": [
+        "plage d'Oka sable qualite9 pente douce baignade enfants",
+        "Parc national d'Oka plage tarifs 2025",
+        "SEPAQ Parc national d'Oka plage services toilettes tables de pique-nique",
+        "Baie de Beauport plage tarifs 2025",
+        "Baie de Beauport plage baignade se9curite9 vagues pente douce enfants",
+        "Baie de Beauport plage installations toilettes tables de pique-nique",
+        "Baie de Beauport sable qualite9",
+        "Baie de Beauport stationnement tarif 2025"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:40:25.719244Z"
+    },
+    {
+      "index": 12,
+      "prompt": "Je suis un campeur débutant et je veux faire du camping rustique (sans services) pour la première fois. Recommande 3 parcs de la SÉPAQ qui sont idéaux pour les novices, en expliquant pour chacun la facilité d'accès aux sites, la proximité de sentiers de randonnée faciles et la beauté du paysage.",
+      "model": "gpt-5",
+      "queries": [
+        "site:sepaq.com Parc national de Yamaska camping sans services",
+        "site:sepaq.com Parc national de Frontenac camping sans services",
+        "site:sepaq.com Parc national d'Oka camping sans services",
+        "site:sepaq.com Parc national du Bic camping sans services",
+        "Sc9PAQ camping rustique de9butant facile sentiers faciles parc",
+        "Parc national de la Jacques-Cartier camping sans services secteur Alluvions sans services"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:40:25.719244Z"
+    },
+    {
+      "index": 13,
+      "prompt": "Mon groupe d'amis et moi cherchons l'expérience de karting la plus intense près de Québec. Compare les pistes intérieures et extérieures disponibles en termes de vitesse maximale, de technicité du circuit, de qualité des karts et de prix pour une session de course.",
+      "model": "gpt-5",
+      "queries": [
+        "karting Qubc9",
+        "karting Que9bec inte9rieur",
+        "karting Que9bec exte9rieur",
+        "KCR Karting Che2teau-Richer vitesse location",
+        "go-kart indoor Quebec City price"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:40:25.719244Z"
+    },
+    {
+      "index": 14,
+      "prompt": "Je veux faire une longue randonnée à vélo de 2 jours (environ 100 km au total). Propose-moi un itinéraire sur une piste cyclable du Québec (comme le P'tit Train du Nord ou la Véloroute des Bleuets) qui inclut une suggestion d'hébergement (auberge, gîte) à mi-parcours et des arrêts intéressants (belvédères, cafés).",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:40:25.720158Z"
+    },
+    {
+      "index": 15,
+      "prompt": "Compare les parcs d'Arbre en Arbre de l'Estrie pour un adulte qui a le vertige mais qui veut quand même essayer. Identifie celui qui propose les parcours pour débutants les plus accessibles et les moins intimidants.",
+      "model": "gpt-5",
+      "queries": [
+        "\"D'Arbre en Arbre\" Estrie parcours",
+        "parcours dans les arbres Coaticook D'Arbre en Arbre de9butant",
+        "Arbre Aventure Orford parcours de9butant",
+        "accrobranche Bromont de9butant Estrie Divertigo parcours dans les arbres",
+        "Arbre en Arbre Lac-Me9gantic parcours dans les arbres de9butant",
+        "Parc re9gional du Mont-Ham parcours dans les arbres accrobranche",
+        "Eastern Townships treetop adventure beginner course"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:40:25.720287Z"
+    },
+    {
+      "index": 16,
+      "prompt": "Je cherche une expérience d'hébergement vraiment insolite au Québec pour un anniversaire de couple en hiver. Propose-moi trois options radicalement différentes (ex: bulle, cabane dans les arbres, dôme) et compare-les sur l'expérience, le niveau de confort, le romantisme et le budget.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:40:43.048949Z"
+    },
+    {
+      "index": 17,
+      "prompt": "Quelle station offre la meilleure expérience de glissades sur tube dans les Laurentides ? Compare les Glissades des Pays d'en Haut (Saint-Sauveur) avec d'autres centres sur le nombre de pistes, la variété (rafting, tornade), les remontées mécaniques et le temps d'attente moyen un samedi.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:40:43.048949Z"
+    },
+    {
+      "index": 18,
+      "prompt": "Pour une personne en bonne forme physique mais sans expérience d'escalade, est-il préférable de commencer par la Via Ferrata des Chutes Montmorency ou celle du Parc national des Grands-Jardins ? Analyse la difficulté, la durée, le paysage et le \"facteur adrénaline\" de chaque option.",
+      "model": "gpt-5",
+      "queries": [
+        "Via ferrata Chutes Montmorency difficulty duration parcours",
+        "Via ferrata Parc national des Grands-Jardins difficulty duration parcours"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:40:43.048949Z"
+    },
+    {
+      "index": 19,
+      "prompt": "Je veux offrir un saut de bungee à un ami. Au-delà du saut lui-même, quel site au Québec (ex: Great Canadian Bungee) offre la meilleure expérience globale, en incluant l'ambiance du site, les options de photos/vidéos et les autres activités à faire sur place ?",
+      "model": "gpt-5",
+      "queries": [
+        "saut  l'elastique Quebbec Great Canadian Bungee activites sur place photos vide9os",
+        "saut e0 l'e9lastique Que9bec autres sites que Great Canadian Bungee",
+        "bungee Quebec locations saut e0 l'e9lastique of9 au Que9bec",
+        "Canyon Sainte-Anne bungee",
+        "Montmorency bungee saut e0 l'e9lastique Parc de la Chute-Montmorency"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:40:43.048949Z"
+    },
+    {
+      "index": 20,
+      "prompt": "Compare le Mont-Sainte-Anne et Le Massif de Charlevoix pour un skieur de niveau intermédiaire qui privilégie les longues pistes avec une belle vue et qui déteste les foules.",
+      "model": "gpt-5",
+      "queries": [
+        "Mont-Sainte-Anne longest run length vertical drop intermediate trails percentage views St. Lawrence crowd levels 2024 2025 lift updates",
+        "Le Massif de Charlevoix longest run length vertical drop intermediate trails percentage views crowd levels 2024 2025",
+        "Which is less crowded Mont-Sainte-Anne or Le Massif de Charlevoix crowd comparison"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:40:43.048949Z"
+    },
+    {
+      "index": 21,
+      "prompt": "Je suis un campeur expérimenté et je veux m'initier au camping d'hiver. Crée une liste d'équipement essentiel et recommande un parc national qui offre des sites accessibles et sécuritaires pour une première expérience.",
+      "model": "gpt-5",
+      "queries": [
+        "Banff National Park winter camping Tunnel Mountain Village II open year-round electrical sites heated washrooms",
+        "Jasper National Park Wapiti Campground winter camping open year-round heated washrooms electrical sites",
+        "La Mauricie National Park winter camping Parks Canada oTENTik winter camping tent sites"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:41:07.402066Z"
+    },
+    {
+      "index": 22,
+      "prompt": "Propose 3 combos parfaits \"randonnée + microbrasserie\" au Québec, où un sentier de randonnée avec un beau sommet est situé à moins de 20 minutes en voiture d'une microbrasserie artisanale réputée.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:41:07.402066Z"
+    },
+    {
+      "index": 23,
+      "prompt": "Quel est le meilleur endroit pour une excursion guidée en kayak de mer pour voir des phoques ou des baleines : le Fjord du Saguenay ou le parc national de Forillon ? Compare la probabilité d'observation, la sécurité et la beauté des paysages.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:41:07.402066Z"
+    },
+    {
+      "index": 24,
+      "prompt": "Je cherche le parcours de mini-putt le plus original et créatif au Québec. Trouve-moi 3 options qui sortent de l'ordinaire, que ce soit par leur thématique, la complexité de leurs trous ou leur environnement.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:41:07.402066Z"
+    },
+    {
+      "index": 25,
+      "prompt": "Au-delà du parcours en voiture, quelles sont les activités incontournables au Parc Oméga pour maximiser une visite d'une journée complète ? Intègre le sentier des Premières Nations, les spectacles et les aires de pique-nique dans un horaire optimisé.",
+      "model": "gpt-5",
+      "queries": [
+        "Parc Oméga spectacles horaires 2025 rapaces Sentier des Premières Nations aires de pique-nique Terre des Pionniers"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:41:07.402066Z"
+    },
+    {
+      "index": 26,
+      "prompt": "Construis le plan ultime pour une journée parfaite et économique au Zoo de Granby pour une famille avec des enfants de 5 et 9 ans. Le plan doit inclure une stratégie pour trouver des rabais, le meilleur ordre pour visiter les continents afin d'éviter les foules, et les spectacles à ne pas manquer.",
+      "model": "gpt-5",
+      "queries": [
+        "Zoo de Granby horaires spectacles 2025",
+        "Granby Zoo show schedule 2025 sea lion presentation",
+        "Zoo de Granby rabais 2025 promo codes",
+        "Zoo de Granby billets rabais CAA",
+        "Amazoo horaires 2025",
+        "Zoo de Granby plan du site continents",
+        "Zoo de Granby éviter foule conseils",
+        "Zoo de Granby nourriture pique-nique politique",
+        "Zoo de Granby stationnement prix 2025",
+        "Zoo de Granby heures ouverture 2025",
+        "Zoo de Granby prsentations animalires 2025",
+        "Granby Zoo feeding time schedule"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:41:29.020675Z"
+    },
+    {
+      "index": 27,
+      "prompt": "Comment l'Aquarium de Québec se compare-t-il à un grand aquarium international comme celui de Toronto ou de Boston en termes de diversité des espèces, de qualité des bassins et d'expérience immersive pour les visiteurs ?",
+      "model": "gpt-5",
+      "queries": [
+        "Aquarium du Que9bec nombre d'espe8ces expositions mammife8res marins phoques morses bassins tunnel visite immersive",
+        "Ripley's Aquarium of Canada species count exhibits tunnel length Toronto stats",
+        "New England Aquarium species count exhibits Giant Ocean Tank size penguins Boston stats"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:41:29.020780Z"
+    },
+    {
+      "index": 28,
+      "prompt": "Quel parc aquatique au Québec offre le meilleur rapport qualité-prix pour une famille qui n'aime pas les files d'attente interminables ? Compare le Super Aqua Club, le parc aquatique de Bromont et le Village Vacances Valcartier en haute saison.",
+      "model": "gpt-5",
+      "queries": [
+        "Super Aqua Club tarifs 2025 haute saison files d'attente file rapide",
+        "Parc aquatique Bromont tarifs 2025 haute saison files d'attente file rapide",
+        "Village Vacances Valcartier parc aquatique tarifs 2025 haute saison files d'attente",
+        "Super Aqua Club Fast Pass coupe-file",
+        "Bromont montagne d'expe9riences parc aquatique coupe-file",
+        "Valcartier parc aquatique coupe-file file rapide pass priorite9",
+        "Super Aqua Club politiques repas glacie8re",
+        "Bromont parc aquatique politiques nourriture glacie8re",
+        "Village Vacances Valcartier nourriture glacie8re politique parc aquatique",
+        "Super Aqua Club affluence meilleure journe9e moins achalande9e",
+        "Bromont parc aquatique achalandage conseils files d'attente",
+        "Valcartier parc aquatique affluence conseils files d'attente attente moyenne"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:41:29.020897Z"
+    },
+    {
+      "index": 29,
+      "prompt": "Pour des adolescents en quête de sensations fortes, quel parc est le meilleur choix entre La Ronde et le Village Vacances Valcartier (en incluant le Bora Parc) ? Compare le nombre de manèges à haute adrénaline, le coût d'entrée et l'ambiance générale.",
+      "model": "gpt-5",
+      "queries": [
+        "La Ronde thrill rides list 2025 roller coasters number price tickets 2025 site officiel",
+        "La Ronde prix billets 2025 tarifs journe9e",
+        "Village Vacances Valcartier tarifs 2025 parc aquatique Bora Parc",
+        "Bora Parc tarifs 2025 session 4 heures prix",
+        "Village Vacances Valcartier attractions extreames Everest capsule glissades adre9naline",
+        "RCDB La Ronde roller coasters 2025 count"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:41:29.021003Z"
+    },
+    {
+      "index": 30,
+      "prompt": "Il pleut ce week-end. Propose le top 3 des centres d'amusement intérieurs dans la grande région de Montréal pour dépenser l'énergie d'enfants de moins de 10 ans, en comparant la variété des jeux, la sécurité et le rapport qualité-prix.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:41:29.021003Z"
+    },
+    {
+      "index": 31,
+      "prompt": "Est-ce que le Village du Père Noël vaut la peine d'être visité en dehors de la période des Fêtes, par exemple en été ? Décris les activités disponibles et l'ambiance par rapport à une visite en décembre.",
+      "model": "gpt-5",
+      "queries": [
+        "Village du Pre Noebl Val-Morin Val-David e9te9 activite9s horaires 2024",
+        "Village du Pe8re Noebl Andilly e9te9 activite9s horaires 2024",
+        "Santa Claus Village Rovaniemi summer activities worth visiting in summer"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:41:50.800286Z"
+    },
+    {
+      "index": 32,
+      "prompt": "Je prévois de voir \"La Fabuleuse Histoire d'un Royaume\". Pour que l'expérience soit complète, suggère des activités ou des musées à visiter dans la région du Saguenay qui permettent de mieux comprendre le contexte historique du spectacle.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:41:50.800286Z"
+    },
+    {
+      "index": 33,
+      "prompt": "Crée un forfait week-end \"Zoo de Granby\" pour une famille venant de Québec. Le forfait doit inclure une nuitée dans un hôtel familial avec piscine, les billets pour le zoo, et une suggestion de restaurant \"kid-friendly\" pour le souper.",
+      "model": "gpt-5",
+      "queries": [
+        "Zoo de Granby billets tarifs 2025",
+        "hftel familial piscine Granby Que9bec",
+        "hotel with pool Granby QC family",
+        "restaurant famille Granby enfants kid-friendly"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:41:50.800286Z"
+    },
+    {
+      "index": 34,
+      "prompt": "Élabore une stratégie complète pour minimiser le coût d'une visite au Super Aqua Club, en recherchant tous les types de promotions possibles : codes promo en ligne, rabais pour l'après-midi, forfaits de groupe, et avantages liés à des cartes de fidélité ou des associations.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:41:50.800286Z"
+    },
+    {
+      "index": 35,
+      "prompt": "Planifie un week-end à Saint-Jean-Port-Joli pour une famille intéressée par l'artisanat et la nature. L'itinéraire doit inclure une visite d'ateliers de sculpteurs sur bois, le Musée de la mémoire vivante et une activité en bordure du fleuve.",
+      "model": "gpt-5",
+      "queries": [
+        "Saint-Jean-Port-Joli ateliers sculpteurs sur bois",
+        "Muse9e de la me9moire vivante Saint-Jean-Port-Joli horaires tarifs",
+        "Parc des Trois-Be9rets Saint-Jean-Port-Joli",
+        "activite9s sur le fleuve Saint-Jean-Port-Joli kayak croisie8re",
+        "Muse9e des Anciens Canadiens Saint-Jean-Port-Joli",
+        "marina Saint-Jean-Port-Joli location kayak",
+        "Route des Navigateurs Saint-Jean-Port-Joli",
+        "Quoi faire e0 Saint-Jean-Port-Joli famille sculpteurs"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:41:50.800286Z"
+    },
+    {
+      "index": 36,
+      "prompt": "Je veux offrir une journée de détente complète à ma conjointe pour son anniversaire. Compare l'expérience offerte par le Spa Le Finlandais, le Nordik Spa-Nature de Chelsea et le Strøm Spa Nordique de Québec en termes d'ambiance, de variété des saunas/bassins, de qualité des soins de massothérapie et de l'offre de restauration.",
+      "model": "gpt-5",
+      "queries": [
+        "Spa Le Finlandais Rosem8re exp9rience thermale saunas bassins restaurant massothrapie 2024 site officiel",
+        "Nordik Spa-Nature Chelsea saunas bassins K61lla flotation restaurant massage 2024 site officiel",
+        "Strf6m Spa Nordique Que9bec restaurant menu saunas bassins massothrapie 2024 site officiel"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:42:19.163128Z"
+    },
+    {
+      "index": 37,
+      "prompt": "Je cherche une pièce de théâtre d'été dans les Laurentides. Trouve-moi 3 options pour l'été 2025, en précisant le style de la pièce (comédie, drame), les acteurs principaux, et les critiques des saisons précédentes si disponibles.",
+      "model": "gpt-5",
+      "queries": [
+        "the9e2tre d'e9te9 Laurentides 2025",
+        "The9e2tre du Marais Val-Morin e9te9 2025 pie8ce the9e2tre",
+        "The9e2tre Le Patriote Sainte-Agathe-des-Monts the9e2tre e9te9 2025",
+        "Saint-Sauveur the9e2tre e9te9 2025 pie8ce",
+        "The9e2tre Gilles-Vigneault e9te9 2025 programme the9e2tre"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:42:19.163128Z"
+    },
+    {
+      "index": 38,
+      "prompt": "Au-delà des grands cabarets, quelles sont les options de souper-spectacle plus intimes et originales au Québec ? Recherche des lieux qui combinent gastronomie locale et performances artistiques (musique, cirque, magie) dans un cadre unique.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:42:19.163128Z"
+    },
+    {
+      "index": 39,
+      "prompt": "Je suis un passionné de voitures anciennes et je prévois de visiter l'exposition à Granby en 2024. Au-delà de l'événement principal, quelles autres activités, musées ou routes panoramiques sur le thème de l'automobile pourrais-je explorer dans la région de l'Estrie durant ce week-end ?",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:42:19.163128Z"
+    },
+    {
+      "index": 40,
+      "prompt": "Crée un calendrier des spectacles majeurs (humour, chanson, théâtre) prévus au Saguenay–Lac-Saint-Jean pour l'hiver 2025, en indiquant la salle de spectacle et en suggérant un restaurant à proximité pour un repas avant-spectacle.",
+      "model": "gpt-5",
+      "queries": [
+        "Saguenay hiver 2025 programmation Diffusion Saguenay janvier 2025 spectacles",
+        "The9e2tre Banque Nationale programmation 2025 hiver Chicoutimi",
+        "Salle Michel-Cf4te9 Alma programmation hiver 2025 janvier fe9vrier mars",
+        "Salle Frane7ois-Brassard Jonquie8re programmation hiver 2025",
+        "The9e2tre du Palais municipal La Baie programmation hiver 2025",
+        "Saguenay-Lac-Saint-Jean humour 2025 spectacle",
+        "Saguenay chanson spectacle 2025 calendrier",
+        "Alma Diffusion 2025 salle de spectacle calendrier hiver"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:42:19.163128Z"
+    },
+    {
+      "index": 41,
+      "prompt": "Dessine un itinéraire d'une journée sur la route des vins de Brome-Missisquoi pour un couple qui aime les vins blancs secs et les vues panoramiques. L'itinéraire doit inclure 3 vignobles, une suggestion pour le lunch et un arrêt dans l'un des villages pittoresques.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:42:43.061660Z"
+    },
+    {
+      "index": 42,
+      "prompt": "Est-ce que Venise-en-Québec mérite sa réputation de destination romantique ? Construis un argumentaire en décrivant une journée type pour un couple, incluant une activité sur l'eau, un restaurant avec terrasse et un hébergement de charme.",
+      "model": "gpt-5",
+      "queries": [
+        "Venise-en-Qubec activits sur l'eau Lac Champlain kayak paddle planche  voile croisies",
+        "Venise-en-Qu1ebec restaurant terrasse lac champlain",
+        "La Cache du Lac Champlain Venise-en-Qu1ebec spa htel restaurant",
+        "Auberge du Lac Champlain Venise-en-Qu1ebec",
+        "Marina Venise-en-Qu1ebec location bateau ponton location paddleboard kayak"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:42:43.061660Z"
+    },
+    {
+      "index": 43,
+      "prompt": "Compare l'expérience d'observation des baleines aux Grandes-Bergeronnes depuis la rive (au Cap de Bon-Désir) versus une excursion en zodiac depuis Tadoussac. Analyse les coûts, la probabilité de voir des baleines de près et l'impact sur l'environnement.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:42:43.062665Z"
+    },
+    {
+      "index": 44,
+      "prompt": "Planifie une \"tournée des microbrasseries\" de Charlevoix, en partant de Baie-Saint-Paul et en terminant à La Malbaie. Propose un itinéraire logique, une description du style de bière signature de chaque arrêt et une option de chauffeur désigné ou de navette.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:42:43.062799Z"
+    },
+    {
+      "index": 45,
+      "prompt": "Je suis fasciné par l'histoire du Québec. Propose un itinéraire de 3 jours le long du \"Chemin du Roy\" entre Québec et Montréal, en mettant en évidence 5 arrêts historiques incontournables (églises, maisons ancestrales, musées) et en suggérant des auberges historiques où dormir.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:42:43.062799Z"
+    },
+    {
+      "index": 46,
+      "prompt": "Crée un itinéraire de \"road trip\" de 7 jours sur le thème \"Saveurs et Panoramas\" au Québec, partant de Montréal. L'itinéraire doit inclure au moins une visite de microbrasserie, un vignoble, une fromagerie réputée, et proposer des hébergements de charme (auberges ou gîtes) avec un budget moyen de 250$ par nuit.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:43:12.286390Z"
+    },
+    {
+      "index": 47,
+      "prompt": "Comment peut-on explorer la Gaspésie sans voiture ? Élabore un plan de voyage de 5 jours en utilisant les autobus régionaux, en te concentrant sur 2 ou 3 points d'ancrage (ex: Percé, Parc Forillon) et en suggérant des excursions locales ou la location de vélos sur place.",
+      "model": "gpt-5",
+      "queries": [
+        "RGM transport Gaspsie bus horaires Perc Gasp",
+        "Orlans Express Gaspsie Perc Gasp horaires",
+        "Parc national Forillon navette autobus",
+        "location vlo Gasp ville de Gasp",
+        "location vlo Perc",
+        "excursion bateau Perc le Bonaventure rocher Perc bateliers de Perc",
+        "Goparc de Perc via ferrata tyrolienne",
+        "bus RGM Forillon Grande-Grave Cap-des-Rosiers",
+        "taxi Gasp Forillon navette saisonnire"
+      ],
+      "error": null,
+      "created_at": "2025-09-27T03:43:12.286390Z"
+    },
+    {
+      "index": 48,
+      "prompt": "Propose un plan de vacances d'une semaine au Québec pour une famille de 4 personnes avec un budget total de 1500$ (hors transport pour se rendre). Le plan doit mixer camping, activités gratuites (randonnée, plages publiques) et quelques visites payantes à bas prix.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:43:12.286390Z"
+    },
+    {
+      "index": 49,
+      "prompt": "Existe-t-il des forfaits de style \"tout inclus\" au Québec, similaires à ceux qu'on trouve dans le Sud, mais axés sur la nature ? Recherche et compare 3 centres de villégiature ou pourvoiries qui offrent des forfaits incluant l'hébergement, tous les repas et un large éventail d'activités (kayak, randonnée, etc.).",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:43:12.286390Z"
+    },
+    {
+      "index": 50,
+      "prompt": "Je suis un touriste européen visitant le Québec pour la première fois pendant 2 semaines en septembre. Mon objectif est de voir les couleurs d'automne, de faire de la randonnée et de découvrir la culture locale sans voiture. Propose un itinéraire détaillé réalisable en utilisant les transports en commun (trains, bus) et incluant des suggestions d'excursions organisées depuis les villes principales comme Montréal et Québec.",
+      "model": "gpt-5",
+      "queries": [],
+      "error": null,
+      "created_at": "2025-09-27T03:43:12.287414Z"
+    }
+  ]
+}
